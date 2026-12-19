@@ -9,7 +9,8 @@ la caméra, observe la scène, marche, fait un signe. Les gens le reconnaissent
 d'une vidéo à l'autre -> c'est la "marque" du compte.
 
 ## Ses signes distinctifs (ne JAMAIS les changer)
-- Homme d'environ 45 ans, peau mate, barbe courte poivre et sel, regard calme
+- Homme métis d'environ 35 ans, grand (1,90 m) et musclé, peau caramel,
+  cheveux bouclés courts, barbe courte bien taillée, regard calme et sûr de lui
 - Long manteau en laine gris anthracite, col relevé
 - Écharpe jaune moutarde (rappel du mot jaune des sous-titres)
 - Une vieille montre à gousset en laiton, qu'il tient parfois dans la main
@@ -21,12 +22,14 @@ Colle ce prompt, génère plusieurs essais, garde LA meilleure image
 et réutilise-la comme "image de référence" pour toutes les vidéos.
 
 ```
-Cinematic portrait of a fictional man around 45 years old, warm tan skin,
-short salt-and-pepper beard, calm intelligent eyes, wearing a long charcoal
+Cinematic portrait of a fictional tall muscular mixed-race man (Black and
+white heritage) around 35 years old, about 1.90 m, broad shoulders, athletic
+build, light caramel brown skin, short curly dark hair, short well-groomed
+beard, calm confident eyes, wearing a long charcoal
 grey wool coat with raised collar, a mustard yellow scarf, a brown leather
 satchel across the chest, holding an old brass pocket watch. Neutral grey
 studio background, soft cinematic lighting, 35mm film look, photorealistic,
-vertical 9:16, front view, looking straight at the camera. Original
+vertical 9:16, three-quarter body shot, front view, looking straight at the camera. Original
 character, not resembling any real person or celebrity.
 ```
 
@@ -34,7 +37,8 @@ character, not resembling any real person or celebrity.
 Remplace seulement [LIEU ET ÉPOQUE] et [ACTION] :
 
 ```
-Use the reference image for the man (same face, same charcoal coat,
+Use the reference image for the man (same face, same tall muscular
+mixed-race build, same charcoal coat,
 mustard yellow scarf, leather satchel, brass pocket watch).
 Vertical 9:16, 5 seconds, cinematic, photorealistic, 35mm film grain.
 Setting: [LIEU ET ÉPOQUE], historically accurate clothing and objects
