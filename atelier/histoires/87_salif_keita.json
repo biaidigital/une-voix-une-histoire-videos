@@ -1,0 +1,123 @@
+{
+ "titre": "Salif Keïta — La voix d'or du Mali",
+ "accroche": "Rejeté à cause de sa peau blanche…",
+ "legende": "Rejeté pour sa différence… devenu la voix d'or de l'Afrique 🎤 #histoirevraie #unevoixunehistoire #salifkeita #mali #pourtoi",
+ "segments": [
+  {
+   "t": "À sa naissance, certains voyaient en lui un mauvais présage. Il est devenu la voix d'or de l'Afrique.",
+   "sc": "question",
+   "y": [
+    "VOIX D'OR"
+   ],
+   "img": [
+    "b2a97d74-53dc-40cc-ae93-f90b27d439d6"
+   ]
+  },
+  {
+   "t": "1949, à Djoliba, au Mali. Salif Keïta naît dans une famille noble, descendante de Soundiata Keïta, le fondateur de l'empire du Mali.",
+   "sc": "year",
+   "p": "1949",
+   "y": [
+    "SOUNDIATA"
+   ],
+   "cap": "DJOLIBA · MALI · 1949",
+   "img": [
+    "5f3393ff-9bbd-4f6e-8057-50684994287a",
+    "d60e2440-ea93-408a-8dd9-d1a39b90e9a7"
+   ]
+  },
+  {
+   "t": "Mais Salif est albinos. Sa peau très claire fait peur, et beaucoup le rejettent.",
+   "sc": "village",
+   "y": [
+    "ALBINOS"
+   ],
+   "img": []
+  },
+  {
+   "t": "Sa vue est mauvaise. Il rêvait d'être instituteur : impossible.",
+   "sc": "question",
+   "y": [
+    "INSTITUTEUR"
+   ],
+   "img": []
+  },
+  {
+   "t": "Et chanter ? Dans sa tradition, c'est le métier des griots, pas celui d'un noble. Sa famille s'y oppose.",
+   "sc": "kora",
+   "y": [
+    "GRIOTS"
+   ],
+   "img": []
+  },
+  {
+   "t": "Il part quand même à Bamako, et chante dans les bars pour survivre.",
+   "sc": "nightcity",
+   "y": [
+    "BAMAKO"
+   ],
+   "cap": "BAMAKO",
+   "img": []
+  },
+  {
+   "t": "Sa voix impressionne. Il rejoint le Rail Band, puis les Ambassadeurs, deux grands orchestres de l'époque.",
+   "sc": "band",
+   "y": [
+    "RAIL BAND"
+   ],
+   "img": [
+    "1f82f9cf-c3ea-424c-a1e5-12760d100c0c"
+   ]
+  },
+  {
+   "t": "Puis direction Abidjan, et Paris. En 1987, son album Soro le révèle au monde entier.",
+   "sc": "vinyl",
+   "p": "SORO|1987",
+   "y": [
+    "SORO"
+   ],
+   "img": [
+    "e17f4c46-420e-4b93-8723-48a0ebfd551f"
+   ]
+  },
+  {
+   "t": "Il chante sur les plus grandes scènes de la planète.",
+   "sc": "crowd",
+   "y": [
+    "PLANÈTE"
+   ],
+   "img": [
+    "e0190c77-f3bc-45df-a7e7-54d05a7cdda8",
+    "86cbe267-388f-42ff-b7ab-fcb055d0284f"
+   ]
+  },
+  {
+   "t": "Et il n'oublie pas d'où il vient : il crée une fondation pour défendre les personnes albinos.",
+   "sc": "court",
+   "y": [
+    "FONDATION"
+   ],
+   "img": []
+  },
+  {
+   "t": "L'enfant rejeté est devenu une fierté nationale.",
+   "sc": "question",
+   "y": [
+    "FIERTÉ"
+   ],
+   "img": [
+    "786f2852-5220-4db6-b183-0c7027de439b",
+    "07d9652d-3249-4b18-bee5-be67bc5f2bb2"
+   ]
+  },
+  {
+   "t": "Tu connais une chanson de Salif Keïta ? Dis-le en commentaire. Abonne-toi pour la prochaine histoire.",
+   "sc": "end",
+   "y": [
+    "SALIF"
+   ],
+   "img": []
+  }
+ ],
+ "v": 2
+}

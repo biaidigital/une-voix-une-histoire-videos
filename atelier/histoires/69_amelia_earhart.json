@@ -1,0 +1,123 @@
+{
+ "titre": "La disparition d'Amelia Earhart — 1937",
+ "accroche": "Elle a disparu au milieu du Pacifique…",
+ "legende": "La plus célèbre aviatrice du monde n'est jamais arrivée ✈️ #histoirevraie #unevoixunehistoire #ameliaearhart #mystere #pourtoi",
+ "segments": [
+  {
+   "t": "La femme la plus célèbre du ciel disparaît au milieu du Pacifique. Et on ne l'a jamais retrouvée.",
+   "sc": "question",
+   "y": [
+    "disparaît"
+   ],
+   "img": [
+    "7c506646-bbc4-400a-81a7-75816611da5a"
+   ]
+  },
+  {
+   "t": "Elle s'appelle Amelia Earhart. En 1932, elle est la première femme à traverser l'Atlantique seule en avion.",
+   "sc": "year",
+   "y": [
+    "Atlantique"
+   ],
+   "p": "1932",
+   "cap": "USA · 1932",
+   "img": [
+    "0e31b1d2-4886-4c52-ac90-fff62743d046"
+   ]
+  },
+  {
+   "t": "En 1937, elle se lance un défi immense : faire le tour du monde par l'équateur.",
+   "sc": "airport",
+   "y": [
+    "monde"
+   ],
+   "p": "TOUR DU MONDE · 1937",
+   "cap": "1937",
+   "img": [
+    "0f37003e-6eda-4f0f-8b68-50a93a92eb8e"
+   ]
+  },
+  {
+   "t": "Avec elle, un seul compagnon : son navigateur, Fred Noonan.",
+   "sc": "duo",
+   "y": [
+    "navigateur"
+   ],
+   "img": []
+  },
+  {
+   "t": "En un mois, ils parcourent environ 35 000 kilomètres. Il reste le plus dur.",
+   "sc": "counter",
+   "y": [
+    "kilomètres"
+   ],
+   "p": "35000|KILOMÈTRES PARCOURUS",
+   "img": []
+  },
+  {
+   "t": "Le 2 juillet, ils décollent de Nouvelle-Guinée vers Howland, une minuscule île perdue dans l'océan.",
+   "sc": "year",
+   "y": [
+    "Howland"
+   ],
+   "p": "2 JUILLET",
+   "cap": "NOUVELLE-GUINÉE · 1937",
+   "img": [
+    "6444dcda-c1d4-4f83-9c0b-bcc4961980c0"
+   ]
+  },
+  {
+   "t": "Un navire américain les attend près de l'île. À la radio, on entend Amelia. Elle ne voit pas la terre.",
+   "sc": "sea",
+   "y": [
+    "radio"
+   ],
+   "img": [
+    "6f0ae90c-26db-4a46-82a2-e090012259d4"
+   ]
+  },
+  {
+   "t": "Puis, plus rien. Le silence.",
+   "sc": "question",
+   "y": [
+    "silence"
+   ],
+   "img": []
+  },
+  {
+   "t": "Les États-Unis lancent d'immenses recherches en mer. Sans succès.",
+   "sc": "sea",
+   "y": [
+    "recherches"
+   ],
+   "img": []
+  },
+  {
+   "t": "Depuis, les hypothèses s'affrontent. Pour beaucoup d'experts, l'avion s'est abîmé en mer, à court de carburant.",
+   "sc": "question",
+   "y": [
+    "hypothèses"
+   ],
+   "img": []
+  },
+  {
+   "t": "D'autres pensent qu'ils ont survécu un temps en naufragés, sur un atoll inhabité.",
+   "sc": "sea",
+   "y": [
+    "naufragés"
+   ],
+   "img": []
+  },
+  {
+   "t": "Selon toi, qu'est-il arrivé à Amelia Earhart ? Dis-le en commentaire. Abonne-toi pour la prochaine histoire.",
+   "sc": "end",
+   "y": [
+    "Amelia"
+   ],
+   "img": [
+    "91e1c2c8-b3bd-4761-8cae-ea4622aa69d8"
+   ]
+  }
+ ],
+ "v": 2
+}

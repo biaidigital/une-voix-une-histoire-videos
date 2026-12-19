@@ -1,0 +1,119 @@
+{
+ "titre": "La colonie perdue de Roanoke — « CROATOAN »",
+ "accroche": "Plus de cent colons disparus. Un seul mot…",
+ "legende": "Plus de 100 colons disparus… et un seul mot gravé 🪵 #histoirevraie #unevoixunehistoire #roanoke #mystere #pourtoi",
+ "segments": [
+  {
+   "t": "Plus de cent personnes disparues. Un seul mot, gravé dans le bois.",
+   "sc": "question",
+   "y": [
+    "mot"
+   ],
+   "img": []
+  },
+  {
+   "t": "1587. Des colons anglais s'installent sur l'île de Roanoke, sur la côte de l'actuelle Caroline du Nord.",
+   "sc": "year",
+   "y": [
+    "Roanoke"
+   ],
+   "p": "1587",
+   "cap": "AMÉRIQUE · 1587",
+   "img": []
+  },
+  {
+   "t": "Environ 115 colons, menés par John White.",
+   "sc": "counter",
+   "y": [
+    "colons"
+   ],
+   "p": "115|COLONS ENVIRON",
+   "img": []
+  },
+  {
+   "t": "Sa petite-fille, Virginia Dare, naît sur place. C'est le premier enfant anglais né en Amérique.",
+   "sc": "village",
+   "y": [
+    "Virginia"
+   ],
+   "img": []
+  },
+  {
+   "t": "John White repart en Angleterre chercher de l'aide.",
+   "sc": "sea",
+   "y": [
+    "Angleterre"
+   ],
+   "img": []
+  },
+  {
+   "t": "Là-bas, la guerre contre l'Espagne éclate. Il reste bloqué pendant trois ans.",
+   "sc": "sea",
+   "y": [
+    "guerre"
+   ],
+   "img": []
+  },
+  {
+   "t": "En 1590, il revient enfin. Le village est vide. Les maisons ont été démontées.",
+   "sc": "year",
+   "y": [
+    "vide"
+   ],
+   "p": "1590",
+   "cap": "ROANOKE · 1590",
+   "img": [
+    "e554f005-6554-47db-9a8c-124e2f9f4ab2"
+   ]
+  },
+  {
+   "t": "Sur un poteau, un mot est gravé : CROATOAN.",
+   "sc": "question",
+   "y": [
+    "CROATOAN"
+   ],
+   "img": []
+  },
+  {
+   "t": "En cas de danger, ils devaient graver une croix. Il n'y en a aucune.",
+   "sc": "duo",
+   "y": [
+    "croix"
+   ],
+   "img": []
+  },
+  {
+   "t": "Croatoan, c'est le nom d'une île voisine et d'un peuple ami des Anglais.",
+   "sc": "village",
+   "y": [
+    "île"
+   ],
+   "img": []
+  },
+  {
+   "t": "Mais une tempête l'empêche d'y aller. John White ne reverra jamais sa famille.",
+   "sc": "sea",
+   "y": [
+    "tempête"
+   ],
+   "img": []
+  },
+  {
+   "t": "Pour beaucoup d'historiens, les colons se sont mêlés aux peuples de la région. Mais rien n'est prouvé.",
+   "sc": "question",
+   "y": [
+    "mêlés"
+   ],
+   "img": []
+  },
+  {
+   "t": "Où sont partis les colons selon toi ? Dis-le en commentaire. Abonne-toi pour la prochaine histoire.",
+   "sc": "end",
+   "y": [
+    "colons"
+   ],
+   "img": []
+  }
+ ],
+ "v": 2
+}

@@ -1,0 +1,133 @@
+{
+ "titre": "Alexander Fleming — La moisissure qui a sauvé des millions de vies",
+ "accroche": "Une boîte sale a changé la médecine…",
+ "legende": "Une boîte oubliée a changé la médecine 🧫 #histoirevraie #unevoixunehistoire #penicilline #science #pourtoi",
+ "segments": [
+  {
+   "t": "Une boîte sale, oubliée pendant les vacances, a sauvé des millions de vies.",
+   "sc": "question",
+   "y": [
+    "OUBLIÉE"
+   ],
+   "img": [
+    "cd7176b3-bd9a-43ed-b1d7-2a7740609b87"
+   ]
+  },
+  {
+   "t": "Septembre 1928, à Londres. Le biologiste écossais Alexander Fleming rentre de vacances.",
+   "sc": "year",
+   "p": "1928",
+   "y": [
+    "FLEMING"
+   ],
+   "cap": "LONDRES · 1928",
+   "img": [
+    "1e02914d-8483-4117-bdc9-d92e58d3c208"
+   ]
+  },
+  {
+   "t": "Avant de partir, il avait laissé traîner des boîtes de culture de bactéries.",
+   "sc": "studio",
+   "y": [
+    "BACTÉRIES"
+   ],
+   "img": [
+    "fa7dab90-cf14-477c-91e9-6980712d4d15"
+   ]
+  },
+  {
+   "t": "Sur l'une d'elles, une moisissure a poussé. Et autour d'elle, les bactéries ont disparu.",
+   "sc": "question",
+   "y": [
+    "MOISISSURE"
+   ],
+   "img": [
+    "0b646c9c-0afe-4621-87e9-40f7d3a53c15"
+   ]
+  },
+  {
+   "t": "Fleming comprend que ce champignon fabrique une substance qui tue les microbes. Il l'appelle la pénicilline.",
+   "sc": "newspaper",
+   "p": "LA PÉNICILLINE",
+   "y": [
+    "PÉNICILLINE"
+   ],
+   "img": [
+    "e489d02b-7d19-4248-b5d3-071a55605c1a",
+    "da10e9d1-cfbb-48f1-b81c-a367bb54f8f5"
+   ]
+  },
+  {
+   "t": "Mais il n'arrive pas à la produire en quantité. Pendant dix ans, sa découverte dort dans un tiroir.",
+   "sc": "museum",
+   "p": "vide",
+   "y": [
+    "DIX ANS"
+   ],
+   "img": []
+  },
+  {
+   "t": "Fin des années 1930, à Oxford, Howard Florey et Ernst Chain réussissent enfin à la purifier.",
+   "sc": "duo",
+   "y": [
+    "OXFORD"
+   ],
+   "img": []
+  },
+  {
+   "t": "En pleine Seconde Guerre mondiale, les États-Unis lancent une production géante.",
+   "sc": "counter",
+   "p": "1944|PRODUCTION DE MASSE",
+   "y": [
+    "GUERRE"
+   ],
+   "img": []
+  },
+  {
+   "t": "Détail fou : une des meilleures souches viendra d'un melon moisi, trouvé sur un marché américain.",
+   "sc": "question",
+   "y": [
+    "MELON"
+   ],
+   "img": []
+  },
+  {
+   "t": "Des infections autrefois mortelles se soignent désormais en quelques jours.",
+   "sc": "studio",
+   "y": [
+    "INFECTIONS"
+   ],
+   "img": [
+    "4535aa26-ad3f-4184-b875-14b763127ea1"
+   ]
+  },
+  {
+   "t": "En 1945, Fleming, Florey et Chain reçoivent le prix Nobel de médecine.",
+   "sc": "year",
+   "p": "1945",
+   "y": [
+    "NOBEL"
+   ],
+   "img": [
+    "e489d02b-7d19-4248-b5d3-071a55605c1a"
+   ]
+  },
+  {
+   "t": "Et Fleming avait prévenu : mal utilisés, les antibiotiques finiraient par ne plus marcher.",
+   "sc": "court",
+   "y": [
+    "ANTIBIOTIQUES"
+   ],
+   "img": []
+  },
+  {
+   "t": "Toi, tu connais d'autres découvertes faites par accident ? Dis-le en commentaire. Abonne-toi pour la prochaine histoire.",
+   "sc": "end",
+   "y": [
+    "ACCIDENT"
+   ],
+   "img": []
+  }
+ ],
+ "v": 2
+}

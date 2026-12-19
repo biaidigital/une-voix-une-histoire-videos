@@ -1,0 +1,14 @@
+NEW RULE FROM THE CLIENT (replaces rule 3 "never a portrait"): the client WANTS real photos of the real people the story is about, when they are PUBLIC FIGURES.
+
+1. Public figures (musicians, rappers, athletes, politicians, activists, scientists, entrepreneurs, astronauts, famous officers like Petrov or Onoda as adults): add a real, free-licensed photo of THAT person (Openverse via outils/ov_cherche.py; search by full name, e.g. "Youssou N'Dour", "Nelson Mandela", "Didier Drogba", "Stanislav Petrov"). Put it as the FIRST id of the "img" list of the segment where the person is introduced or named (1–3 segments per story max; vary them). Prefer neutral, respectful photos: on stage, at an event, official portrait, archival photo.
+2. You MUST be sure it is really that person: the title/description names them AND the picture is consistent (right era/age). No lookalikes, no cosplay, no wax figures, no fan art. Statues/murals of the person are OK if clearly labelled. If unsure → don't use it.
+3. NEVER faces of: victims or survivors of tragedies (Joola, Thiaroye, Andes, MH370, Dyatlov hikers, Titanic passengers, Juliane Koepcke, Chernobyl volunteers), children (e.g. Martunis), private/anonymous people, or police/judges/witnesses.
+4. Criminals/conmen (Mesrine, Spaggiari, Escobar, El Chapo, Ponzi, Lustig, Abagnale, D.B. Cooper): at most ONE neutral archival photo (police/press archive, public-domain mugshot, FBI sketch). Nothing glamorous (no guns, money, luxury, posing).
+5. Animals of the story (Hachikō, Laïka) — real archival photos are welcome.
+
+PROCESS for each story in your range (including the ones you already finished):
+- Review it with this rule; add the person photos where possible (keep everything else).
+- Then set a top-level field "v": 2 in the story JSON (this tells the render machine the story is final). Set "v": 2 even if you changed nothing.
+- If you changed the "img" of a story whose video already exists at /home/user/une-voix-une-histoire/videos/histoires/histoire_<file name without .json>.mp4, delete that .mp4 and its capture videos/histoires/captures/histoire_<name>_10s.jpg so it is re-made. Do this deletion right after saving the JSON with "v": 2.
+- Note: outils/ov_cherche.py was fixed (no more crash on photos without a title).
+- Add to your final report: per story, which person photo(s) you added (name + id) or why none.

@@ -1,0 +1,136 @@
+{
+ "titre": "Laïka — la chienne de l'espace",
+ "accroche": "On t'a menti sur Laïka…",
+ "legende": "Ce qu'on ne t'a pas dit sur Laïka 🐕 #histoirevraie #unevoixunehistoire #laika #espace #pourtoi",
+ "segments": [
+  {
+   "t": "Le premier être vivant envoyé en orbite autour de la Terre… était une chienne des rues.",
+   "sc": "question",
+   "y": [
+    "CHIENNE"
+   ],
+   "img": [
+    "2a6b7595-5fd1-4a74-8ea6-7219cf9d9304",
+    "30ed8328-6853-48f6-a2c1-557a265e5ea8"
+   ]
+  },
+  {
+   "t": "Moscou, 1957. Les Soviétiques recrutent des chiennes errantes pour leur programme spatial.",
+   "sc": "nightcity",
+   "y": [
+    "ERRANTES"
+   ],
+   "cap": "MOSCOU · 1957",
+   "img": [
+    "143354c5-0a7d-4615-8ea3-62d324c5e5b7",
+    "ccbcfc77-6aeb-4aaa-8b71-8fbf17f27aaf"
+   ]
+  },
+  {
+   "t": "Un chien des rues supporte mieux la faim et le froid.",
+   "sc": "duo",
+   "y": [
+    "FROID"
+   ],
+   "img": [
+    "1c499b2e-7c46-4335-8cbd-db78a5e288f6"
+   ]
+  },
+  {
+   "t": "Parmi elles, une petite chienne calme d'environ trois ans : Laïka.",
+   "sc": "question",
+   "y": [
+    "LAÏKA"
+   ],
+   "img": [
+    "66ecbcf3-e63f-4b13-995d-83608ab63677"
+   ]
+  },
+  {
+   "t": "Le 3 novembre 1957, elle décolle à bord de Spoutnik 2.",
+   "say": "Le 3 novembre 1957, elle décolle à bord de Spoutnik deux.",
+   "sc": "year",
+   "p": "1957",
+   "y": [
+    "SPOUTNIK"
+   ],
+   "img": [
+    "7a6736ca-57c9-4302-bb08-04bfb0875671",
+    "d162c3b4-746c-40d1-b5be-c14b522e848c"
+   ]
+  },
+  {
+   "t": "Le monde entier parle d'elle. Mais le voyage est sans retour : rien n'est prévu pour la ramener.",
+   "sc": "newspaper",
+   "p": "UNE CHIENNE DANS L'ESPACE",
+   "y": [
+    "RETOUR"
+   ],
+   "img": [
+    "66ecbcf3-e63f-4b13-995d-83608ab63677",
+    "b227aa3c-ad29-4da9-b469-0bd60d0d194c",
+    "e683ff01-f425-4b62-9b29-b7f8d88febcf"
+   ]
+  },
+  {
+   "t": "Pendant des années, la version officielle laisse croire qu'elle a vécu plusieurs jours en orbite.",
+   "sc": "court",
+   "y": [
+    "JOURS"
+   ],
+   "img": []
+  },
+  {
+   "t": "Mais en 2002, un scientifique du programme révèle la vérité.",
+   "sc": "year",
+   "p": "2002",
+   "y": [
+    "VÉRITÉ"
+   ],
+   "img": []
+  },
+  {
+   "t": "Laïka est morte quelques heures seulement après le décollage, à cause de la chaleur dans la capsule.",
+   "sc": "question",
+   "y": [
+    "HEURES"
+   ],
+   "img": []
+  },
+  {
+   "t": "Son vaisseau tourne encore autour de la Terre pendant environ cinq mois, avant de se désintégrer.",
+   "sc": "counter",
+   "p": "2570|TOURS DE LA TERRE",
+   "y": [
+    "CINQ"
+   ],
+   "img": []
+  },
+  {
+   "t": "Plus tard, un responsable du programme dira regretter sa mort.",
+   "sc": "duo",
+   "y": [
+    "REGRETTER"
+   ],
+   "img": []
+  },
+  {
+   "t": "En 2008, un monument est inauguré à Moscou en son honneur.",
+   "sc": "museum",
+   "y": [
+    "MONUMENT"
+   ],
+   "cap": "MOSCOU · 2008",
+   "img": []
+  },
+  {
+   "t": "Laïka a ouvert la route vers l'espace, sans l'avoir choisi. Ça t'inspire quoi ? Dis-le en commentaire. Abonne-toi pour la prochaine histoire.",
+   "sc": "end",
+   "y": [
+    "ROUTE"
+   ],
+   "img": []
+  }
+ ],
+ "v": 2
+}

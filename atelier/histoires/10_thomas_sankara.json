@@ -1,0 +1,172 @@
+{
+ "accroche": "Président à 33 ans. Assassiné à 37.",
+ "titre": "Thomas Sankara — le président intègre",
+ "legende": "Le capitaine qui a rebaptisé son pays Burkina Faso 🇧🇫 #histoirevraie #unevoixunehistoire #sankara #burkinafaso #afrique",
+ "segments": [
+  {
+   "t": "Il a pris le pouvoir à 33 ans. Quatre ans plus tard, il était assassiné.",
+   "say": "Il a pris le pouvoir à trente-trois ans. Quatre ans plus tard, il était assassiné.",
+   "sc": "question",
+   "y": [
+    "ASSASSINÉ"
+   ],
+   "q": "african flag wind",
+   "q2": "flag",
+   "img": []
+  },
+  {
+   "t": "Thomas Sankara naît en 1949 en Haute-Volta, alors colonie française.",
+   "sc": "village",
+   "y": [
+    "SANKARA"
+   ],
+   "cap": "HAUTE-VOLTA · 1949",
+   "q": "african savanna",
+   "q2": "savanna",
+   "img": [
+    "6d7ca558-ec7c-46a1-a8eb-33202585eb76",
+    "bdf18499-f09c-4ca5-819a-27e788e849d2"
+   ]
+  },
+  {
+   "t": "Il devient officier. Un capitaine charismatique, qui joue même de la guitare.",
+   "sc": "band",
+   "y": [
+    "GUITARE"
+   ],
+   "q": "soldiers marching",
+   "q2": "soldiers",
+   "img": [
+    "619da4a6-b37e-41e6-a0de-fc4a699be28f"
+   ]
+  },
+  {
+   "t": "Le 4 août 1983, à 33 ans, il arrive au pouvoir par un coup d'État.",
+   "say": "Le quatre août 1983, à trente-trois ans, il arrive au pouvoir par un coup d'État.",
+   "sc": "court",
+   "y": [
+    "POUVOIR"
+   ],
+   "cap": "1983",
+   "q": "military truck",
+   "q2": "army",
+   "img": [
+    "d0332ee9-1113-427f-a780-c130fd7f5216"
+   ]
+  },
+  {
+   "t": "Un an plus tard, il rebaptise le pays : Burkina Faso, le pays des hommes intègres.",
+   "sc": "year",
+   "p": "1984",
+   "y": [
+    "INTÈGRES"
+   ],
+   "q": "africa landscape sunrise",
+   "q2": "sunrise",
+   "img": [
+    "67dd4751-f4d2-4c68-923a-1eba6d0079fd"
+   ]
+  },
+  {
+   "t": "Il remplace les Mercedes du gouvernement par de petites Renault 5.",
+   "say": "Il remplace les Mercedes du gouvernement par de petites Renault cinq.",
+   "sc": "car",
+   "y": [
+    "RENAULT"
+   ],
+   "q": "small old car",
+   "q2": "car",
+   "img": [
+    "ed7862eb-fcb0-4733-ae39-e9741bce30c9"
+   ]
+  },
+  {
+   "t": "Il lance une vaccination géante : plus de deux millions d'enfants vaccinés en quelques semaines.",
+   "sc": "counter",
+   "p": "2000000|ENFANTS VACCINÉS",
+   "y": [
+    "VACCINÉS"
+   ],
+   "q": "vaccine syringe",
+   "q2": "vaccine",
+   "img": []
+  },
+  {
+   "t": "Il fait planter des millions d'arbres contre l'avancée du désert.",
+   "sc": "village",
+   "y": [
+    "PLANTER"
+   ],
+   "q": "planting trees",
+   "q2": "trees",
+   "img": [
+    "3477ae9b-1b71-4ced-8bb1-9e9814f45f7b"
+   ]
+  },
+  {
+   "t": "Pour les femmes, il combat l'excision et les mariages forcés.",
+   "sc": "village",
+   "y": [
+    "FEMMES"
+   ],
+   "q": "african women walking",
+   "q2": "women",
+   "img": []
+  },
+  {
+   "t": "En 1987, devant les dirigeants africains, il appelle à refuser ensemble de payer la dette.",
+   "sc": "court",
+   "y": [
+    "DETTE"
+   ],
+   "cap": "ADDIS-ABEBA · 1987",
+   "q": "conference hall speech",
+   "q2": "conference",
+   "img": []
+  },
+  {
+   "t": "Le 15 octobre 1987, il est tué lors d'un coup d'État, avec douze compagnons.",
+   "say": "Le quinze octobre 1987, il est tué lors d'un coup d'État, avec douze compagnons.",
+   "sc": "question",
+   "y": [
+    "TUÉ"
+   ],
+   "q": "dark clouds storm",
+   "q2": "storm",
+   "img": []
+  },
+  {
+   "t": "Son frère d'armes, Blaise Compaoré, prend le pouvoir. Il le garde 27 ans.",
+   "say": "Son frère d'armes, Blaise Compaoré, prend le pouvoir. Il le garde vingt-sept ans.",
+   "sc": "duo",
+   "y": [
+    "COMPAORÉ"
+   ],
+   "q": "two men silhouette",
+   "q2": "silhouette",
+   "img": []
+  },
+  {
+   "t": "En 2022, Compaoré, en exil, est condamné par contumace à la prison à vie pour son rôle dans l'assassinat.",
+   "sc": "court",
+   "y": [
+    "VIE"
+   ],
+   "cap": "2022",
+   "q": "courtroom gavel",
+   "q2": "court",
+   "img": []
+  },
+  {
+   "t": "Tu connaissais l'histoire de Thomas Sankara ? Dis-le en commentaire. Abonne-toi pour la prochaine histoire.",
+   "sc": "end",
+   "y": [
+    "SANKARA"
+   ],
+   "q": "sunset silhouette",
+   "q2": "sunset",
+   "img": []
+  }
+ ],
+ "v": 2
+}

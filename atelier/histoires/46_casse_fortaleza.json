@@ -1,0 +1,161 @@
+{
+ "titre": "Fortaleza 2005 — le casse de la Banque centrale du Brésil",
+ "accroche": "Trois tonnes de billets par un tunnel…",
+ "legende": "Plus de 3 tonnes de billets volés par un tunnel 🇧🇷 #histoirevraie #unevoixunehistoire #bresil #casse #fortaleza",
+ "segments": [
+  {
+   "t": "Ils ont volé plus de trois tonnes de billets… en passant par un tunnel creusé sous la rue.",
+   "sc": "question",
+   "y": [
+    "TONNES"
+   ],
+   "q": "bank notes pile",
+   "q2": "money",
+   "img": [
+    "17aade17-f9a7-49ad-9ab4-08a12b95bfe8",
+    "2aa47105-6a16-420a-96bd-bee3e97ab552"
+   ]
+  },
+  {
+   "t": "Fortaleza, au Brésil, 2005. Une petite entreprise s'installe dans une maison, tout près de la Banque centrale.",
+   "say": "Fortaléza, au Brésil, 2005. Une petite entreprise s'installe dans une maison, tout près de la Banque centrale.",
+   "sc": "nightcity",
+   "y": [
+    "BANQUE"
+   ],
+   "cap": "FORTALEZA · 2005",
+   "q": "brazil city street",
+   "q2": "brazil",
+   "img": [
+    "ce077c8b-4bc5-4efb-befe-239f5bf7d0dd",
+    "d4f55879-befd-437f-8e3e-8865d1dc7ee4"
+   ]
+  },
+  {
+   "t": "Officiellement, elle vend du gazon synthétique. Pratique pour expliquer les allées et venues.",
+   "sc": "duo",
+   "y": [
+    "GAZON"
+   ],
+   "q": "artificial grass",
+   "q2": "grass",
+   "img": [
+    "d16342b2-316b-440c-a001-03cd55a12673"
+   ]
+  },
+  {
+   "t": "En réalité, pendant des mois, l'équipe creuse un tunnel de près de 80 mètres.",
+   "say": "En réalité, pendant des mois, l'équipe creuse un tunnel de près de quatre-vingts mètres.",
+   "sc": "counter",
+   "p": "80|MÈTRES DE TUNNEL",
+   "y": [
+    "TUNNEL"
+   ],
+   "q": "digging tunnel",
+   "q2": "tunnel",
+   "img": []
+  },
+  {
+   "t": "Un tunnel étayé, éclairé, qui passe sous une grande avenue.",
+   "sc": "car",
+   "y": [
+    "AVENUE"
+   ],
+   "q": "underground tunnel lights",
+   "q2": "tunnel",
+   "img": [
+    "6c539f65-21d3-46fc-b648-bed28219baa8"
+   ]
+  },
+  {
+   "t": "Un week-end d'août, ils percent le sol de la chambre forte, en béton armé.",
+   "sc": "court",
+   "y": [
+    "PERCENT"
+   ],
+   "cap": "AOÛT 2005",
+   "q": "concrete drilling",
+   "q2": "drill",
+   "img": []
+  },
+  {
+   "t": "Ils remontent des sacs de billets usagés, dont les numéros n'avaient pas été enregistrés.",
+   "sc": "question",
+   "y": [
+    "NUMÉROS"
+   ],
+   "q": "money bags",
+   "q2": "money",
+   "img": [
+    "f2b7c69c-6da4-4b72-a36f-4397695d2332"
+   ]
+  },
+  {
+   "t": "Le lundi matin, les employés ouvrent la chambre forte et découvrent un trou dans le sol.",
+   "sc": "newspaper",
+   "p": "LA BANQUE CENTRALE DÉVALISÉE",
+   "y": [
+    "LUNDI"
+   ],
+   "q": "empty bank vault",
+   "q2": "vault",
+   "img": []
+  },
+  {
+   "t": "Le butin : environ 165 millions de reais, près de 70 millions de dollars de l'époque.",
+   "say": "Le butin : environ cent soixante-cinq millions de réaïs, près de soixante-dix millions de dollars de l'époque.",
+   "sc": "year",
+   "p": "3,5 TONNES",
+   "y": [
+    "BUTIN"
+   ],
+   "q": "money counting machine",
+   "q2": "money",
+   "img": []
+  },
+  {
+   "t": "L'un des plus gros casses de l'histoire du Brésil.",
+   "sc": "nightcity",
+   "y": [
+    "BRÉSIL"
+   ],
+   "q": "bank building",
+   "q2": "bank",
+   "img": [
+    "29864d82-6cc3-47da-8ee3-f4088b96eaa0",
+    "4d3895d5-02db-40cf-a74e-a70bf72952c8"
+   ]
+  },
+  {
+   "t": "La police remonte la piste. Des dizaines de personnes sont arrêtées et condamnées.",
+   "sc": "prison",
+   "y": [
+    "DIZAINES"
+   ],
+   "q": "police lights night",
+   "q2": "police",
+   "img": []
+  },
+  {
+   "t": "Pourtant, la plus grande partie de l'argent n'a jamais été retrouvée.",
+   "sc": "question",
+   "y": [
+    "JAMAIS"
+   ],
+   "q": "money burning",
+   "q2": "money",
+   "img": []
+  },
+  {
+   "t": "Où est passé tout cet argent, selon toi ? Dis-le en commentaire. Abonne-toi pour la prochaine histoire.",
+   "sc": "end",
+   "y": [
+    "ARGENT"
+   ],
+   "q": "sunset silhouette",
+   "q2": "sunset",
+   "img": []
+  }
+ ],
+ "v": 2
+}

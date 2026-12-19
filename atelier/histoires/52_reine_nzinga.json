@@ -1,0 +1,131 @@
+{
+ "titre": "Nzinga — la reine qui a tenu tête au Portugal",
+ "accroche": "Pas de chaise pour elle ? Mauvaise idée…",
+ "legende": "La reine d'Angola qui a défié le Portugal pendant 30 ans 👑 #histoirevraie #unevoixunehistoire #nzinga #angola #pourtoi",
+ "segments": [
+  {
+   "t": "On a refusé de lui donner une chaise. Sa réponse est entrée dans l'histoire.",
+   "sc": "question",
+   "y": [
+    "CHAISE"
+   ],
+   "img": []
+  },
+  {
+   "t": "1622, à Luanda. Nzinga, sœur du roi du Ndongo, vient négocier avec le gouverneur portugais.",
+   "sc": "year",
+   "p": "1622",
+   "y": [
+    "NZINGA"
+   ],
+   "cap": "LUANDA · 1622",
+   "img": []
+  },
+  {
+   "t": "Son royaume, dans l’actuel Angola, est ravagé par la traite des esclaves.",
+   "sc": "village",
+   "y": [
+    "TRAITE"
+   ],
+   "img": [
+    "ee2fea7a-42f6-42af-8ca9-556cdf4e9eea"
+   ]
+  },
+  {
+   "t": "Le gouverneur est assis dans un fauteuil. Pour elle, seulement un tapis par terre.",
+   "sc": "court",
+   "y": [
+    "TAPIS"
+   ],
+   "img": []
+  },
+  {
+   "t": "D'après les récits, une de ses servantes se met à genoux, et Nzinga s'assoit sur son dos.",
+   "sc": "duo",
+   "y": [
+    "GENOUX"
+   ],
+   "img": []
+  },
+  {
+   "t": "Elle négocie d'égal à égal et se fait même baptiser.",
+   "sc": "court",
+   "y": [
+    "BAPTISER"
+   ],
+   "img": []
+  },
+  {
+   "t": "Mais la paix ne dure pas. Vers 1624, à la mort de son frère, elle prend le pouvoir.",
+   "sc": "year",
+   "p": "1624",
+   "y": [
+    "POUVOIR"
+   ],
+   "img": [
+    "213bc565-f1bd-49a0-bc44-d9361aae7991"
+   ]
+  },
+  {
+   "t": "Une femme sur le trône ? Les Portugais l'attaquent.",
+   "sc": "duo",
+   "y": [
+    "TRÔNE"
+   ],
+   "img": [
+    "67b7bece-1d06-4f8b-95c5-0ad8ef81e5f1"
+   ]
+  },
+  {
+   "t": "Chassée, elle conquiert le royaume voisin de Matamba et en fait sa forteresse.",
+   "sc": "village",
+   "y": [
+    "MATAMBA"
+   ],
+   "img": []
+  },
+  {
+   "t": "Elle s'allie aux Hollandais, ennemis du Portugal, et mène elle-même ses troupes.",
+   "sc": "sea",
+   "y": [
+    "HOLLANDAIS"
+   ],
+   "img": []
+  },
+  {
+   "t": "Pendant plus de trente ans, elle résiste.",
+   "sc": "counter",
+   "p": "30|ANS DE RÉSISTANCE",
+   "y": [
+    "RÉSISTE"
+   ],
+   "img": []
+  },
+  {
+   "t": "Dans les années 1650, le Portugal finit par signer la paix avec elle.",
+   "sc": "newspaper",
+   "p": "LA PAIX AVEC NZINGA",
+   "y": [
+    "PAIX"
+   ],
+   "img": []
+  },
+  {
+   "t": "Elle meurt en 1663, toujours reine. En Angola, elle est aujourd'hui une héroïne nationale.",
+   "sc": "village",
+   "y": [
+    "HÉROÏNE"
+   ],
+   "img": []
+  },
+  {
+   "t": "Tu connaissais la reine Nzinga ? Dis-le en commentaire. Abonne-toi pour la prochaine histoire.",
+   "sc": "end",
+   "y": [
+    "NZINGA"
+   ],
+   "img": []
+  }
+ ],
+ "v": 2
+}

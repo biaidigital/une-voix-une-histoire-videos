@@ -1,0 +1,145 @@
+{
+ "titre": "Juliane Koepcke — tombée du ciel en 1971",
+ "accroche": "Elle est tombée du ciel… et a survécu.",
+ "legende": "Seule survivante, seule dans la jungle 🌳 #histoirevraie #unevoixunehistoire #survie #amazonie #pourtoi",
+ "segments": [
+  {
+   "t": "Elle avait 17 ans. Elle est tombée d'un avion, à environ 3 000 mètres… et elle a survécu.",
+   "say": "Elle avait dix-sept ans. Elle est tombée d'un avion, à environ trois mille mètres… et elle a survécu.",
+   "sc": "question",
+   "y": [
+    "SURVÉCU"
+   ],
+   "img": [
+    "6bf53856-c879-40e8-8d58-e557ed728143",
+    "d26a580b-86ba-48db-b712-87e6bb2b791f"
+   ]
+  },
+  {
+   "t": "24 décembre 1971. Juliane Koepcke s'envole de Lima, au Pérou, avec sa mère.",
+   "say": "Le 24 décembre 1971. Julianne Keupké s'envole de Lima, au Pérou, avec sa mère.",
+   "sc": "airport",
+   "p": "VOL 508|PUCALLPA|24 DÉC",
+   "y": [
+    "MÈRE"
+   ],
+   "cap": "LIMA · 1971",
+   "img": [
+    "57398171-183f-4d3f-92a3-40f1cd55fb27"
+   ]
+  },
+  {
+   "t": "Direction la forêt amazonienne, où travaillent ses parents biologistes.",
+   "sc": "airport",
+   "p": "VOL 508|PUCALLPA|EMBARQUEMENT",
+   "y": [
+    "AMAZONIENNE"
+   ],
+   "img": [
+    "4d806023-bc3e-466a-a815-85522f656419"
+   ]
+  },
+  {
+   "t": "En plein orage, la foudre frappe l'avion. Il se brise en plein ciel.",
+   "sc": "question",
+   "y": [
+    "FOUDRE"
+   ],
+   "img": [
+    "02d719b9-9c9f-414f-931c-27e81ff69a91",
+    "56d90968-f596-4741-beea-ae53b92ed6ce"
+   ]
+  },
+  {
+   "t": "Juliane tombe, toujours attachée à sa rangée de sièges.",
+   "say": "Julianne tombe, toujours attachée à sa rangée de sièges.",
+   "sc": "year",
+   "p": "3000 M",
+   "y": [
+    "ATTACHÉE"
+   ],
+   "img": []
+  },
+  {
+   "t": "Elle se réveille seule dans la forêt, une clavicule cassée. Sa mère n'est nulle part.",
+   "sc": "question",
+   "y": [
+    "SEULE"
+   ],
+   "img": [
+    "4d257459-d969-45f3-85e7-883e62bc038b",
+    "c3af305e-5c22-43c6-a2e2-acb63b8a9b0c"
+   ]
+  },
+  {
+   "t": "Mais son père lui a appris une règle : dans la jungle, il faut suivre les cours d'eau.",
+   "sc": "duo",
+   "y": [
+    "SUIVRE"
+   ],
+   "img": [
+    "700e1857-aebd-4fac-aa76-9497dbf722f5",
+    "f945ecd2-61d3-454d-a7b2-3ee7b8da6dbb"
+   ]
+  },
+  {
+   "t": "Alors elle marche dans les ruisseaux, sans lunettes, avec une seule sandale.",
+   "sc": "counter",
+   "p": "10|JOURS DANS LA JUNGLE",
+   "y": [
+    "SANDALE"
+   ],
+   "img": []
+  },
+  {
+   "t": "Au bout d'une dizaine de jours, elle trouve une cabane au bord d'une rivière.",
+   "sc": "village",
+   "y": [
+    "CABANE"
+   ],
+   "img": [
+    "604990ac-4b32-4b2c-a98f-03a503ff05b5",
+    "56c3a417-e440-49b4-b395-7b4fe353c142"
+   ]
+  },
+  {
+   "t": "Des bûcherons arrivent, la soignent et l'emmènent jusqu'aux secours.",
+   "sc": "village",
+   "y": [
+    "BÛCHERONS"
+   ],
+   "img": [
+    "22647e6b-01fc-4244-a39d-d19a6d9d066e"
+   ]
+  },
+  {
+   "t": "Il y avait 92 personnes à bord. Juliane est la seule survivante.",
+   "say": "Il y avait quatre-vingt-douze personnes à bord. Julianne est la seule survivante.",
+   "sc": "newspaper",
+   "p": "UNE SEULE SURVIVANTE",
+   "y": [
+    "SURVIVANTE"
+   ],
+   "img": []
+  },
+  {
+   "t": "Et le plus fou : elle est devenue biologiste, et dirige la station de ses parents.",
+   "sc": "question",
+   "y": [
+    "BIOLOGISTE"
+   ],
+   "img": [
+    "62fbd773-e034-49f2-8df8-35f82269a64f"
+   ]
+  },
+  {
+   "t": "Toi, tu aurais tenu combien de jours ? Dis-le en commentaire. Abonne-toi pour la prochaine histoire.",
+   "sc": "end",
+   "y": [
+    "COMMENTAIRE"
+   ],
+   "img": []
+  }
+ ],
+ "v": 2
+}

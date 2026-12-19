@@ -1,0 +1,129 @@
+{
+ "titre": "Abebe Bikila — le marathon pieds nus",
+ "accroche": "Il a gagné les JO… pieds nus…",
+ "legende": "42 kilomètres pieds nus et une médaille d'or 🏅 #histoirevraie #unevoixunehistoire #abebebikila #ethiopie #pourtoi",
+ "segments": [
+  {
+   "t": "Il a couru 42 kilomètres pieds nus. Et il a battu le monde entier.",
+   "sc": "question",
+   "y": [
+    "PIEDS"
+   ],
+   "img": []
+  },
+  {
+   "t": "Rome, septembre 1960. Jeux olympiques. Au départ du marathon, un inconnu : Abebe Bikila, soldat de la garde impériale éthiopienne.",
+   "sc": "year",
+   "p": "1960",
+   "y": [
+    "BIKILA"
+   ],
+   "cap": "ROME · 1960",
+   "img": [
+    "8ee543de-bfa7-4cd3-b92e-b033d2add141",
+    "e64a73f7-c12d-4501-9145-f097d14d7868"
+   ]
+  },
+  {
+   "t": "Il n'était même pas prévu dans l'équipe. Il remplace un coureur blessé.",
+   "sc": "question",
+   "y": [
+    "REMPLACE"
+   ],
+   "img": []
+  },
+  {
+   "t": "Problème : les chaussures qu'on lui fournit lui font mal aux pieds.",
+   "sc": "duo",
+   "y": [
+    "CHAUSSURES"
+   ],
+   "img": []
+  },
+  {
+   "t": "Alors il décide de courir comme à l'entraînement : pieds nus.",
+   "sc": "city",
+   "y": [
+    "NUS"
+   ],
+   "img": []
+  },
+  {
+   "t": "La course a lieu le soir, dans les rues de Rome éclairées par des torches.",
+   "sc": "nightcity",
+   "y": [
+    "TORCHES"
+   ],
+   "img": []
+  },
+  {
+   "t": "Il passe devant l'obélisque d'Axoum, que l'Italie avait pris à l'Éthiopie en 1937.",
+   "sc": "museum",
+   "y": [
+    "AXOUM"
+   ],
+   "img": [
+    "c008ae5b-0799-4789-924a-1e3b54bb51d6"
+   ]
+  },
+  {
+   "t": "C'est là, dans le dernier kilomètre, qu'il lâche son rival marocain.",
+   "sc": "duo",
+   "y": [
+    "RIVAL"
+   ],
+   "img": []
+  },
+  {
+   "t": "Il gagne en record du monde. Premier champion olympique d'Afrique noire.",
+   "sc": "counter",
+   "p": "1|MÉDAILLE D'OR",
+   "y": [
+    "RECORD"
+   ],
+   "img": [
+    "c9e6d6a6-7a9a-4d5d-87c1-425a21e02f82"
+   ]
+  },
+  {
+   "t": "Quatre ans plus tard, à Tokyo, il gagne encore, avec des chaussures cette fois, quelques semaines après une opération de l'appendicite.",
+   "sc": "year",
+   "p": "1964",
+   "y": [
+    "TOKYO"
+   ],
+   "cap": "TOKYO · 1964",
+   "img": [
+    "51aa3204-5797-4b0d-b9fd-f33247b797d8",
+    "b5ae36b8-85bf-4b3b-a209-3582e3c3d2d0"
+   ]
+  },
+  {
+   "t": "Il est le premier à gagner deux marathons olympiques d'affilée.",
+   "sc": "crowd",
+   "y": [
+    "DEUX"
+   ],
+   "img": []
+  },
+  {
+   "t": "Il meurt en 1973, à 41 ans, des suites d'un accident de voiture. Mais en Éthiopie, il est resté un héros.",
+   "sc": "village",
+   "y": [
+    "HÉROS"
+   ],
+   "img": [
+    "ee25e761-73b5-4f9f-9fc2-65d9704204bf"
+   ]
+  },
+  {
+   "t": "Tu aurais osé courir pieds nus ? Dis-le en commentaire. Abonne-toi pour la prochaine histoire.",
+   "sc": "end",
+   "y": [
+    "OSÉ"
+   ],
+   "img": []
+  }
+ ],
+ "v": 2
+}

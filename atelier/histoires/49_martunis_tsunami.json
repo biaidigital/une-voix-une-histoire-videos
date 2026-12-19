@@ -1,0 +1,166 @@
+{
+ "titre": "Martunis — l'enfant au maillot du Portugal",
+ "accroche": "Trois semaines seul, en maillot du Portugal",
+ "legende": "Le petit survivant au maillot du Portugal 🇵🇹 #histoirevraie #unevoixunehistoire #martunis #ronaldo #football",
+ "segments": [
+  {
+   "t": "Un enfant de 7 ans a survécu près de trois semaines seul après le tsunami. Et c'est son maillot de foot qui l'a fait connaître.",
+   "say": "Un enfant de sept ans a survécu près de trois semaines seul après le tsunami. Et c'est son maillot de foot qui l'a fait connaître.",
+   "sc": "question",
+   "y": [
+    "MAILLOT"
+   ],
+   "q": "football jersey",
+   "q2": "football",
+   "img": [
+    "e307d9e0-c976-46f0-aeef-29cc88996419",
+    "5a273139-63c9-42b6-a411-3ed7f78bcc34"
+   ]
+  },
+  {
+   "t": "26 décembre 2004. Un immense tsunami frappe l'océan Indien.",
+   "say": "Vingt-six décembre 2004. Un immense tsunami frappe l'océan Indien.",
+   "sc": "sea",
+   "y": [
+    "TSUNAMI"
+   ],
+   "cap": "26 DÉC. 2004",
+   "q": "tsunami waves",
+   "q2": "waves",
+   "img": [
+    "e0001f01-f3a3-415f-9243-b2280f88baee",
+    "274daab5-2ab6-4931-acb7-2a91b41707d4"
+   ]
+  },
+  {
+   "t": "Il fait plus de 200 000 victimes, dans une douzaine de pays.",
+   "say": "Il fait plus de deux cent mille victimes, dans une douzaine de pays.",
+   "sc": "newspaper",
+   "p": "TSUNAMI DANS L'OCÉAN INDIEN",
+   "y": [
+    "VICTIMES"
+   ],
+   "q": "flood destruction",
+   "q2": "flood",
+   "img": [
+    "066dda5b-4aa3-439d-b4f1-0c965939c15c"
+   ]
+  },
+  {
+   "t": "En Indonésie, à Banda Aceh, un petit garçon, Martunis, est emporté par les vagues.",
+   "say": "En Indonésie, à Banda Atché, un petit garçon, Martunis, est emporté par les vagues.",
+   "sc": "sea",
+   "y": [
+    "MARTUNIS"
+   ],
+   "cap": "INDONÉSIE",
+   "q": "indonesia coast",
+   "q2": "beach",
+   "img": [
+    "330e76a0-c8c6-48c6-8430-d592d2d6c696",
+    "aa05b5ff-ab65-4317-84b5-4054978422da"
+   ]
+  },
+  {
+   "t": "Il survit, mais se retrouve seul, sans personne pour l'aider.",
+   "sc": "question",
+   "y": [
+    "SEUL"
+   ],
+   "q": "destroyed city",
+   "q2": "ruins",
+   "img": []
+  },
+  {
+   "t": "Pendant près de trois semaines, il tient bon, en trouvant de quoi boire et manger.",
+   "sc": "year",
+   "p": "3 SEMAINES",
+   "y": [
+    "BON"
+   ],
+   "q": "child walking alone",
+   "q2": "child",
+   "img": []
+  },
+  {
+   "t": "Une équipe de télévision finit par le retrouver. Il porte un maillot de l'équipe du Portugal.",
+   "sc": "newspaper",
+   "p": "LE PETIT AU MAILLOT",
+   "y": [
+    "PORTUGAL"
+   ],
+   "q": "tv camera crew",
+   "q2": "camera",
+   "img": []
+  },
+  {
+   "t": "Les images font le tour du monde, jusqu'au Portugal.",
+   "sc": "studio",
+   "y": [
+    "MONDE"
+   ],
+   "q": "tv news screens",
+   "q2": "television",
+   "img": []
+  },
+  {
+   "t": "Cristiano Ronaldo est touché par son histoire.",
+   "sc": "duo",
+   "y": [
+    "RONALDO"
+   ],
+   "q": "football stadium",
+   "q2": "stadium",
+   "img": [
+    "d01812b6-db1a-4668-82cd-bdbf63b777b3"
+   ]
+  },
+  {
+   "t": "En 2005, Martunis est invité au Portugal. Et Ronaldo vient lui-même le voir en Indonésie.",
+   "sc": "airport",
+   "p": "LISBONNE|JAKARTA|BANDA ACEH",
+   "y": [
+    "INVITÉ"
+   ],
+   "q": "airplane flying",
+   "q2": "airplane",
+   "img": [
+    "83cf2221-dc58-4c86-99f4-ab2b599e4baa"
+   ]
+  },
+  {
+   "t": "Martunis retrouve son père, qui a survécu. Mais sa mère, elle, n'a pas survécu.",
+   "sc": "village",
+   "y": [
+    "PÈRE"
+   ],
+   "q": "father son hug",
+   "q2": "hug",
+   "img": []
+  },
+  {
+   "t": "En 2015, dix ans plus tard, il intègre le centre de formation du Sporting, le club où Ronaldo a débuté.",
+   "sc": "year",
+   "p": "2015",
+   "y": [
+    "SPORTING"
+   ],
+   "q": "kids football training",
+   "q2": "football",
+   "img": [
+    "84aec1f9-8e40-4fc1-946b-cf01b7d42cb5"
+   ]
+  },
+  {
+   "t": "Un maillot de foot, et toute une vie qui change. Tu connaissais l'histoire de Martunis ? Dis-le en commentaire. Abonne-toi pour la prochaine histoire.",
+   "sc": "end",
+   "y": [
+    "MARTUNIS"
+   ],
+   "q": "sunset silhouette",
+   "q2": "sunset",
+   "img": []
+  }
+ ],
+ "v": 2
+}

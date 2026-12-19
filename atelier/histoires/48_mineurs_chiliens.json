@@ -1,0 +1,177 @@
+{
+ "titre": "Les 33 mineurs chiliens — 69 jours sous terre",
+ "accroche": "33 hommes à 700 mètres sous terre",
+ "legende": "69 jours au fond d'une mine ⛏️ #histoirevraie #unevoixunehistoire #chili #mineurs #survie",
+ "segments": [
+  {
+   "t": "Trente-trois hommes coincés à 700 mètres sous terre. Pendant 17 jours, personne ne sait s'ils sont vivants.",
+   "say": "Trente-trois hommes coincés à sept cents mètres sous terre. Pendant dix-sept jours, personne ne sait s'ils sont vivants.",
+   "sc": "question",
+   "y": [
+    "VIVANTS"
+   ],
+   "q": "mine tunnel dark",
+   "q2": "mine",
+   "img": [
+    "91adf84e-305f-4543-87f8-dc403496c906",
+    "124b7269-4272-45e0-8c6f-4c3893db1b34"
+   ]
+  },
+  {
+   "t": "Chili, 5 août 2010. La mine de San José, dans le désert d'Atacama.",
+   "say": "Chili, cinq août 2010. La mine de San José, dans le désert d'Atacama.",
+   "sc": "mountain",
+   "y": [
+    "DÉSERT"
+   ],
+   "cap": "CHILI · 2010",
+   "q": "atacama desert",
+   "q2": "desert",
+   "img": [
+    "97da004f-518c-43d5-8386-d122b7fb8b8d"
+   ]
+  },
+  {
+   "t": "Un éboulement bloque la galerie. Trente-trois mineurs sont piégés au fond.",
+   "sc": "counter",
+   "p": "700|MÈTRES SOUS TERRE",
+   "y": [
+    "PIÉGÉS"
+   ],
+   "q": "rock collapse dust",
+   "q2": "rocks",
+   "img": []
+  },
+  {
+   "t": "Ils se réfugient dans un abri, avec très peu de provisions.",
+   "sc": "prison",
+   "y": [
+    "ABRI"
+   ],
+   "q": "miners underground",
+   "q2": "miners",
+   "img": []
+  },
+  {
+   "t": "Selon leurs récits, ils se rationnent : quelques cuillères de thon tous les deux jours.",
+   "sc": "question",
+   "y": [
+    "THON"
+   ],
+   "q": "canned food",
+   "q2": "food",
+   "img": []
+  },
+  {
+   "t": "En surface, des sondes forent pour les trouver. Les jours passent.",
+   "sc": "mountain",
+   "y": [
+    "SONDES"
+   ],
+   "q": "drilling rig",
+   "q2": "drilling",
+   "img": []
+  },
+  {
+   "t": "22 août. Une sonde remonte avec un petit papier attaché.",
+   "say": "Vingt-deux août. Une sonde remonte avec un petit papier attaché.",
+   "sc": "year",
+   "p": "17 JOURS",
+   "y": [
+    "PAPIER"
+   ],
+   "q": "drill machine",
+   "q2": "drill",
+   "img": []
+  },
+  {
+   "t": "Écrit en rouge : « Nous allons bien dans le refuge, les 33 ».",
+   "say": "Écrit en rouge : « Nous allons bien dans le refuge, les trente-trois ».",
+   "sc": "newspaper",
+   "p": "NOUS ALLONS BIEN",
+   "y": [
+    "BIEN"
+   ],
+   "q": "handwritten note",
+   "q2": "note",
+   "img": []
+  },
+  {
+   "t": "Le Chili explose de joie. Mais il faut encore les sortir de là.",
+   "sc": "crowd",
+   "y": [
+    "JOIE"
+   ],
+   "q": "crowd celebrating",
+   "q2": "celebration",
+   "img": []
+  },
+  {
+   "t": "Par un petit conduit, on leur envoie de la nourriture, des médicaments et des lettres.",
+   "sc": "question",
+   "y": [
+    "LETTRES"
+   ],
+   "q": "rope pulley",
+   "q2": "rope",
+   "img": []
+  },
+  {
+   "t": "Pendant des semaines, les équipes creusent un puits de secours.",
+   "sc": "mountain",
+   "y": [
+    "PUITS"
+   ],
+   "q": "construction drilling",
+   "q2": "construction",
+   "img": []
+  },
+  {
+   "t": "Mi-octobre, une capsule baptisée Fénix les remonte un par un.",
+   "say": "Mi-octobre, une capsule baptisée Phénix les remonte un par un.",
+   "sc": "year",
+   "p": "OCTOBRE 2010",
+   "y": [
+    "FÉNIX"
+   ],
+   "q": "mining shaft",
+   "q2": "mine",
+   "img": []
+  },
+  {
+   "t": "Le dernier à sortir est leur chef d'équipe, Luis Urzúa.",
+   "say": "Le dernier à sortir est leur chef d'équipe, Louis Ourzoua.",
+   "sc": "crowd",
+   "y": [
+    "DERNIER"
+   ],
+   "q": "miner helmet light",
+   "q2": "miner",
+   "img": []
+  },
+  {
+   "t": "Les trente-trois sont vivants, après 69 jours sous terre.",
+   "say": "Les trente-trois sont vivants, après soixante-neuf jours sous terre.",
+   "sc": "counter",
+   "p": "69|JOURS SOUS TERRE",
+   "y": [
+    "VIVANTS"
+   ],
+   "q": "family hug",
+   "q2": "hug",
+   "img": []
+  },
+  {
+   "t": "Tu aurais tenu, toi, 69 jours dans le noir ? Dis-le en commentaire. Abonne-toi pour la prochaine histoire.",
+   "say": "Tu aurais tenu, toi, soixante-neuf jours dans le noir ? Dis-le en commentaire. Abonne-toi pour la prochaine histoire.",
+   "sc": "end",
+   "y": [
+    "TENU"
+   ],
+   "q": "desert sunset",
+   "q2": "sunset",
+   "img": []
+  }
+ ],
+ "v": 2
+}

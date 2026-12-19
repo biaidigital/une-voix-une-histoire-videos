@@ -1,0 +1,116 @@
+{
+ "titre": "Le casse du musée Gardner — Boston, 1990",
+ "accroche": "Des cadres vides depuis 1990…",
+ "legende": "Le plus grand vol d'art de l'histoire… toujours pas résolu 🖼️ #histoirevraie #unevoixunehistoire #boston #mystere #pourtoi",
+ "segments": [
+  {
+   "t": "Dans ce musée de Boston, des cadres vides sont accrochés aux murs. Depuis plus de trente ans.",
+   "sc": "museum",
+   "y": [
+    "vides"
+   ],
+   "p": "vide",
+   "img": []
+  },
+  {
+   "t": "Nuit du 18 mars 1990. Deux hommes en uniforme de policier sonnent à la porte du musée Isabella Stewart Gardner.",
+   "sc": "year",
+   "y": [
+    "nuit"
+   ],
+   "p": "1990",
+   "cap": "BOSTON · 1990",
+   "img": [
+    "e2876303-299c-46a4-8221-fd0e66eb9243",
+    "04b88e7d-b824-4edf-8bac-33735060a0cc"
+   ]
+  },
+  {
+   "t": "Ils disent répondre à un appel. Le gardien de nuit les laisse entrer.",
+   "sc": "duo",
+   "y": [
+    "entrer"
+   ],
+   "img": []
+  },
+  {
+   "t": "Erreur fatale. Les deux gardiens sont menottés et attachés au sous-sol.",
+   "sc": "prison",
+   "y": [
+    "sous-sol"
+   ],
+   "img": []
+  },
+  {
+   "t": "Les faux policiers restent dans le musée pendant 81 minutes.",
+   "sc": "counter",
+   "y": [
+    "minutes"
+   ],
+   "p": "81|MINUTES DANS LE MUSÉE",
+   "img": []
+  },
+  {
+   "t": "Ils emportent treize œuvres. Parmi elles, la seule marine connue de Rembrandt.",
+   "sc": "museum",
+   "y": [
+    "Rembrandt"
+   ],
+   "img": []
+  },
+  {
+   "t": "Et Le Concert de Vermeer, l'un des tableaux volés les plus précieux au monde.",
+   "sc": "museum",
+   "y": [
+    "Vermeer"
+   ],
+   "img": [
+    "26ecdd97-4288-41b7-aa3b-fb2e77c323f8"
+   ]
+  },
+  {
+   "t": "Le butin est estimé à environ 500 millions de dollars.",
+   "sc": "newspaper",
+   "y": [
+    "millions"
+   ],
+   "p": "500 MILLIONS DE DOLLARS",
+   "img": []
+  },
+  {
+   "t": "Des décennies d'enquête. Des suspects, des pistes, des rumeurs. Mais toujours rien.",
+   "sc": "question",
+   "y": [
+    "rien"
+   ],
+   "img": []
+  },
+  {
+   "t": "Aujourd'hui, le musée offre dix millions de dollars de récompense.",
+   "sc": "counter",
+   "y": [
+    "récompense"
+   ],
+   "p": "10000000|DOLLARS DE RÉCOMPENSE",
+   "img": []
+  },
+  {
+   "t": "Et les cadres restent vides : le testament de la fondatrice interdit de changer la collection.",
+   "sc": "museum",
+   "y": [
+    "testament"
+   ],
+   "p": "vide",
+   "img": []
+  },
+  {
+   "t": "Où sont ces tableaux selon toi ? Dis-le en commentaire. Abonne-toi pour la prochaine histoire.",
+   "sc": "end",
+   "y": [
+    "tableaux"
+   ],
+   "img": []
+  }
+ ],
+ "v": 2
+}

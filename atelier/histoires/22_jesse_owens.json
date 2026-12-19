@@ -1,0 +1,183 @@
+{
+ "accroche": "Il a gâché la vitrine des nazis.",
+ "titre": "Jesse Owens — Berlin 1936",
+ "legende": "4 médailles d'or chez les nazis… et la vraie humiliation est venue d'ailleurs 🏅 #histoirevraie #unevoixunehistoire #jesseowens #jo #pourtoi",
+ "segments": [
+  {
+   "t": "Les nazis voulaient montrer leur supériorité. Un petit-fils d'esclaves a gâché la fête.",
+   "sc": "question",
+   "y": [
+    "GÂCHÉ"
+   ],
+   "q": "athlete running track",
+   "q2": "running",
+   "img": [
+    "64164cdc-872d-4449-924a-3efc8a1680b1",
+    "da0fdb40-6c60-47d0-a9c1-58b2c3a51e40"
+   ]
+  },
+  {
+   "t": "James Cleveland Owens naît en 1913 en Alabama, dans une famille pauvre.",
+   "say": "Djèmz Clivlènde Ôwènz naît en 1913 en Alabama, dans une famille pauvre.",
+   "sc": "year",
+   "p": "1913",
+   "y": [
+    "PAUVRE"
+   ],
+   "cap": "ALABAMA · 1913",
+   "q": "cotton field",
+   "q2": "farm",
+   "img": [
+    "fa7287cf-3c18-4b09-ad83-815bc71d9bf0",
+    "583a061f-1946-4a60-a7d0-18fa781c9a77"
+   ]
+  },
+  {
+   "t": "À l'école, il se présente : J.C. Sa maîtresse comprend Jesse. Le surnom reste.",
+   "say": "À l'école, il se présente : Djé Ci. Sa maîtresse comprend Djessi. Le surnom reste.",
+   "sc": "question",
+   "y": [
+    "JESSE"
+   ],
+   "q": "old school classroom",
+   "q2": "classroom",
+   "img": []
+  },
+  {
+   "t": "En 1935, en moins d'une heure, il bat plusieurs records du monde.",
+   "sc": "counter",
+   "p": "45|MINUTES",
+   "y": [
+    "RECORDS"
+   ],
+   "q": "stopwatch closeup",
+   "q2": "stopwatch",
+   "img": []
+  },
+  {
+   "t": "Berlin, 1936. Les nazis veulent faire des Jeux olympiques une vitrine.",
+   "sc": "year",
+   "p": "1936",
+   "y": [
+    "VITRINE"
+   ],
+   "cap": "BERLIN · 1936",
+   "q": "olympic stadium",
+   "q2": "stadium",
+   "img": [
+    "e4c48d19-4fb6-42ab-9f23-fe6c2467b5aa",
+    "01f9033f-443f-4b25-bbbd-5bca4a4b5881"
+   ]
+  },
+  {
+   "t": "Owens gagne le 100 mètres. Puis le saut en longueur.",
+   "say": "Ôwènz gagne le cent mètres. Puis le saut en longueur.",
+   "sc": "crowd",
+   "y": [
+    "LONGUEUR"
+   ],
+   "q": "sprinter starting blocks",
+   "q2": "sprint",
+   "img": [
+    "194e02e5-0aaa-419b-8068-b77ddb3f6bc5",
+    "b6d57b69-fdeb-4313-b712-3a616ab8e539",
+    "ad9bd4ac-a6d8-43e9-82c5-e6016e9d1789"
+   ]
+  },
+  {
+   "t": "Son rival allemand, Luz Long, est le premier à le féliciter. Ils deviennent amis.",
+   "say": "Son rival allemand, Louts Long, est le premier à le féliciter. Ils deviennent amis.",
+   "sc": "duo",
+   "y": [
+    "AMIS"
+   ],
+   "q": "long jump sand",
+   "q2": "long jump",
+   "img": [
+    "628c2ceb-0171-443c-8c2b-3ec1596475f0"
+   ]
+  },
+  {
+   "t": "Puis le 200 mètres, et le relais. Quatre médailles d'or.",
+   "say": "Puis le deux cents mètres, et le relais. Quatre médailles d'or.",
+   "sc": "counter",
+   "p": "4|MÉDAILLES D'OR",
+   "y": [
+    "QUATRE"
+   ],
+   "q": "gold medal",
+   "q2": "medal",
+   "img": [
+    "5c8f1875-8161-4eb0-b79e-71f160c8b158"
+   ]
+  },
+  {
+   "t": "Et Hitler ? La légende dit qu'il a refusé de lui serrer la main.",
+   "sc": "question",
+   "y": [
+    "LÉGENDE"
+   ],
+   "q": "handshake closeup",
+   "q2": "handshake",
+   "img": []
+  },
+  {
+   "t": "En réalité, le Comité olympique lui a imposé : féliciter tout le monde, ou personne. Il a choisi personne.",
+   "sc": "court",
+   "y": [
+    "RÉALITÉ"
+   ],
+   "q": "old stadium crowd",
+   "q2": "crowd",
+   "img": []
+  },
+  {
+   "t": "Owens le dira : le vrai affront est venu de chez lui.",
+   "say": "Ôwènz le dira : le vrai affront est venu de chez lui.",
+   "sc": "newspaper",
+   "p": "OWENS, HÉROS DE BERLIN",
+   "y": [
+    "AFFRONT"
+   ],
+   "q": "vintage newspaper",
+   "q2": "newspaper",
+   "img": []
+  },
+  {
+   "t": "Roosevelt ne l'invite pas à la Maison-Blanche. Et à New York, pour sa propre fête, il doit prendre l'ascenseur de service.",
+   "sc": "nightcity",
+   "y": [
+    "SERVICE"
+   ],
+   "cap": "NEW YORK · 1936",
+   "q": "new york elevator",
+   "q2": "elevator",
+   "img": [
+    "17d2eb78-89a1-482b-b2b8-d96f4a5ee782",
+    "555e4959-ee86-4c13-ac95-9d6d8643d1ca"
+   ]
+  },
+  {
+   "t": "En 1976 seulement, il reçoit la médaille présidentielle de la Liberté.",
+   "sc": "year",
+   "p": "1976",
+   "y": [
+    "LIBERTÉ"
+   ],
+   "q": "medal ceremony",
+   "q2": "medal",
+   "img": []
+  },
+  {
+   "t": "Aucun merci de son pays : tu en penses quoi ? Dis-le en commentaire. Abonne-toi pour la prochaine histoire.",
+   "sc": "end",
+   "y": [
+    "MERCI"
+   ],
+   "q": "sunset silhouette",
+   "q2": "sunset",
+   "img": []
+  }
+ ],
+ "v": 2
+}

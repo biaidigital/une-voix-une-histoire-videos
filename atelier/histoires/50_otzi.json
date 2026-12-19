@@ -1,0 +1,178 @@
+{
+ "titre": "Ötzi — l'homme des glaces",
+ "accroche": "5 300 ans dans la glace…",
+ "legende": "5 300 ans dans la glace… et une flèche 🏔️ #histoirevraie #unevoixunehistoire #otzi #prehistoire #mystere",
+ "segments": [
+  {
+   "t": "Des randonneurs trouvent un corps dans la glace. Ils pensent à un accident récent. Il a 5 300 ans.",
+   "say": "Des randonneurs trouvent un corps dans la glace. Ils pensent à un accident récent. Il a cinq mille trois cents ans.",
+   "sc": "question",
+   "y": [
+    "GLACE"
+   ],
+   "q": "glacier ice closeup",
+   "q2": "ice",
+   "img": [
+    "9e946e6a-348d-4b01-930c-7a87bdb3c0eb",
+    "62218e21-f561-44fb-8091-ad750ee8c9bb"
+   ]
+  },
+  {
+   "t": "19 septembre 1991. Dans les Alpes, à la frontière entre l'Autriche et l'Italie.",
+   "say": "Dix-neuf septembre 1991. Dans les Alpes, à la frontière entre l'Autriche et l'Italie.",
+   "sc": "mountain",
+   "y": [
+    "ALPES"
+   ],
+   "cap": "ALPES · 1991",
+   "q": "alps mountains",
+   "q2": "mountains",
+   "img": [
+    "dc1203d0-f6e5-496a-a8b4-e86fb85db85d",
+    "9173c893-ba3c-4ae2-bbce-89cd9d99d76d"
+   ]
+  },
+  {
+   "t": "Un couple d'Allemands aperçoit un corps qui dépasse de la glace, à plus de 3 000 mètres d'altitude.",
+   "say": "Un couple d'Allemands aperçoit un corps qui dépasse de la glace, à plus de trois mille mètres d'altitude.",
+   "sc": "counter",
+   "p": "3000|MÈTRES D'ALTITUDE",
+   "y": [
+    "GLACE"
+   ],
+   "q": "hikers glacier",
+   "q2": "hiking",
+   "img": []
+  },
+  {
+   "t": "On croit d'abord à un alpiniste disparu il y a quelques années.",
+   "sc": "mountain",
+   "p": "tente",
+   "y": [
+    "ALPINISTE"
+   ],
+   "q": "mountain rescue",
+   "q2": "rescue",
+   "img": [
+    "5c72412a-7956-4543-b2f1-ff67550bbabc",
+    "aa387dab-9a1e-4b7f-8873-2a7bae2c61ba"
+   ]
+  },
+  {
+   "t": "Mais près de lui, il y a une hache en cuivre, un arc, des flèches.",
+   "sc": "museum",
+   "y": [
+    "CUIVRE"
+   ],
+   "q": "ancient axe bow",
+   "q2": "bow arrow",
+   "img": []
+  },
+  {
+   "t": "Les analyses tombent : il a vécu il y a environ 5 300 ans.",
+   "say": "Les analyses tombent : il a vécu il y a environ cinq mille trois cents ans.",
+   "sc": "year",
+   "p": "5300 ANS",
+   "y": [
+    "ANALYSES"
+   ],
+   "q": "laboratory scientist",
+   "q2": "laboratory",
+   "img": []
+  },
+  {
+   "t": "On le surnomme Ötzi. C'est l'une des plus anciennes momies naturelles jamais retrouvées en Europe.",
+   "say": "On le surnomme Eutzi. C'est l'une des plus anciennes momies naturelles jamais retrouvées en Europe.",
+   "sc": "museum",
+   "y": [
+    "ÖTZI"
+   ],
+   "q": "museum ancient",
+   "q2": "museum",
+   "img": []
+  },
+  {
+   "t": "Il avait environ 45 ans, et une soixantaine de tatouages.",
+   "say": "Il avait environ quarante-cinq ans, et une soixantaine de tatouages.",
+   "sc": "question",
+   "y": [
+    "TATOUAGES"
+   ],
+   "q": "tattoo closeup",
+   "q2": "tattoo",
+   "img": []
+  },
+  {
+   "t": "Des mesures montrent qu'il a été trouvé de justesse côté italien. Il est aujourd'hui exposé à Bolzano.",
+   "say": "Des mesures montrent qu'il a été trouvé de justesse côté italien. Il est aujourd'hui exposé à Boltzano.",
+   "sc": "museum",
+   "y": [
+    "BOLZANO"
+   ],
+   "q": "italy mountain village",
+   "q2": "italy",
+   "img": [
+    "c1166bff-1c77-4a07-9cf0-27a5acb33b86",
+    "ddc58f98-5552-41bc-95ec-eda1959fb3ea"
+   ]
+  },
+  {
+   "t": "En 2001, une radio révèle un détail que personne n'avait vu : une pointe de flèche dans son épaule.",
+   "sc": "question",
+   "y": [
+    "FLÈCHE"
+   ],
+   "cap": "2001",
+   "q": "x ray scan",
+   "q2": "x ray",
+   "img": []
+  },
+  {
+   "t": "Ötzi n'est pas mort de froid. Il a très probablement été tué.",
+   "say": "Eutzi n'est pas mort de froid. Il a très probablement été tué.",
+   "sc": "duo",
+   "y": [
+    "TUÉ"
+   ],
+   "q": "arrow bow",
+   "q2": "arrow",
+   "img": []
+  },
+  {
+   "t": "Peu avant, il avait pris un vrai repas, avec notamment de la viande de bouquetin.",
+   "sc": "mountain",
+   "y": [
+    "REPAS"
+   ],
+   "q": "campfire meat",
+   "q2": "campfire",
+   "img": [
+    "aff1f81b-d0e2-45cf-b534-733a3d305bef"
+   ]
+  },
+  {
+   "t": "Qui l'a attaqué, et pourquoi ? Plus de 5 000 ans après, l'enquête reste ouverte.",
+   "say": "Qui l'a attaqué, et pourquoi ? Plus de cinq mille ans après, l'enquête reste ouverte.",
+   "sc": "question",
+   "y": [
+    "OUVERTE"
+   ],
+   "q": "snowy peaks fog",
+   "q2": "mountains",
+   "img": [
+    "058c4399-3218-4887-81af-0c2d2ce184a8"
+   ]
+  },
+  {
+   "t": "Selon toi, que s'est-il passé là-haut ? Dis-le en commentaire. Abonne-toi pour la prochaine histoire.",
+   "sc": "end",
+   "y": [
+    "COMMENTAIRE"
+   ],
+   "q": "mountains sunset",
+   "q2": "sunset",
+   "img": []
+  }
+ ],
+ "v": 2
+}

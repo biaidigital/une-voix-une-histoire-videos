@@ -1,0 +1,129 @@
+{
+ "titre": "Papa Wemba — Le roi de la rumba et de la Sape",
+ "accroche": "Il a fait danser l'Afrique… jusqu'au bout…",
+ "legende": "Le roi de la rumba et de l'élégance 👔 #histoirevraie #unevoixunehistoire #papawemba #rumba #pourtoi",
+ "segments": [
+  {
+   "t": "Il chantait, il dansait, il s'habillait comme un roi. Et il est parti… sur scène.",
+   "sc": "question",
+   "y": [
+    "SCÈNE"
+   ],
+   "img": []
+  },
+  {
+   "t": "1949, au Congo, alors colonie belge. Naît Jules Shungu Wembadio, le futur Papa Wemba.",
+   "sc": "year",
+   "p": "1949",
+   "y": [
+    "PAPA WEMBA"
+   ],
+   "cap": "CONGO · 1949",
+   "img": [
+    "406d90b2-6023-462f-8b58-9dc536de2071"
+   ]
+  },
+  {
+   "t": "Jeune, il chante à Kinshasa. En 1969, il rejoint Zaïko Langa Langa, un groupe devenu mythique.",
+   "sc": "band",
+   "y": [
+    "ZAÏKO"
+   ],
+   "cap": "KINSHASA · 1969",
+   "img": [
+    "e7683922-6f87-43c5-b722-b9b3dd24f8d9"
+   ]
+  },
+  {
+   "t": "En 1977, il fonde son propre orchestre : Viva la Musica.",
+   "sc": "vinyl",
+   "p": "VIVA LA MUSICA|1977",
+   "y": [
+    "VIVA LA MUSICA"
+   ],
+   "img": []
+  },
+  {
+   "t": "Sa voix aiguë et sa rumba moderne font danser tout le continent.",
+   "sc": "crowd",
+   "y": [
+    "RUMBA"
+   ],
+   "img": []
+  },
+  {
+   "t": "Papa Wemba, c'est aussi un style : il popularise la Sape, la Société des ambianceurs et des personnes élégantes.",
+   "sc": "city",
+   "y": [
+    "SAPE"
+   ],
+   "img": [
+    "12c39569-44e8-4288-8ded-b3332500acbb"
+   ]
+  },
+  {
+   "t": "Costumes de créateurs, couleurs folles : pour les sapeurs, l'élégance est un art de vivre.",
+   "sc": "duo",
+   "y": [
+    "ÉLÉGANCE"
+   ],
+   "img": []
+  },
+  {
+   "t": "Il s'installe ensuite en Europe, et sa musique fait le tour du monde.",
+   "sc": "nightcity",
+   "y": [
+    "MONDE"
+   ],
+   "img": []
+  },
+  {
+   "t": "Pour beaucoup, il devient le roi de la rumba congolaise.",
+   "sc": "question",
+   "y": [
+    "ROI"
+   ],
+   "img": []
+  },
+  {
+   "t": "Avril 2016, à Abidjan. Papa Wemba chante sur scène, pendant un festival.",
+   "sc": "band",
+   "y": [
+    "ABIDJAN"
+   ],
+   "cap": "ABIDJAN · 2016",
+   "img": [
+    "8bd4b178-9dc3-46ae-bba3-72924dc81ef3",
+    "05d3f5b6-dbf5-4d5c-8c8a-4fceb5e561fe"
+   ]
+  },
+  {
+   "t": "Soudain, il s'effondre. Il meurt peu après, à 66 ans.",
+   "sc": "newspaper",
+   "p": "PAPA WEMBA S'EST ÉTEINT",
+   "y": [
+    "66 ANS"
+   ],
+   "img": []
+  },
+  {
+   "t": "Le Congo lui rend un hommage national.",
+   "sc": "museum",
+   "y": [
+    "HOMMAGE"
+   ],
+   "img": [
+    "ca1a1856-25f0-41a2-ac88-161aa99c97eb"
+   ]
+  },
+  {
+   "t": "Ta chanson préférée de Papa Wemba ? Dis-le en commentaire. Abonne-toi pour la prochaine histoire.",
+   "sc": "end",
+   "y": [
+    "CHANSON"
+   ],
+   "img": []
+  }
+ ],
+ "v": 2
+}

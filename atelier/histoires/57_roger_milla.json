@@ -1,0 +1,124 @@
+{
+ "titre": "Roger Milla — le retour à 38 ans",
+ "accroche": "À 38 ans, il était presque retraité…",
+ "legende": "Presque retraité, il a fait danser la planète entière ⚽ #histoirevraie #unevoixunehistoire #rogermilla #cameroun #pourtoi",
+ "segments": [
+  {
+   "t": "Il était presque à la retraite. Quelques mois plus tard, il faisait danser la planète.",
+   "sc": "question",
+   "y": [
+    "DANSER"
+   ],
+   "img": []
+  },
+  {
+   "t": "1990. Roger Milla a 38 ans. Le Camerounais joue tranquillement à La Réunion, loin des grands championnats.",
+   "sc": "year",
+   "p": "1990",
+   "y": [
+    "MILLA"
+   ],
+   "cap": "LA RÉUNION · 1990",
+   "img": []
+  },
+  {
+   "t": "Mais le président du Cameroun en personne demande qu'il soit sélectionné pour la Coupe du monde en Italie.",
+   "sc": "court",
+   "y": [
+    "PRÉSIDENT"
+   ],
+   "img": []
+  },
+  {
+   "t": "Beaucoup se moquent. Un papy en Coupe du monde ?",
+   "sc": "question",
+   "y": [
+    "PAPY"
+   ],
+   "img": []
+  },
+  {
+   "t": "Au match d'ouverture, le Cameroun bat l'Argentine de Maradona, championne du monde en titre.",
+   "sc": "crowd",
+   "y": [
+    "ARGENTINE"
+   ],
+   "cap": "MILAN · 1990",
+   "img": [
+    "bd817c23-d774-4580-9edf-3933a652f4da",
+    "41874729-16a6-40d3-9e6c-b1edb07a0e2f"
+   ]
+  },
+  {
+   "t": "Puis Milla entre en jeu contre la Roumanie. Deux buts.",
+   "sc": "counter",
+   "p": "2|BUTS CONTRE LA ROUMANIE",
+   "y": [
+    "ROUMANIE"
+   ],
+   "img": []
+  },
+  {
+   "t": "Et à chaque but, il court vers le poteau de corner et se met à danser.",
+   "sc": "crowd",
+   "y": [
+    "CORNER"
+   ],
+   "img": [
+    "05be42fd-db61-4f5b-b206-9ccdc1016f96"
+   ]
+  },
+  {
+   "t": "En huitième de finale, contre la Colombie, il marque encore deux fois, dont un but volé au gardien sorti de sa surface.",
+   "sc": "duo",
+   "y": [
+    "COLOMBIE"
+   ],
+   "img": []
+  },
+  {
+   "t": "Le Cameroun devient la première équipe africaine en quart de finale d'une Coupe du monde.",
+   "sc": "newspaper",
+   "p": "LE CAMEROUN EN QUART",
+   "y": [
+    "PREMIÈRE"
+   ],
+   "img": []
+  },
+  {
+   "t": "Elle ne tombe qu'en prolongation, contre l'Angleterre.",
+   "sc": "duo",
+   "y": [
+    "PROLONGATION"
+   ],
+   "img": []
+  },
+  {
+   "t": "Et ce n'est pas fini. En 1994, à 42 ans, Milla marque encore en Coupe du monde.",
+   "sc": "year",
+   "p": "42 ANS",
+   "y": [
+    "42"
+   ],
+   "img": []
+  },
+  {
+   "t": "Il devient le buteur le plus âgé de l'histoire du tournoi.",
+   "sc": "counter",
+   "p": "42|ANS",
+   "y": [
+    "ÂGÉ"
+   ],
+   "img": []
+  },
+  {
+   "t": "Tu as déjà fait sa danse du poteau de corner ? Dis-le en commentaire. Abonne-toi pour la prochaine histoire.",
+   "sc": "end",
+   "y": [
+    "DANSE"
+   ],
+   "img": []
+  }
+ ],
+ "v": 2
+}

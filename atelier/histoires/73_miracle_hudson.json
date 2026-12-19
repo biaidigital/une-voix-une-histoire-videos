@@ -1,0 +1,120 @@
+{
+ "titre": "Le miracle de l'Hudson — vol 1549",
+ "accroche": "Un avion de ligne posé sur un fleuve…",
+ "legende": "155 personnes à bord, un fleuve glacé… et un miracle ✈️ #histoirevraie #unevoixunehistoire #sully #newyork #pourtoi",
+ "segments": [
+  {
+   "t": "Un avion de ligne se pose en plein New York. Pas sur une piste : sur un fleuve.",
+   "sc": "question",
+   "y": [
+    "fleuve"
+   ],
+   "img": [
+    "4ad938f0-934f-4ed9-9bc3-810a6962dc4d"
+   ]
+  },
+  {
+   "t": "15 janvier 2009. Un Airbus décolle de l'aéroport de La Guardia, à New York, vers la Caroline du Nord.",
+   "sc": "year",
+   "y": [
+    "New York"
+   ],
+   "p": "2009",
+   "cap": "NEW YORK · 2009",
+   "img": []
+  },
+  {
+   "t": "À bord, 155 personnes. Aux commandes, le commandant Chesley Sullenberger, surnommé Sully.",
+   "sc": "counter",
+   "y": [
+    "155"
+   ],
+   "p": "155|PERSONNES À BORD",
+   "img": [
+    "1e767f6a-0e6c-459e-a10a-e80d2d2ae0e9"
+   ]
+  },
+  {
+   "t": "Trois minutes après le décollage, l'avion traverse un vol d'oies sauvages.",
+   "sc": "nightcity",
+   "y": [
+    "oies"
+   ],
+   "img": []
+  },
+  {
+   "t": "Des oiseaux sont aspirés. Les deux moteurs perdent leur poussée. L'avion devient un planeur.",
+   "sc": "question",
+   "y": [
+    "moteurs"
+   ],
+   "img": []
+  },
+  {
+   "t": "Sully comprend qu'il n'atteindra aucun aéroport. Il reste une seule option : l'Hudson.",
+   "sc": "airport",
+   "y": [
+    "aéroport"
+   ],
+   "p": "LA GUARDIA · TROP LOIN",
+   "img": [
+    "d5066459-517e-4636-b6a0-51ffbcd21b10"
+   ]
+  },
+  {
+   "t": "Environ trois minutes et demie après le choc, l'avion amerrit sur le fleuve glacé.",
+   "sc": "sea",
+   "y": [
+    "amerrit"
+   ],
+   "img": []
+  },
+  {
+   "t": "Les passagers sortent sur les ailes, dans un froid terrible.",
+   "sc": "crowd",
+   "y": [
+    "ailes"
+   ],
+   "img": []
+  },
+  {
+   "t": "Des ferries et des bateaux de secours arrivent en quelques minutes.",
+   "sc": "sea",
+   "y": [
+    "bateaux"
+   ],
+   "img": [
+    "c35cbbe2-a9e3-42e7-9d6c-19c2b986e846",
+    "c471428d-0afe-4c43-9c36-d0657a1076e5"
+   ]
+  },
+  {
+   "t": "Résultat : les 155 personnes survivent. Toutes.",
+   "sc": "counter",
+   "y": [
+    "survivent"
+   ],
+   "p": "155|SURVIVANTS",
+   "img": []
+  },
+  {
+   "t": "Pendant l'enquête, on se demande s'il aurait pu rejoindre une piste. La conclusion lui donne raison.",
+   "sc": "court",
+   "y": [
+    "enquête"
+   ],
+   "img": []
+  },
+  {
+   "t": "Sully, héros ou simple professionnel ? Dis-le en commentaire. Abonne-toi pour la prochaine histoire.",
+   "sc": "end",
+   "y": [
+    "héros"
+   ],
+   "img": [
+    "d7b4b374-fca8-4baa-95ad-4e72c7d809f7"
+   ]
+  }
+ ],
+ "v": 2
+}

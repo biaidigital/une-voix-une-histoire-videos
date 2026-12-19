@@ -1,0 +1,147 @@
+{
+ "titre": "Shackleton — Le naufrage où personne n'est mort",
+ "accroche": "Leur bateau a coulé dans la glace…",
+ "legende": "28 hommes perdus en Antarctique… et aucun mort 🧊 #histoirevraie #unevoixunehistoire #shackleton #antarctique #pourtoi",
+ "segments": [
+  {
+   "t": "Leur bateau a été broyé par la glace. Et pourtant, aucun des 28 hommes n'est mort.",
+   "sc": "question",
+   "y": [
+    "GLACE"
+   ],
+   "img": [
+    "824732ce-3631-4e6f-beed-865439d8bacc"
+   ]
+  },
+  {
+   "t": "1914. L'explorateur britannique Ernest Shackleton veut traverser l'Antarctique à pied.",
+   "sc": "year",
+   "p": "1914",
+   "y": [
+    "ANTARCTIQUE"
+   ],
+   "cap": "ANTARCTIQUE · 1914",
+   "img": [
+    "37feffb8-1927-4871-ae25-1fe6e4e119d4"
+   ]
+  },
+  {
+   "t": "Son navire, l'Endurance, se retrouve vite prisonnier de la banquise.",
+   "sc": "sea",
+   "y": [
+    "BANQUISE"
+   ],
+   "cap": "MER DE WEDDELL",
+   "img": [
+    "1acd34b2-ac3a-4db5-91fa-aedbcc08ced0"
+   ]
+  },
+  {
+   "t": "La glace le serre comme un étau. En novembre 1915, il coule.",
+   "sc": "newspaper",
+   "p": "L'ENDURANCE A COULÉ",
+   "y": [
+    "COULE"
+   ],
+   "img": [
+    "3d669a29-b8c1-4b72-9d74-203119169c2b"
+   ]
+  },
+  {
+   "t": "Les hommes campent sur la glace qui dérive, avec trois canots.",
+   "sc": "mountain",
+   "p": "tente",
+   "y": [
+    "DÉRIVE"
+   ],
+   "img": [
+    "6c4f3591-5e84-4a9c-b687-5291576597b9"
+   ]
+  },
+  {
+   "t": "En avril 1916, ils atteignent l'île de l'Éléphant. Un rocher désert.",
+   "sc": "sea",
+   "y": [
+    "ÉLÉPHANT"
+   ],
+   "cap": "ÎLE DE L'ÉLÉPHANT",
+   "img": [
+    "5b1283b8-fef0-42f8-acc6-1fd699a3c604",
+    "9a7aa03d-f78f-4b99-8a27-1d01c37fcdb4"
+   ]
+  },
+  {
+   "t": "Personne ne viendra les chercher ici. Alors Shackleton tente un pari fou.",
+   "sc": "question",
+   "y": [
+    "PARI"
+   ],
+   "img": [
+    "c43be668-dcfc-46a5-a5af-46a38d570be1",
+    "b3f2d3d6-860d-4a69-be95-16add257b6de"
+   ]
+  },
+  {
+   "t": "Avec cinq hommes, il traverse un océan déchaîné dans un canot de sept mètres.",
+   "sc": "counter",
+   "p": "1300|KILOMÈTRES EN CANOT",
+   "y": [
+    "CANOT"
+   ],
+   "img": []
+  },
+  {
+   "t": "Après environ deux semaines de tempêtes, ils touchent la Géorgie du Sud.",
+   "sc": "sea",
+   "y": [
+    "TEMPÊTES"
+   ],
+   "cap": "GÉORGIE DU SUD",
+   "img": [
+    "0ac99159-e4d3-4a36-914f-235f4d2aed04"
+   ]
+  },
+  {
+   "t": "Puis ils franchissent des montagnes glacées pendant 36 heures, jusqu'à une station baleinière.",
+   "sc": "mountain",
+   "y": [
+    "36 HEURES"
+   ],
+   "img": [
+    "1435ffb2-280b-4ab7-acdf-e91aa9f90a6a",
+    "4aee3074-3ab1-441d-931e-cf50e96f5ac6"
+   ]
+  },
+  {
+   "t": "Il faudra quatre tentatives pour revenir chercher les autres. Le 30 août 1916, tous sont sauvés.",
+   "sc": "year",
+   "p": "1916",
+   "y": [
+    "SAUVÉS"
+   ],
+   "img": [
+    "8b6c9b02-f5b0-41ac-a81c-1ff5ed24295d"
+   ]
+  },
+  {
+   "t": "Et l'Endurance ? En 2022, on a retrouvé l'épave à 3000 mètres de fond, presque intacte.",
+   "sc": "counter",
+   "p": "3008|MÈTRES DE PROFONDEUR",
+   "y": [
+    "ÉPAVE"
+   ],
+   "img": []
+  },
+  {
+   "t": "Toi, tu aurais suivi Shackleton ? Dis-le en commentaire. Abonne-toi pour la prochaine histoire.",
+   "sc": "end",
+   "y": [
+    "SHACKLETON"
+   ],
+   "img": [
+    "bcc48d87-5da9-465c-a4cd-a4b0b94aac5d"
+   ]
+  }
+ ],
+ "v": 2
+}

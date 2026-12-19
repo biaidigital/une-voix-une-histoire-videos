@@ -1,0 +1,156 @@
+{
+ "titre": "Charles Ponzi — l'arnaque qui porte son nom",
+ "accroche": "Il n'a même pas inventé son arnaque…",
+ "legende": "Il n'a même pas inventé « son » arnaque 💸 #histoirevraie #unevoixunehistoire #ponzi #arnaque #argent",
+ "segments": [
+  {
+   "t": "Son nom est devenu synonyme d'arnaque dans le monde entier. Pourtant, il ne l'a même pas inventée.",
+   "sc": "question",
+   "y": [
+    "SYNONYME"
+   ],
+   "q": "dollar bills",
+   "q2": "money",
+   "img": [
+    "a7aeef57-1f2f-4e70-9df6-f7aefb7e2785",
+    "731219a5-d866-454f-8199-f84e442de327"
+   ]
+  },
+  {
+   "t": "Charles Ponzi naît en Italie en 1882. En 1903, il débarque aux États-Unis presque sans un sou.",
+   "sc": "sea",
+   "y": [
+    "SOU"
+   ],
+   "cap": "BOSTON · 1903",
+   "q": "ship arriving harbor",
+   "q2": "ship",
+   "img": [
+    "b8e9be56-e07b-4346-abba-efc556bdac3b"
+   ]
+  },
+  {
+   "t": "En 1919, il découvre un coupon postal qu'on peut échanger contre des timbres dans un autre pays.",
+   "sc": "question",
+   "y": [
+    "COUPON"
+   ],
+   "q": "postage stamps",
+   "q2": "stamps",
+   "img": []
+  },
+  {
+   "t": "Son idée : acheter ces coupons là où ils sont bon marché, et les échanger là où ils valent plus.",
+   "sc": "duo",
+   "y": [
+    "IDÉE"
+   ],
+   "q": "world map",
+   "q2": "map",
+   "img": []
+  },
+  {
+   "t": "Il promet 50 % de bénéfice en 45 jours.",
+   "say": "Il promet cinquante pour cent de bénéfice en quarante-cinq jours.",
+   "sc": "counter",
+   "p": "50|% DE BÉNÉFICE PROMIS",
+   "y": [
+    "50"
+   ],
+   "q": "coins stacking",
+   "q2": "coins",
+   "img": []
+  },
+  {
+   "t": "En 1920, à Boston, les gens font la queue pour lui confier leur argent. Des millions de dollars.",
+   "sc": "nightcity",
+   "y": [
+    "MILLIONS"
+   ],
+   "cap": "BOSTON · 1920",
+   "q": "people queue",
+   "q2": "crowd",
+   "img": [
+    "252fece3-2b22-402c-bdb4-b272101c31a8",
+    "bfebb57b-19b5-461c-a2ba-9107d27f2a9d"
+   ]
+  },
+  {
+   "t": "Mais en réalité, il n'achète presque pas de coupons. Il paie les anciens clients avec l'argent des nouveaux.",
+   "sc": "question",
+   "y": [
+    "NOUVEAUX"
+   ],
+   "q": "money counting hands",
+   "q2": "money",
+   "img": []
+  },
+  {
+   "t": "Puis un journal de Boston enquête. Tout s'effondre.",
+   "sc": "newspaper",
+   "p": "L'ARNAQUE PONZI",
+   "y": [
+    "ENQUÊTE"
+   ],
+   "q": "old newspaper printing",
+   "q2": "newspaper",
+   "img": []
+  },
+  {
+   "t": "Ponzi est arrêté. Des milliers d'épargnants perdent leur argent.",
+   "sc": "prison",
+   "y": [
+    "MILLIERS"
+   ],
+   "q": "police handcuffs closeup",
+   "q2": "police",
+   "img": []
+  },
+  {
+   "t": "Après des années de prison, il est expulsé vers l'Italie. Il meurt pauvre au Brésil, en 1949.",
+   "sc": "year",
+   "p": "1949",
+   "y": [
+    "PAUVRE"
+   ],
+   "q": "brazil city old",
+   "q2": "city",
+   "img": []
+  },
+  {
+   "t": "Mais l'idée n'était pas de lui : en 1899, à New York, William Miller avait déjà fait pareil.",
+   "say": "Mais l'idée n'était pas de lui : en 1899, à New York, Ouilliam Milleur avait déjà fait pareil.",
+   "sc": "court",
+   "y": [
+    "MILLER"
+   ],
+   "q": "new york vintage",
+   "q2": "new york",
+   "img": [
+    "bff14536-4706-4633-9606-86ff37b82d08"
+   ]
+  },
+  {
+   "t": "Pourtant, c'est son nom que l'histoire a retenu : on parle de « système de Ponzi ».",
+   "sc": "newspaper",
+   "p": "LE SYSTÈME DE PONZI",
+   "y": [
+    "PONZI"
+   ],
+   "q": "pyramid cards",
+   "q2": "cards",
+   "img": []
+  },
+  {
+   "t": "Tu connais quelqu'un qui s'est fait avoir par ce genre d'arnaque ? Raconte en commentaire. Abonne-toi pour la prochaine histoire.",
+   "sc": "end",
+   "y": [
+    "AVOIR"
+   ],
+   "q": "sunset silhouette",
+   "q2": "sunset",
+   "img": []
+  }
+ ],
+ "v": 2
+}

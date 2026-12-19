@@ -1,0 +1,135 @@
+{
+ "titre": "Charles Joughin — le boulanger qui a survécu au Titanic",
+ "accroche": "Il a survécu à l'eau glacée du Titanic…",
+ "legende": "Le boulanger que l'eau glacée n'a pas eu 🚢 #histoirevraie #unevoixunehistoire #titanic #survie #pourtoi",
+ "segments": [
+  {
+   "t": "Le Titanic a coulé dans une eau glaciale. Lui dit y être resté environ deux heures… et il a survécu.",
+   "sc": "question",
+   "y": [
+    "SURVÉCU"
+   ],
+   "img": [
+    "71937117-60b7-4b7e-9c37-f61232586db0",
+    "8dd0b296-98fd-4777-ace5-368f23a2d9ec"
+   ]
+  },
+  {
+   "t": "Avril 1912. Charles Joughin est le chef boulanger du Titanic.",
+   "say": "Avril 1912. Charles Djoguinne est le chef boulanger du Titanic.",
+   "sc": "sea",
+   "y": [
+    "BOULANGER"
+   ],
+   "cap": "ATLANTIQUE · 1912",
+   "img": [
+    "f8c7f249-c7b3-4821-bf77-f2e2fd96162e",
+    "b31b4fce-d40f-43e6-a14f-ff22d09157df"
+   ]
+  },
+  {
+   "t": "Dans la nuit du 14 au 15 avril, le paquebot heurte un iceberg.",
+   "sc": "newspaper",
+   "p": "LE TITANIC HEURTE UN ICEBERG",
+   "y": [
+    "ICEBERG"
+   ],
+   "img": [
+    "3f5c4d7c-fd76-4213-978e-ad4718d721af",
+    "92b8e379-6190-4e48-b227-3ecf73199a0e"
+   ]
+  },
+  {
+   "t": "Joughin fait apporter du pain dans les canots, aide des passagers à embarquer, mais reste à bord.",
+   "say": "Djoguinne fait apporter du pain dans les canots, aide des passagers à embarquer, mais reste à bord.",
+   "sc": "sea",
+   "y": [
+    "PAIN"
+   ],
+   "img": [
+    "accbae0a-0e75-41af-9b8d-8777ed4d54a1"
+   ]
+  },
+  {
+   "t": "Il jette des chaises longues à la mer, pour qu'on puisse s'y accrocher.",
+   "sc": "question",
+   "y": [
+    "CHAISES"
+   ],
+   "img": [
+    "a4af0f7f-0048-445e-b99b-5e8bae10070e"
+   ]
+  },
+  {
+   "t": "Il racontera aussi avoir bu un verre d'alcool cette nuit-là.",
+   "sc": "duo",
+   "y": [
+    "VERRE"
+   ],
+   "img": [
+    "9ed37ae3-cd2a-4c9a-b4dd-dc4e22f710ed"
+   ]
+  },
+  {
+   "t": "Quand le navire sombre, il est à l'arrière. Selon lui, il descend avec la poupe, presque sans se mouiller la tête.",
+   "sc": "year",
+   "p": "2H20",
+   "y": [
+    "POUPE"
+   ],
+   "img": []
+  },
+  {
+   "t": "L'eau est à environ moins deux degrés. La plupart des naufragés n'y tiennent pas longtemps.",
+   "sc": "sea",
+   "y": [
+    "DEGRÉS"
+   ],
+   "img": [
+    "a4ec250d-1c73-4c5b-bd16-179dc436ced6"
+   ]
+  },
+  {
+   "t": "Joughin, lui, y reste environ deux heures, selon son témoignage.",
+   "say": "Djoguinne, lui, y reste environ deux heures, selon son témoignage.",
+   "sc": "question",
+   "y": [
+    "HEURES"
+   ],
+   "img": []
+  },
+  {
+   "t": "Au petit matin, il s'accroche à un canot retourné.",
+   "sc": "duo",
+   "y": [
+    "RETOURNÉ"
+   ],
+   "img": []
+  },
+  {
+   "t": "Il est recueilli, puis monte à bord du Carpathia, les pieds enflés.",
+   "sc": "sea",
+   "y": [
+    "CARPATHIA"
+   ],
+   "img": []
+  },
+  {
+   "t": "Pourquoi a-t-il tenu ? L'alcool ? Les spécialistes en doutent.",
+   "sc": "question",
+   "y": [
+    "DOUTENT"
+   ],
+   "img": []
+  },
+  {
+   "t": "Tu connaissais son histoire ? Dis-le en commentaire. Abonne-toi pour la prochaine histoire.",
+   "sc": "end",
+   "y": [
+    "COMMENTAIRE"
+   ],
+   "img": []
+  }
+ ],
+ "v": 2
+}

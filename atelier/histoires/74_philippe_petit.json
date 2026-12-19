@@ -1,0 +1,119 @@
+{
+ "titre": "Philippe Petit — le funambule des tours jumelles",
+ "accroche": "Il a marché dans le vide à 400 mètres…",
+ "legende": "45 minutes sur un câble entre les tours jumelles 🗼 #histoirevraie #unevoixunehistoire #philippepetit #newyork #pourtoi",
+ "segments": [
+  {
+   "t": "Un homme marche dans le vide, à plus de 400 mètres au-dessus de New York.",
+   "sc": "question",
+   "y": [
+    "vide"
+   ],
+   "img": [
+    "998d210f-0caf-4dda-850d-48b0569ed8b2"
+   ]
+  },
+  {
+   "t": "Tout commence en 1968, chez un dentiste à Paris. Un jeune funambule français, Philippe Petit, lit un article.",
+   "sc": "year",
+   "y": [
+    "dentiste"
+   ],
+   "p": "1968",
+   "cap": "PARIS · 1968",
+   "img": [
+    "6ce702fc-2011-4c86-ba4d-e70d41608f61"
+   ]
+  },
+  {
+   "t": "On y parle de deux tours géantes en construction à New York. Il a un rêve fou : tendre un fil entre elles.",
+   "sc": "newspaper",
+   "y": [
+    "rêve"
+   ],
+   "p": "LES PLUS HAUTES TOURS DU MONDE",
+   "img": []
+  },
+  {
+   "t": "En attendant, il s'entraîne. En 1971, il marche entre les tours de Notre-Dame de Paris.",
+   "sc": "city",
+   "y": [
+    "Notre-Dame"
+   ],
+   "img": [
+    "4f05d167-3871-47a0-a34f-e12a8e736167",
+    "1eba58d3-5407-4bb0-91b6-8cfd2aeb665d"
+   ]
+  },
+  {
+   "t": "Août 1974. Avec des complices, il se cache la nuit en haut des tours jumelles.",
+   "sc": "nightcity",
+   "y": [
+    "nuit"
+   ],
+   "cap": "NEW YORK · 1974",
+   "img": []
+  },
+  {
+   "t": "Pour passer le premier fil d'une tour à l'autre, ils utilisent un arc et une flèche.",
+   "sc": "duo",
+   "y": [
+    "flèche"
+   ],
+   "img": []
+  },
+  {
+   "t": "Au petit matin du 7 août, Philippe Petit pose le pied sur le câble.",
+   "sc": "year",
+   "y": [
+    "matin"
+   ],
+   "p": "7 AOÛT 1974",
+   "img": []
+  },
+  {
+   "t": "Il fait huit traversées en 45 minutes. Il marche, il s'agenouille, il s'allonge même sur le fil.",
+   "sc": "counter",
+   "y": [
+    "minutes"
+   ],
+   "p": "45|MINUTES SUR LE FIL",
+   "img": []
+  },
+  {
+   "t": "En bas, la foule retient son souffle. La police l'attend de chaque côté.",
+   "sc": "crowd",
+   "y": [
+    "foule"
+   ],
+   "img": []
+  },
+  {
+   "t": "Il est arrêté. Mais en échange de l'abandon des poursuites, il offre un spectacle gratuit aux enfants à Central Park.",
+   "sc": "court",
+   "y": [
+    "spectacle"
+   ],
+   "img": []
+  },
+  {
+   "t": "On lui offre même une carte d'accès à vie au sommet des tours.",
+   "sc": "museum",
+   "y": [
+    "carte"
+   ],
+   "img": [
+    "6ce702fc-2011-4c86-ba4d-e70d41608f61"
+   ]
+  },
+  {
+   "t": "Toi, tu oserais marcher sur ce fil ? Dis-le en commentaire. Abonne-toi pour la prochaine histoire.",
+   "sc": "end",
+   "y": [
+    "oserais"
+   ],
+   "img": []
+  }
+ ],
+ "v": 2
+}

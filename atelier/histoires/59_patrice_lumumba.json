@@ -1,0 +1,130 @@
+{
+ "titre": "Patrice Lumumba — le discours du 30 juin 1960",
+ "accroche": "Ce discours n'était pas prévu…",
+ "legende": "Le discours qui a fait trembler la Belgique 🇨🇩 #histoirevraie #unevoixunehistoire #lumumba #congo #pourtoi",
+ "segments": [
+  {
+   "t": "Ce discours n'était pas au programme. Il a changé le destin de son auteur.",
+   "sc": "question",
+   "y": [
+    "PROGRAMME"
+   ],
+   "img": [
+    "b0defa32-9eff-4d72-8330-a76f010d307c"
+   ]
+  },
+  {
+   "t": "30 juin 1960, Léopoldville. Le Congo belge devient indépendant.",
+   "sc": "year",
+   "p": "1960",
+   "y": [
+    "INDÉPENDANT"
+   ],
+   "cap": "LÉOPOLDVILLE · 1960",
+   "img": []
+  },
+  {
+   "t": "Le roi des Belges, Baudouin, fait un discours. Il présente la colonisation comme une œuvre de civilisation.",
+   "sc": "court",
+   "y": [
+    "BAUDOUIN"
+   ],
+   "img": [
+    "c2b5d9a9-9968-44ba-83be-7c5463935a8b"
+   ]
+  },
+  {
+   "t": "Puis, sans être annoncé, le Premier ministre congolais se lève : Patrice Lumumba, 34 ans.",
+   "sc": "studio",
+   "y": [
+    "LUMUMBA"
+   ],
+   "img": [
+    "d5a3450e-6217-4718-8b81-e2e2e1980d2b"
+   ]
+  },
+  {
+   "t": "Devant le roi, il dénonce les humiliations, le travail forcé et le racisme de la colonisation.",
+   "sc": "duo",
+   "y": [
+    "HUMILIATIONS"
+   ],
+   "img": [
+    "e380daf2-f7f8-421c-bd99-67b850b3cb06"
+   ]
+  },
+  {
+   "t": "Les Congolais applaudissent. Les Belges sont furieux.",
+   "sc": "crowd",
+   "y": [
+    "FURIEUX"
+   ],
+   "img": []
+  },
+  {
+   "t": "Vite, le pays plonge dans la crise. La riche province du Katanga fait sécession.",
+   "sc": "newspaper",
+   "p": "LE KATANGA FAIT SÉCESSION",
+   "y": [
+    "KATANGA"
+   ],
+   "img": []
+  },
+  {
+   "t": "En septembre, Lumumba est démis de ses fonctions, puis arrêté.",
+   "sc": "prison",
+   "y": [
+    "ARRÊTÉ"
+   ],
+   "img": [
+    "7aba99a2-0a2d-44c6-9d72-96990d14eff2"
+   ]
+  },
+  {
+   "t": "Le 17 janvier 1961, il est livré au Katanga et assassiné, avec la complicité de responsables belges.",
+   "sc": "year",
+   "p": "1961",
+   "y": [
+    "ASSASSINÉ"
+   ],
+   "img": []
+  },
+  {
+   "t": "Il avait été Premier ministre à peine trois mois.",
+   "sc": "counter",
+   "p": "3|MOIS AU POUVOIR",
+   "y": [
+    "TROIS"
+   ],
+   "img": []
+  },
+  {
+   "t": "En 2002, la Belgique reconnaît sa responsabilité morale et présente ses excuses.",
+   "sc": "court",
+   "y": [
+    "EXCUSES"
+   ],
+   "img": []
+  },
+  {
+   "t": "Et en 2022, elle rend à sa famille une dent, le seul reste de son corps.",
+   "sc": "year",
+   "p": "2022",
+   "y": [
+    "FAMILLE"
+   ],
+   "img": []
+  },
+  {
+   "t": "Pour toi, Lumumba est un héros ou un martyr ? Dis-le en commentaire. Abonne-toi pour la prochaine histoire.",
+   "sc": "end",
+   "y": [
+    "HÉROS"
+   ],
+   "img": [
+    "a41c92ff-9ae4-4061-b870-e051229f8f10"
+   ]
+  }
+ ],
+ "v": 2
+}

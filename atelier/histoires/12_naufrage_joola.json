@@ -1,0 +1,175 @@
+{
+ "accroche": "Plus de morts que le Titanic.",
+ "titre": "Le naufrage du Joola",
+ "legende": "26 septembre 2002 : n'oublions jamais les victimes du Joola 🕊️🇸🇳 #histoirevraie #unevoixunehistoire #joola #senegal #casamance",
+ "segments": [
+  {
+   "t": "Un naufrage plus meurtrier que le Titanic. Et beaucoup ne le connaissent pas.",
+   "sc": "sea",
+   "y": [
+    "TITANIC"
+   ],
+   "q": "ocean storm ship",
+   "q2": "storm sea",
+   "img": [
+    "16d2170d-0257-46e4-9a07-58c5108d237d"
+   ]
+  },
+  {
+   "t": "Le Joola est un ferry sénégalais. Il relie Ziguinchor, en Casamance, à Dakar.",
+   "say": "Le Diola est un ferry sénégalais. Il relie Ziguinchor, en Casamance, à Dakar.",
+   "sc": "dakar",
+   "y": [
+    "JOOLA"
+   ],
+   "q": "ferry boat sea",
+   "q2": "ferry",
+   "img": [
+    "81273836-9bee-4627-9d0a-a108e864f67f"
+   ]
+  },
+  {
+   "t": "Pour beaucoup de familles, c'est le moyen le plus simple de rejoindre la capitale.",
+   "sc": "village",
+   "y": [
+    "FAMILLES"
+   ],
+   "q": "african river boat",
+   "q2": "boat",
+   "img": [
+    "3ebb5b96-06f9-4c0e-80a7-f9406c850014"
+   ]
+  },
+  {
+   "t": "Le 26 septembre 2002, il quitte Ziguinchor. Le bateau est prévu pour moins de 600 personnes.",
+   "say": "Le vingt-six septembre 2002, il quitte Ziguinchor. Le bateau est prévu pour moins de six cents personnes.",
+   "sc": "sea",
+   "y": [
+    "600"
+   ],
+   "cap": "ZIGUINCHOR · 2002",
+   "q": "port departure ship",
+   "q2": "port",
+   "img": [
+    "eb3a3b69-b1f3-4da7-bbe8-732b7a6bf3c4",
+    "d3be2ab8-4120-4b86-b3eb-967092c19192"
+   ]
+  },
+  {
+   "t": "Mais ce soir-là, il y a à bord près de deux mille passagers. Des étudiants, des commerçants, des enfants.",
+   "sc": "question",
+   "y": [
+    "MILLE"
+   ],
+   "q": "crowded boat passengers",
+   "q2": "boat",
+   "img": []
+  },
+  {
+   "t": "Dans la nuit, au large de la Gambie, le Joola est pris dans une tempête.",
+   "say": "Dans la nuit, au large de la Gambie, le Diola est pris dans une tempête.",
+   "sc": "sea",
+   "y": [
+    "TEMPÊTE"
+   ],
+   "q": "storm night sea",
+   "q2": "storm",
+   "img": [
+    "01ddd819-284a-4cd2-b01d-a32914b316e6"
+   ]
+  },
+  {
+   "t": "Surchargé, le navire chavire en quelques minutes.",
+   "sc": "sea",
+   "y": [
+    "CHAVIRE"
+   ],
+   "q": "big waves ocean",
+   "q2": "waves",
+   "img": [
+    "8b813d1a-cbbc-4858-b0cc-83a269e9f2fe"
+   ]
+  },
+  {
+   "t": "Les secours arrivent tard. Des pêcheurs sont parmi les premiers sur place.",
+   "sc": "dakar",
+   "y": [
+    "TARD"
+   ],
+   "q": "fishing boat africa",
+   "q2": "fishing boat",
+   "img": [
+    "978bd9e8-1d76-41fd-b9e1-a0027aa155ed"
+   ]
+  },
+  {
+   "t": "Le bilan officiel : 1 863 morts. Seulement 64 survivants.",
+   "say": "Le bilan officiel : mille huit cent soixante-trois morts. Seulement soixante-quatre survivants.",
+   "sc": "counter",
+   "p": "1863|VICTIMES",
+   "y": [
+    "SURVIVANTS"
+   ],
+   "q": "candles memorial",
+   "q2": "candles",
+   "img": []
+  },
+  {
+   "t": "L'une des pires catastrophes maritimes civiles de l'histoire. Tout le Sénégal est en deuil.",
+   "sc": "village",
+   "y": [
+    "DEUIL"
+   ],
+   "q": "mourning people silhouette",
+   "q2": "mourning",
+   "img": []
+  },
+  {
+   "t": "L'enquête pointe la surcharge et de graves failles de sécurité. Quelques semaines plus tard, le gouvernement est limogé.",
+   "sc": "court",
+   "y": [
+    "SURCHARGE"
+   ],
+   "q": "old documents",
+   "q2": "documents",
+   "img": []
+  },
+  {
+   "t": "Aujourd'hui, le bateau repose toujours au fond de l'eau. Des familles demandent encore qu'on le remonte.",
+   "sc": "sea",
+   "y": [
+    "FOND"
+   ],
+   "q": "underwater ocean dark",
+   "q2": "underwater",
+   "img": [
+    "19b5ddd6-930f-4672-8c92-3411ef8a6ed0",
+    "3207fdbb-911d-452f-9391-a40d610139d7"
+   ]
+  },
+  {
+   "t": "Chaque 26 septembre, le pays se souvient.",
+   "say": "Chaque vingt-six septembre, le pays se souvient.",
+   "sc": "year",
+   "p": "2002",
+   "y": [
+    "SOUVIENT"
+   ],
+   "q": "candle flame dark",
+   "q2": "candle",
+   "img": []
+  },
+  {
+   "t": "Tu connaissais l'histoire du Joola ? Laisse un mot pour les victimes en commentaire. Abonne-toi pour la prochaine histoire.",
+   "say": "Tu connaissais l'histoire du Diola ? Laisse un mot pour les victimes en commentaire. Abonne-toi pour la prochaine histoire.",
+   "sc": "end",
+   "y": [
+    "VICTIMES"
+   ],
+   "q": "ocean sunset calm",
+   "q2": "sunset",
+   "img": []
+  }
+ ],
+ "v": 2
+}

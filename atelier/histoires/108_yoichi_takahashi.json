@@ -1,0 +1,114 @@
+{
+ "titre": "Yoichi Takahashi — Olive et Tom",
+ "accroche": "Ce dessin animé a créé des footballeurs…",
+ "legende": "Le manga qui a fait rêver Iniesta et Torres ⚽ #histoirevraie #unevoixunehistoire #oliveettom #football #pourtoi",
+ "segments": [
+  {
+   "t": "Un manga de foot a fait rêver de futurs champions, comme Iniesta ou Fernando Torres.",
+   "sc": "question",
+   "y": [
+    "champions"
+   ],
+   "img": []
+  },
+  {
+   "t": "Yoichi Takahashi naît en 1960 à Tokyo. À l'époque, au Japon, c'est le baseball qui règne.",
+   "sc": "year",
+   "p": "1960",
+   "y": [
+    "baseball"
+   ],
+   "cap": "TOKYO · 1960",
+   "img": [
+    "ebc95fb3-0304-4bd2-ab76-f0b9014beb43"
+   ]
+  },
+  {
+   "t": "En 1978, il regarde la Coupe du monde de football à la télé. Coup de foudre.",
+   "sc": "year",
+   "p": "1978",
+   "y": [
+    "foudre"
+   ],
+   "cap": "ARGENTINE · 1978",
+   "img": []
+  },
+  {
+   "t": "En 1981, il lance Captain Tsubasa : un gamin qui vit pour le ballon et rêve de Coupe du monde.",
+   "sc": "year",
+   "p": "1981",
+   "y": [
+    "Captain Tsubasa"
+   ],
+   "img": [
+    "7fe6a651-d74e-4749-9ccf-3698b7c90a6c"
+   ]
+  },
+  {
+   "t": "Au Japon, des milliers d'enfants se mettent au foot grâce à lui.",
+   "sc": "crowd",
+   "y": [
+    "foot"
+   ],
+   "img": []
+  },
+  {
+   "t": "En France, le dessin animé arrive en 1988, sous le nom Olive et Tom.",
+   "sc": "city",
+   "y": [
+    "Olive et Tom"
+   ],
+   "cap": "FRANCE · 1988",
+   "img": []
+  },
+  {
+   "t": "Les terrains qui n'en finissent pas et les matchs qui durent plusieurs épisodes deviennent cultes.",
+   "sc": "question",
+   "y": [
+    "terrains"
+   ],
+   "img": [
+    "1cf58be0-61b1-4d78-971c-6c35c6615819"
+   ]
+  },
+  {
+   "t": "Des pros racontent avoir grandi avec : le Japonais Hidetoshi Nakata, l'Espagnol Andrés Iniesta, Fernando Torres…",
+   "sc": "crowd",
+   "y": [
+    "grandi"
+   ],
+   "img": [
+    "88f3c144-bdd1-4fec-bb58-a445cea0dce0"
+   ]
+  },
+  {
+   "t": "Le manga dépasse les 80 millions d'exemplaires.",
+   "sc": "counter",
+   "p": "80000000|EXEMPLAIRES",
+   "y": [
+    "80 millions"
+   ],
+   "img": []
+  },
+  {
+   "t": "En 2024, après 43 ans, Takahashi arrête de dessiner le manga. Il veut raconter la suite autrement.",
+   "sc": "year",
+   "p": "2024",
+   "y": [
+    "43 ans"
+   ],
+   "img": [
+    "ebc95fb3-0304-4bd2-ab76-f0b9014beb43"
+   ]
+  },
+  {
+   "t": "Toi, tu regardais Olive et Tom ? Dis-le en commentaire. Abonne-toi pour la prochaine histoire.",
+   "sc": "end",
+   "y": [
+    "Olive"
+   ],
+   "img": []
+  }
+ ],
+ "v": 2
+}

@@ -1,0 +1,127 @@
+{
+ "titre": "La mutinerie du Bounty",
+ "accroche": "Ils ont abandonné leur capitaine en mer…",
+ "legende": "Abandonné au milieu du Pacifique… et il s'en sort ⛵ #histoirevraie #unevoixunehistoire #bounty #pacifique #pourtoi",
+ "segments": [
+  {
+   "t": "Ils ont abandonné leur capitaine dans une barque, en plein Pacifique. Et il a survécu.",
+   "sc": "question",
+   "y": [
+    "PACIFIQUE"
+   ],
+   "img": [
+    "7292bf39-69cb-438f-a942-d01097ac7b8f"
+   ]
+  },
+  {
+   "t": "1787. Le navire britannique Bounty part pour Tahiti, commandé par William Bligh.",
+   "sc": "year",
+   "p": "1787",
+   "y": [
+    "TAHITI"
+   ],
+   "cap": "ANGLETERRE · 1787",
+   "img": [
+    "90eb3820-5989-4716-ad1f-d7e9aa253d62"
+   ]
+  },
+  {
+   "t": "Sa mission : ramener des plants d'arbre à pain, pour nourrir les esclaves des Antilles.",
+   "sc": "sea",
+   "y": [
+    "ARBRE À PAIN"
+   ],
+   "img": [
+    "79a8c9de-df5b-4bf7-aa8d-5fcdcc2e3c2f",
+    "d041d5f2-006e-42e4-bdfc-8d06321f63d9"
+   ]
+  },
+  {
+   "t": "À Tahiti, l'équipage reste cinq mois. Personne n'a envie de repartir.",
+   "sc": "village",
+   "y": [
+    "REPARTIR"
+   ],
+   "cap": "TAHITI · 1788",
+   "img": [
+    "c3a060ce-7785-488f-b95f-30de2b34a920",
+    "8cecb673-48b0-4ece-b060-d9bf1d399316"
+   ]
+  },
+  {
+   "t": "Le 28 avril 1789, son second, Fletcher Christian, s'empare du navire.",
+   "sc": "duo",
+   "y": [
+    "CHRISTIAN"
+   ],
+   "img": [
+    "4ed1c109-653b-4599-9815-2f680e04d321"
+   ]
+  },
+  {
+   "t": "Bligh et 18 fidèles sont jetés dans une chaloupe de sept mètres.",
+   "sc": "sea",
+   "y": [
+    "CHALOUPE"
+   ],
+   "img": [
+    "22df8a58-8126-495c-852b-35b3738d5584"
+   ]
+  },
+  {
+   "t": "Bligh rejoint pourtant l'île de Timor. Plus de 6000 kilomètres en 47 jours.",
+   "sc": "counter",
+   "p": "6000|KILOMÈTRES EN CHALOUPE",
+   "y": [
+    "TIMOR"
+   ],
+   "img": []
+  },
+  {
+   "t": "Un seul homme meurt en route. Un exploit de navigation historique.",
+   "sc": "sea",
+   "y": [
+    "EXPLOIT"
+   ],
+   "img": [
+    "ef480162-a94e-4f29-a6aa-cad06b16e4a9"
+   ]
+  },
+  {
+   "t": "Les mutins, eux, filent vers l'île isolée de Pitcairn, avec des Tahitiens. Et ils brûlent le Bounty.",
+   "sc": "mountain",
+   "y": [
+    "PITCAIRN"
+   ],
+   "img": []
+  },
+  {
+   "t": "En 1808, un navire américain les retrouve enfin. Un seul mutin est encore en vie.",
+   "sc": "newspaper",
+   "p": "LES MUTINS RETROUVÉS",
+   "y": [
+    "VIE"
+   ],
+   "img": []
+  },
+  {
+   "t": "Leurs descendants vivent encore sur Pitcairn. Et Bligh ? Pour beaucoup d'historiens, il n'était pas le tyran des films.",
+   "sc": "museum",
+   "y": [
+    "DESCENDANTS"
+   ],
+   "img": [
+    "417e75aa-96e7-4d97-ace2-dc4123a8c20c"
+   ]
+  },
+  {
+   "t": "Toi, t'aurais suivi qui ? Dis-le en commentaire. Abonne-toi pour la prochaine histoire.",
+   "sc": "end",
+   "y": [
+    "QUI"
+   ],
+   "img": []
+  }
+ ],
+ "v": 2
+}

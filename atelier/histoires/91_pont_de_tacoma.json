@@ -1,0 +1,123 @@
+{
+ "titre": "Le pont de Tacoma qui dansait",
+ "accroche": "Ce pont ondulait comme un serpent…",
+ "legende": "Le pont qui dansait avec le vent 🌉 #histoirevraie #unevoixunehistoire #tacoma #ingenierie #pourtoi",
+ "segments": [
+  {
+   "t": "Un pont tout neuf, en acier et en béton… qui ondulait comme un ruban dans le vent.",
+   "sc": "question",
+   "y": [
+    "RUBAN"
+   ],
+   "img": []
+  },
+  {
+   "t": "Juillet 1940, État de Washington, aux États-Unis. On inaugure le pont suspendu de Tacoma Narrows.",
+   "sc": "year",
+   "y": [
+    "TACOMA"
+   ],
+   "p": "1940",
+   "cap": "WASHINGTON · 1940",
+   "img": [
+    "7b6b73a2-3033-445f-81e4-1c660d30a429"
+   ]
+  },
+  {
+   "t": "C'est l'un des plus longs ponts suspendus du monde. Mais il est très fin et très léger.",
+   "sc": "duo",
+   "y": [
+    "LÉGER"
+   ],
+   "img": []
+  },
+  {
+   "t": "Au moindre vent, le tablier monte et descend.",
+   "sc": "sea",
+   "y": [
+    "VENT"
+   ],
+   "img": [
+    "4a850b99-019a-4e05-9250-e343894de2a3"
+   ]
+  },
+  {
+   "t": "On le surnomme Gertie la galopante. Certains viennent exprès pour sentir les vagues en voiture.",
+   "sc": "car",
+   "y": [
+    "GALOPANTE"
+   ],
+   "img": []
+  },
+  {
+   "t": "7 novembre 1940. Le vent souffle à environ 65 kilomètres à l'heure.",
+   "sc": "counter",
+   "y": [
+    "65"
+   ],
+   "p": "65|KM/H DE VENT",
+   "img": []
+  },
+  {
+   "t": "Soudain, le pont se met à se tordre, comme une vague géante.",
+   "sc": "sea",
+   "y": [
+    "TORDRE"
+   ],
+   "img": []
+  },
+  {
+   "t": "Un journaliste abandonne sa voiture sur le pont et rampe jusqu'à la terre ferme.",
+   "sc": "car",
+   "y": [
+    "RAMPE"
+   ],
+   "img": []
+  },
+  {
+   "t": "Une caméra filme tout. Vers 11 heures, le milieu du pont s'effondre.",
+   "sc": "newspaper",
+   "y": [
+    "EFFONDRE"
+   ],
+   "p": "LE PONT S'EFFONDRE",
+   "img": []
+  },
+  {
+   "t": "Aucun humain ne meurt. La seule victime est le chien du journaliste, resté dans la voiture.",
+   "sc": "question",
+   "y": [
+    "CHIEN"
+   ],
+   "img": []
+  },
+  {
+   "t": "Longtemps, les manuels ont parlé de résonance. En réalité, c'est plus subtil.",
+   "sc": "court",
+   "y": [
+    "RÉSONANCE"
+   ],
+   "img": []
+  },
+  {
+   "t": "Le vent et le tablier s'alimentent l'un l'autre. Depuis, les grands ponts sont testés en soufflerie.",
+   "sc": "duo",
+   "y": [
+    "SOUFFLERIE"
+   ],
+   "img": [
+    "33349afa-a3d5-429a-bec8-0fc8244eddf7",
+    "1827e3c0-6917-45de-9d3e-c98bdba23f3d"
+   ]
+  },
+  {
+   "t": "Tu aurais osé traverser Gertie la galopante ? Dis-le en commentaire. Abonne-toi pour la prochaine histoire.",
+   "sc": "end",
+   "y": [
+    "GERTIE"
+   ],
+   "img": []
+  }
+ ],
+ "v": 2
+}

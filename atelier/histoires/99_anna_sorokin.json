@@ -1,0 +1,127 @@
+{
+ "titre": "Anna Sorokin, la fausse héritière",
+ "accroche": "Héritière milliardaire ? Elle n'avait rien…",
+ "legende": "Elle a bluffé tout New York avec un faux héritage 💸 #histoirevraie #unevoixunehistoire #annadelvey #arnaque #pourtoi",
+ "segments": [
+  {
+   "t": "Tout New York l'a prise pour une riche héritière. Elle n'avait presque rien.",
+   "sc": "question",
+   "y": [
+    "HÉRITIÈRE"
+   ],
+   "img": []
+  },
+  {
+   "t": "Elle s'appelle Anna Sorokin. Née en Russie en 1991, elle grandit en Allemagne.",
+   "sc": "year",
+   "y": [
+    "SOROKIN"
+   ],
+   "p": "1991",
+   "img": []
+  },
+  {
+   "t": "Vers 2013, elle arrive à New York sous un autre nom : Anna Delvey, riche héritière allemande.",
+   "sc": "nightcity",
+   "y": [
+    "DELVEY"
+   ],
+   "cap": "NEW YORK · 2013",
+   "img": [
+    "81c6ada9-3f97-4cc8-9a6e-a8ea5f339063"
+   ]
+  },
+  {
+   "t": "Elle raconte qu'une fortune familiale de plusieurs dizaines de millions l'attend.",
+   "sc": "counter",
+   "y": [
+    "FORTUNE"
+   ],
+   "p": "60000000|EUROS IMAGINAIRES",
+   "img": []
+  },
+  {
+   "t": "Hôtels de luxe, grands restaurants, gros pourboires en billets de 100 dollars.",
+   "sc": "nightcity",
+   "y": [
+    "POURBOIRES"
+   ],
+   "img": [
+    "805c22cc-2a03-4873-bc15-cbbfe9085621"
+   ]
+  },
+  {
+   "t": "Son grand projet : un club d'art privé, dans un immeuble historique de Park Avenue.",
+   "sc": "city",
+   "y": [
+    "CLUB"
+   ],
+   "img": []
+  },
+  {
+   "t": "Pour le financer, elle demande aux banques un prêt de 22 millions de dollars, avec de faux documents.",
+   "sc": "court",
+   "y": [
+    "PRÊT"
+   ],
+   "img": []
+  },
+  {
+   "t": "En 2017, elle invite une amie à Marrakech. Sa carte ne passe pas : l'amie paie plus de 60 000 dollars.",
+   "sc": "duo",
+   "y": [
+    "MARRAKECH"
+   ],
+   "cap": "MARRAKECH · 2017",
+   "img": [
+    "a4d339ac-46c6-4942-9e76-cef26975c84f",
+    "2c1cb634-d605-4d53-a3ce-ec60eafd76fd"
+   ]
+  },
+  {
+   "t": "Les hôtels impayés s'accumulent. Fin 2017, Anna Sorokin est arrêtée.",
+   "sc": "prison",
+   "y": [
+    "ARRÊTÉE"
+   ],
+   "img": [
+    "658c2237-9b01-46a1-86d0-bd06319f586e"
+   ]
+  },
+  {
+   "t": "En 2019, elle est reconnue coupable d'escroquerie et de vols.",
+   "sc": "court",
+   "y": [
+    "COUPABLE"
+   ],
+   "img": []
+  },
+  {
+   "t": "Elle écope de quatre à douze ans de prison, et sort en 2021.",
+   "sc": "year",
+   "y": [
+    "PRISON"
+   ],
+   "p": "2021",
+   "img": []
+  },
+  {
+   "t": "Twist final : Netflix achète les droits de son histoire et en fait une série.",
+   "sc": "newspaper",
+   "y": [
+    "NETFLIX"
+   ],
+   "p": "LA FAUSSE HÉRITIÈRE EN SÉRIE",
+   "img": []
+  },
+  {
+   "t": "Arnaqueuse de génie ou simple menteuse ? Dis-le en commentaire. Abonne-toi pour la prochaine histoire.",
+   "sc": "end",
+   "y": [
+    "MENTEUSE"
+   ],
+   "img": []
+  }
+ ],
+ "v": 2
+}

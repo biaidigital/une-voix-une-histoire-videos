@@ -1,0 +1,111 @@
+{
+ "titre": "Tony Valente — le Français qui a conquis le Japon",
+ "accroche": "Un Français a vendu son manga… aux Japonais…",
+ "legende": "Le premier manga français publié au Japon 🇫🇷🇯🇵 #histoirevraie #unevoixunehistoire #radiant #manga #pourtoi",
+ "segments": [
+  {
+   "t": "Un Français a réussi l'impossible : faire publier son manga… au Japon.",
+   "sc": "question",
+   "y": [
+    "Japon"
+   ],
+   "img": []
+  },
+  {
+   "t": "Tony Valente naît en 1984 à Toulouse. Comme beaucoup de gamins de sa génération, il grandit avec les mangas.",
+   "sc": "year",
+   "p": "1984",
+   "y": [
+    "Toulouse"
+   ],
+   "cap": "TOULOUSE · 1984",
+   "img": [
+    "88cf545d-e1c0-43b8-9de0-d4efc458b63b"
+   ]
+  },
+  {
+   "t": "Il commence dans la BD franco-belge, avec des séries d'aventure et de fantasy.",
+   "sc": "studio",
+   "y": [
+    "BD"
+   ],
+   "img": []
+  },
+  {
+   "t": "En 2010, il part vivre à Montréal, au Canada. Et il se lance dans son projet fou : un vrai manga.",
+   "sc": "city",
+   "y": [
+    "Montréal"
+   ],
+   "cap": "MONTRÉAL · 2010",
+   "img": [
+    "8dd19a4d-3757-4f03-aa6c-855b8b86c875"
+   ]
+  },
+  {
+   "t": "En 2013 sort Radiant : Seth, un jeune sorcier, veut chasser les monstres tombés du ciel.",
+   "sc": "year",
+   "p": "2013",
+   "y": [
+    "Radiant"
+   ],
+   "img": []
+  },
+  {
+   "t": "En France, les lecteurs suivent. Mais le vrai choc arrive deux ans plus tard.",
+   "sc": "crowd",
+   "y": [
+    "France"
+   ],
+   "img": [
+    "2072a410-9855-4229-a3ee-ea55fa50816d"
+   ]
+  },
+  {
+   "t": "En 2015, un éditeur japonais publie Radiant au Japon. C'est le premier manga français publié là-bas.",
+   "sc": "year",
+   "p": "2015",
+   "y": [
+    "premier"
+   ],
+   "cap": "JAPON · 2015",
+   "img": [
+    "46bcb416-1a1d-451f-8c8f-c993bfe0d983"
+   ]
+  },
+  {
+   "t": "En 2018, nouvelle claque : un studio japonais en fait un anime, diffusé sur NHK, la grande chaîne publique japonaise.",
+   "sc": "nightcity",
+   "y": [
+    "NHK"
+   ],
+   "cap": "JAPON · 2018",
+   "img": []
+  },
+  {
+   "t": "Une première pour un manga français.",
+   "sc": "duo",
+   "y": [
+    "première"
+   ],
+   "img": []
+  },
+  {
+   "t": "Radiant a ouvert la voie aux mangas français, qu'on appelle parfois les manfras.",
+   "sc": "crowd",
+   "y": [
+    "manfras"
+   ],
+   "img": []
+  },
+  {
+   "t": "Tu lis des mangas français ? Lesquels ? Dis-le en commentaire. Abonne-toi pour la prochaine histoire.",
+   "sc": "end",
+   "y": [
+    "français"
+   ],
+   "img": []
+  }
+ ],
+ "v": 2
+}

@@ -1,0 +1,152 @@
+{
+ "titre": "D.B. Cooper — l'homme qui a sauté dans la nuit",
+ "accroche": "Il a sauté… et il a disparu.",
+ "legende": "Le seul pirate de l'air jamais retrouvé 🪂 #histoirevraie #unevoixunehistoire #dbcooper #mystere #pourtoi",
+ "segments": [
+  {
+   "t": "Il a détourné un avion, pris la rançon, et sauté en parachute. Personne ne l'a jamais revu.",
+   "sc": "question",
+   "y": [
+    "PARACHUTE"
+   ],
+   "img": [
+    "6ec83600-e61d-4781-844f-ec9a0608f379",
+    "31435524-0728-4dae-87ff-8e516070fd14"
+   ]
+  },
+  {
+   "t": "24 novembre 1971. Un homme en costume prend un vol de Portland vers Seattle.",
+   "say": "Le 24 novembre 1971. Un homme en costume prend un vol de Portlande vers Siatel.",
+   "sc": "airport",
+   "p": "VOL 305|SEATTLE|À L'HEURE",
+   "y": [
+    "SEATTLE"
+   ],
+   "cap": "PORTLAND · 1971",
+   "img": [
+    "d258811f-255e-4c9f-b810-96ff2475e683"
+   ]
+  },
+  {
+   "t": "Il se fait appeler Dan Cooper. La presse dira, par erreur, DB Cooper.",
+   "say": "Il se fait appeler Danne Coupeur. La presse dira, par erreur, Di Bi Coupeur.",
+   "sc": "question",
+   "y": [
+    "ERREUR"
+   ],
+   "img": []
+  },
+  {
+   "t": "En vol, il tend un mot à une hôtesse : il dit avoir une bombe.",
+   "sc": "duo",
+   "y": [
+    "BOMBE"
+   ],
+   "img": []
+  },
+  {
+   "t": "Il exige 200 000 dollars et quatre parachutes.",
+   "say": "Il exige deux cent mille dollars et quatre parachutes.",
+   "sc": "counter",
+   "p": "200000|DOLLARS EXIGÉS",
+   "y": [
+    "PARACHUTES"
+   ],
+   "img": []
+  },
+  {
+   "t": "À Seattle, il obtient tout, et libère les passagers.",
+   "say": "À Siatel, il obtient tout, et libère les passagers.",
+   "sc": "airport",
+   "p": "VOL 305|SEATTLE|RETARDÉ",
+   "y": [
+    "PASSAGERS"
+   ],
+   "cap": "SEATTLE",
+   "img": []
+  },
+  {
+   "t": "L'avion redécolle. En pleine nuit, il ouvre l'escalier arrière… et il saute.",
+   "sc": "mountain",
+   "y": [
+    "SAUTE"
+   ],
+   "img": [
+    "c88d372b-7015-4dbb-9629-cf42d939a042"
+   ]
+  },
+  {
+   "t": "Il disparaît au-dessus des forêts.",
+   "sc": "nightcity",
+   "y": [
+    "FORÊTS"
+   ],
+   "img": [
+    "71809e8a-12b2-46a1-8daf-4c5fe9f60fcc"
+   ]
+  },
+  {
+   "t": "Le FBI lance une immense chasse à l'homme. Des centaines de suspects, aucune preuve.",
+   "say": "Le èf bi aï lance une immense chasse à l'homme. Des centaines de suspects, aucune preuve.",
+   "sc": "court",
+   "y": [
+    "SUSPECTS"
+   ],
+   "img": [
+    "0e64163b-3595-4050-8e98-68c760a62925"
+   ]
+  },
+  {
+   "t": "En 1980, un enfant trouve des billets au bord d'une rivière.",
+   "sc": "year",
+   "p": "1980",
+   "y": [
+    "BILLETS"
+   ],
+   "img": [
+    "f5305568-951b-4cbe-aff1-af3f7e765ee6"
+   ]
+  },
+  {
+   "t": "Environ 5 800 dollars de la rançon.",
+   "say": "Environ cinq mille huit cents dollars de la rançon.",
+   "sc": "counter",
+   "p": "5800|DOLLARS RETROUVÉS",
+   "y": [
+    "RANÇON"
+   ],
+   "img": []
+  },
+  {
+   "t": "Le reste de l'argent, et l'homme, restent introuvables.",
+   "sc": "question",
+   "y": [
+    "INTROUVABLES"
+   ],
+   "img": [
+    "15288356-9f36-4aff-b796-9c73f9551716"
+   ]
+  },
+  {
+   "t": "En 2016, le FBI arrête l'enquête active, sans solution.",
+   "say": "En 2016, le èf bi aï arrête l'enquête active, sans solution.",
+   "sc": "court",
+   "y": [
+    "SOLUTION"
+   ],
+   "cap": "2016",
+   "img": [
+    "9a7b9531-7a42-4bea-8423-2386fc83d830"
+   ]
+  },
+  {
+   "t": "Selon toi, a-t-il survécu au saut ? Dis-le en commentaire. Abonne-toi pour la prochaine histoire.",
+   "sc": "end",
+   "y": [
+    "COMMENTAIRE"
+   ],
+   "img": []
+  }
+ ],
+ "v": 2
+}

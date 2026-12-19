@@ -1,0 +1,126 @@
+{
+ "titre": "Balto, Togo et la course du sérum vers Nome",
+ "accroche": "Le vrai héros n'était pas Balto…",
+ "legende": "Tout le monde connaît Balto… mais le vrai héros s'appelait Togo 🐺 #histoirevraie #unevoixunehistoire #balto #alaska #pourtoi",
+ "segments": [
+  {
+   "t": "Il a sa statue à New York. Pourtant, le vrai héros de cette histoire, c'est un autre chien.",
+   "sc": "question",
+   "y": [
+    "AUTRE CHIEN"
+   ],
+   "img": [
+    "0d27403c-6978-4212-a96e-46c741fa7c7a"
+   ]
+  },
+  {
+   "t": "Janvier 1925, à Nome, en Alaska. Une épidémie de diphtérie menace les enfants de la ville.",
+   "sc": "year",
+   "p": "1925",
+   "y": [
+    "DIPHTÉRIE"
+   ],
+   "cap": "NOME · ALASKA · 1925",
+   "img": [
+    "2acf6f30-2609-4469-8827-3fdfc5ca5eda"
+   ]
+  },
+  {
+   "t": "Le remède est à plus de 1000 kilomètres. Et aucun avion ne peut voler dans ce froid.",
+   "sc": "counter",
+   "p": "1085|KILOMÈTRES",
+   "y": [
+    "REMÈDE"
+   ],
+   "img": []
+  },
+  {
+   "t": "Alors on organise un relais de traîneaux à chiens, en pleine tempête.",
+   "sc": "mountain",
+   "y": [
+    "TRAÎNEAUX"
+   ],
+   "img": [
+    "0f14ddd7-534c-4200-8fd4-78335de37a90"
+   ]
+  },
+  {
+   "t": "L'étape la plus longue revient au musher Leonhard Seppala, et à son chien de tête : Togo.",
+   "sc": "duo",
+   "y": [
+    "TOGO"
+   ],
+   "img": [
+    "2409de9b-8b3b-48c5-8bbd-0ed0a99d8137"
+   ]
+  },
+  {
+   "t": "Togo a 12 ans. Il guide l'équipe sur la mer gelée, où la glace peut se briser à tout moment.",
+   "sc": "sea",
+   "y": [
+    "MER GELÉE"
+   ],
+   "img": [
+    "b8040c70-2e55-4e7d-a63e-e3fd9410f7ba"
+   ]
+  },
+  {
+   "t": "Au total, Togo parcourt des centaines de kilomètres. Bien plus que tous les autres chiens.",
+   "sc": "question",
+   "y": [
+    "CENTAINES"
+   ],
+   "img": []
+  },
+  {
+   "t": "La dernière étape, elle, revient à Balto, dans l'équipe de Gunnar Kaasen.",
+   "sc": "duo",
+   "y": [
+    "BALTO"
+   ],
+   "img": [
+    "3a966646-ceab-49a1-bf40-f1f4774c6b12"
+   ]
+  },
+  {
+   "t": "Le 2 février 1925, au petit matin, Balto entre dans Nome. Le sérum est arrivé en moins de six jours.",
+   "sc": "newspaper",
+   "p": "LE SÉRUM EST ARRIVÉ",
+   "y": [
+    "NOME"
+   ],
+   "img": []
+  },
+  {
+   "t": "Les journaux s'emballent. Balto devient une star, avec sa statue à Central Park dès la fin de l'année.",
+   "sc": "nightcity",
+   "y": [
+    "STAR"
+   ],
+   "img": [
+    "5c8fe417-3e95-4f44-8ed9-b39aa08079d1",
+    "a41cd37a-e293-4250-bb55-629e2abbfea3"
+   ]
+  },
+  {
+   "t": "Togo, lui, restera presque oublié… jusqu'à un film sorti en 2019.",
+   "sc": "vinyl",
+   "p": "TOGO|2019",
+   "y": [
+    "OUBLIÉ"
+   ],
+   "img": [
+    "2409de9b-8b3b-48c5-8bbd-0ed0a99d8137"
+   ]
+  },
+  {
+   "t": "Toi, tu connaissais Togo ? Dis-le en commentaire. Abonne-toi pour la prochaine histoire.",
+   "sc": "end",
+   "y": [
+    "TOGO"
+   ],
+   "img": []
+  }
+ ],
+ "v": 2
+}

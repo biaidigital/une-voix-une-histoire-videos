@@ -1,0 +1,175 @@
+{
+ "titre": "El Chapo — l'évasion par le tunnel",
+ "accroche": "Évadé par un trou sous la douche…",
+ "legende": "Un trou sous la douche, 1,5 km de tunnel 🕳️ #histoirevraie #unevoixunehistoire #elchapo #mexique #evasion",
+ "segments": [
+  {
+   "t": "Il s'est évadé d'une prison de haute sécurité… par un trou sous sa douche.",
+   "sc": "question",
+   "y": [
+    "DOUCHE"
+   ],
+   "q": "prison shower",
+   "q2": "prison",
+   "img": []
+  },
+  {
+   "t": "Joaquín Guzmán, surnommé El Chapo, est le chef du cartel de Sinaloa, au Mexique.",
+   "say": "Joakine Gousmane, surnommé El Tchapo, est le chef du cartel de Sinaloa, au Mexique.",
+   "sc": "nightcity",
+   "y": [
+    "CARTEL"
+   ],
+   "cap": "MEXIQUE",
+   "q": "mexico desert",
+   "q2": "desert",
+   "img": [
+    "714ebad0-4ac5-47c0-b65a-4503fe155284"
+   ]
+  },
+  {
+   "t": "En 2001, il s'était déjà évadé d'une autre prison, sans doute grâce à des complicités.",
+   "sc": "prison",
+   "y": [
+    "DÉJÀ"
+   ],
+   "q": "prison wall",
+   "q2": "prison",
+   "img": []
+  },
+  {
+   "t": "Repris en 2014, il est enfermé à l'Altiplano, la prison la plus sûre du pays.",
+   "sc": "court",
+   "y": [
+    "SÛRE"
+   ],
+   "q": "prison watchtower",
+   "q2": "prison",
+   "img": [
+    "87fe7d49-a95c-4602-a554-9f1769a36d47"
+   ]
+  },
+  {
+   "t": "11 juillet 2015, le soir. Il se dirige vers le coin douche de sa cellule, que les caméras ne voient pas.",
+   "say": "Onze juillet 2015, le soir. Il se dirige vers le coin douche de sa cellule, que les caméras ne voient pas.",
+   "sc": "prison",
+   "y": [
+    "CAMÉRAS"
+   ],
+   "cap": "11 JUILLET 2015",
+   "q": "security camera",
+   "q2": "camera",
+   "img": []
+  },
+  {
+   "t": "Et il disparaît.",
+   "sc": "question",
+   "y": [
+    "DISPARAÎT"
+   ],
+   "q": "empty prison cell",
+   "q2": "prison",
+   "img": []
+  },
+  {
+   "t": "Dans le sol : un trou d'environ cinquante centimètres de côté.",
+   "sc": "year",
+   "p": "50 CM",
+   "y": [
+    "TROU"
+   ],
+   "q": "hole in floor",
+   "q2": "hole",
+   "img": []
+  },
+  {
+   "t": "Dessous, un tunnel d'environ un kilomètre et demi, éclairé et aéré.",
+   "sc": "counter",
+   "p": "1500|MÈTRES DE TUNNEL",
+   "y": [
+    "TUNNEL"
+   ],
+   "q": "underground tunnel lights",
+   "q2": "tunnel",
+   "img": []
+  },
+  {
+   "t": "Et même une moto modifiée, posée sur des rails, qui a servi au chantier.",
+   "sc": "question",
+   "y": [
+    "MOTO"
+   ],
+   "q": "motorcycle rails",
+   "q2": "motorcycle",
+   "img": []
+  },
+  {
+   "t": "Le tunnel débouche dans une maison en construction, en pleine campagne.",
+   "sc": "car",
+   "y": [
+    "MAISON"
+   ],
+   "q": "construction site house",
+   "q2": "construction",
+   "img": [
+    "1b3536f3-df74-4d43-a475-a98654ef1d3e"
+   ]
+  },
+  {
+   "t": "C'est une humiliation pour le gouvernement. Une immense chasse à l'homme commence.",
+   "sc": "newspaper",
+   "p": "EL CHAPO S'ÉVADE ENCORE",
+   "y": [
+    "HUMILIATION"
+   ],
+   "q": "police helicopter night",
+   "q2": "police",
+   "img": []
+  },
+  {
+   "t": "Six mois plus tard, en janvier 2016, il est repris.",
+   "sc": "car",
+   "y": [
+    "REPRIS"
+   ],
+   "cap": "JANVIER 2016",
+   "q": "police lights night",
+   "q2": "police",
+   "img": [
+    "0aaa1589-574e-4b51-a593-c07571add163"
+   ]
+  },
+  {
+   "t": "Extradé aux États-Unis, il est condamné en 2019 à la prison à vie.",
+   "sc": "court",
+   "y": [
+    "VIE"
+   ],
+   "cap": "2019",
+   "q": "courtroom gavel",
+   "q2": "court",
+   "img": []
+  },
+  {
+   "t": "Aujourd'hui, il est enfermé dans une prison réputée être la plus sûre des États-Unis.",
+   "sc": "prison",
+   "y": [
+    "SÛRE"
+   ],
+   "q": "prison fence barbed wire",
+   "q2": "prison",
+   "img": []
+  },
+  {
+   "t": "Comment un tel tunnel a pu être creusé sans que personne ne voie rien ? Ton avis en commentaire. Abonne-toi pour la prochaine histoire.",
+   "sc": "end",
+   "y": [
+    "TUNNEL"
+   ],
+   "q": "sunset silhouette",
+   "q2": "sunset",
+   "img": []
+  }
+ ],
+ "v": 2
+}

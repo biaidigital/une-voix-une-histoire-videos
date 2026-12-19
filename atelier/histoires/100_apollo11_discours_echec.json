@@ -1,0 +1,124 @@
+{
+ "titre": "Apollo 11 — le discours en cas d'échec",
+ "accroche": "Le discours que Nixon n'a jamais lu…",
+ "legende": "Le discours secret prévu si Apollo 11 échouait 🌕 #histoirevraie #unevoixunehistoire #apollo11 #espace #pourtoi",
+ "segments": [
+  {
+   "t": "En 1969, Nixon avait un discours prêt… si les astronautes restaient bloqués sur la Lune.",
+   "sc": "question",
+   "y": [
+    "DISCOURS"
+   ],
+   "img": [
+    "c355ec81-5d26-4385-ba80-6a9b15dce3e6"
+   ]
+  },
+  {
+   "t": "Apollo 11 décolle avec Neil Armstrong, Buzz Aldrin et Michael Collins.",
+   "sc": "year",
+   "y": [
+    "APOLLO"
+   ],
+   "p": "1969",
+   "cap": "FLORIDE · 1969",
+   "img": [
+    "a22ab050-ae50-4f9c-bca0-3bb11e08e297",
+    "41d8651a-04d1-4c37-b157-0f9f0961dc08"
+   ]
+  },
+  {
+   "t": "Armstrong et Aldrin doivent se poser sur la Lune. Collins reste en orbite.",
+   "sc": "duo",
+   "y": [
+    "ORBITE"
+   ],
+   "img": [
+    "0cb1a3c2-a2f2-47bc-b90f-be984b75a9b4"
+   ]
+  },
+  {
+   "t": "Pour repartir, le moteur du module lunaire doit s'allumer. Aucun moteur de secours.",
+   "sc": "question",
+   "y": [
+    "SECOURS"
+   ],
+   "img": [
+    "1f9c49c7-3b09-4351-90f9-49da4da92096"
+   ]
+  },
+  {
+   "t": "À la Maison-Blanche, William Safire, la plume de Nixon, prépare un texte en cas de catastrophe.",
+   "sc": "court",
+   "y": [
+    "CATASTROPHE"
+   ],
+   "img": [
+    "c7ef9207-e732-49bb-9bb5-38f88612c38c"
+   ]
+  },
+  {
+   "t": "Il commence ainsi : le destin a voulu que les hommes partis explorer la Lune en paix y restent pour reposer en paix.",
+   "sc": "museum",
+   "y": [
+    "DESTIN"
+   ],
+   "img": []
+  },
+  {
+   "t": "Nixon devait appeler leurs épouses. Puis la radio serait coupée.",
+   "sc": "duo",
+   "y": [
+    "ÉPOUSES"
+   ],
+   "img": []
+  },
+  {
+   "t": "20 juillet. Le module se pose, presque à sec. Armstrong fait ses premiers pas.",
+   "sc": "year",
+   "y": [
+    "PAS"
+   ],
+   "p": "20/07/1969",
+   "img": [
+    "20d8d243-1eae-4f9d-bc25-01adcb822b28",
+    "9c7ffe48-a6de-40cc-be12-668cf0a828fa"
+   ]
+  },
+  {
+   "t": "Le lendemain, le moteur s'allume. Les trois hommes rentrent sains et saufs.",
+   "sc": "sea",
+   "y": [
+    "SAUFS"
+   ],
+   "img": [
+    "92982946-d4f4-4157-af03-47aeae21c3d8"
+   ]
+  },
+  {
+   "t": "Le discours est oublié. Le public le découvre bien plus tard, dans les archives.",
+   "sc": "newspaper",
+   "y": [
+    "ARCHIVES"
+   ],
+   "p": "LE DISCOURS SECRET",
+   "img": []
+  },
+  {
+   "t": "En 2019, le MIT en tire une fausse vidéo de Nixon, pour alerter sur les deepfakes.",
+   "sc": "nightcity",
+   "y": [
+    "DEEPFAKES"
+   ],
+   "img": []
+  },
+  {
+   "t": "Tu aurais eu le courage de partir ? Dis-le en commentaire. Abonne-toi pour la prochaine histoire.",
+   "sc": "end",
+   "y": [
+    "COURAGE"
+   ],
+   "img": []
+  }
+ ],
+ "v": 2
+}

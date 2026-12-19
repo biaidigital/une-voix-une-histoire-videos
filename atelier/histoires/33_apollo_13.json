@@ -1,0 +1,142 @@
+{
+ "titre": "Apollo 13 — « Houston, on a eu un problème »",
+ "accroche": "Cette phrase culte n'a jamais été dite…",
+ "legende": "La phrase culte n'a jamais été dite comme ça 🚀 #histoirevraie #unevoixunehistoire #apollo13 #espace #pourtoi",
+ "segments": [
+  {
+   "t": "La phrase culte de la conquête spatiale… n'a jamais été dite comme ça.",
+   "sc": "question",
+   "y": [
+    "JAMAIS"
+   ],
+   "img": [
+    "e0a54bb8-8e29-4a78-bfa2-6fdb13c74d83"
+   ]
+  },
+  {
+   "t": "11 avril 1970. Apollo 13 décolle vers la Lune, avec trois astronautes.",
+   "say": "Le 11 avril 1970. Apollo treize décolle vers la Lune, avec trois astronautes.",
+   "sc": "year",
+   "p": "1970",
+   "y": [
+    "LUNE"
+   ],
+   "cap": "FLORIDE · 1970",
+   "img": [
+    "6f04a2f6-6655-4994-8753-02addb0fd242",
+    "67e01e45-01a5-4f3c-a115-ef8a32329982",
+    "9152d20d-dc0b-4d10-a140-09d76d6658e4"
+   ]
+  },
+  {
+   "t": "Deux jours plus tard, à plus de 300 000 kilomètres de la Terre, un réservoir d'oxygène explose.",
+   "say": "Deux jours plus tard, à plus de trois cent mille kilomètres de la Terre, un réservoir d'oxygène explose.",
+   "sc": "counter",
+   "p": "300000|KILOMÈTRES DE LA TERRE",
+   "y": [
+    "EXPLOSE"
+   ],
+   "img": []
+  },
+  {
+   "t": "L'astronaute Jack Swigert prévient le contrôle : « Houston, on a eu un problème ».",
+   "say": "L'astronaute Djac Souaïgueurt prévient le contrôle : « Ouston, on a eu un problème ».",
+   "sc": "studio",
+   "y": [
+    "PROBLÈME"
+   ],
+   "cap": "HOUSTON",
+   "img": [
+    "75cb654c-9e12-4518-b1ba-23e86aded1de",
+    "430fa4cc-be59-4e4a-8d58-36fde6707379",
+    "e045d0f2-c3d0-4985-b3d2-729fb42d3fef"
+   ]
+  },
+  {
+   "t": "Oui, au passé. « On a un problème », c'est la version du film de 1995.",
+   "sc": "question",
+   "y": [
+    "FILM"
+   ],
+   "img": [
+    "7ed7fbc3-0ed3-48ec-b771-cebeae8e41c5"
+   ]
+  },
+  {
+   "t": "Le vaisseau perd son oxygène et son électricité. Adieu la Lune.",
+   "sc": "newspaper",
+   "p": "APOLLO 13 EN DANGER",
+   "y": [
+    "ÉLECTRICITÉ"
+   ],
+   "img": [
+    "2a34a9ef-28d2-4232-8182-f8a82505b83e",
+    "16b78587-6fee-4aba-b67a-ddccf96ca3ce"
+   ]
+  },
+  {
+   "t": "Ils se réfugient dans le petit module lunaire, prévu pour deux.",
+   "sc": "question",
+   "y": [
+    "RÉFUGIENT"
+   ],
+   "img": [
+    "2828667d-915f-4cfc-a852-94daeb294fc7"
+   ]
+  },
+  {
+   "t": "Puis le gaz carbonique s'accumule : les filtres carrés du vaisseau ne rentrent pas dans le module.",
+   "sc": "duo",
+   "y": [
+    "CARRÉS"
+   ],
+   "img": [
+    "d27b4e88-836c-4cbc-b632-0524af68a004"
+   ]
+  },
+  {
+   "t": "Au sol, les ingénieurs bricolent une solution : sacs plastique, carton, scotch.",
+   "sc": "studio",
+   "y": [
+    "SCOTCH"
+   ],
+   "cap": "HOUSTON",
+   "img": [
+    "8d45bd4d-0b3a-4157-94d8-2910ef62c5ee",
+    "2f49cff3-d5a8-47df-8307-78aeb05ea5cf"
+   ]
+  },
+  {
+   "t": "Ça marche. Ils contournent la Lune et rentrent.",
+   "sc": "question",
+   "y": [
+    "MARCHE"
+   ],
+   "img": [
+    "9afbc775-5424-41f8-93f5-e07d8d04f973",
+    "17984834-e9b1-4fd8-be61-23c6c2412f69"
+   ]
+  },
+  {
+   "t": "Le 17 avril 1970, ils amerrissent dans le Pacifique. Sains et saufs.",
+   "sc": "sea",
+   "y": [
+    "SAUFS"
+   ],
+   "cap": "PACIFIQUE · 1970",
+   "img": [
+    "87cf5526-b00e-4349-a9b5-655c45e5b849",
+    "900817b5-0337-4b1f-841d-674e8cea0bd8"
+   ]
+  },
+  {
+   "t": "On l'a surnommée l'échec réussi. Tu connaissais la vraie phrase ? Dis-le en commentaire. Abonne-toi pour la prochaine histoire.",
+   "sc": "end",
+   "y": [
+    "PHRASE"
+   ],
+   "img": []
+  }
+ ],
+ "v": 2
+}

@@ -1,0 +1,176 @@
+{
+ "titre": "Anvers 2003 — le casse trahi par un sandwich",
+ "accroche": "Trahis par un sandwich à moitié mangé…",
+ "legende": "Le coffre « imprenable » vidé en un week-end 💎 #histoirevraie #unevoixunehistoire #anvers #diamants #casse",
+ "segments": [
+  {
+   "t": "La chambre forte la plus protégée du monde, vidée en un week-end. Et c'est un sandwich qui a trahi les voleurs.",
+   "sc": "question",
+   "y": [
+    "SANDWICH"
+   ],
+   "q": "diamonds closeup",
+   "q2": "diamonds",
+   "img": [
+    "f0edb32d-7971-41be-8ca5-274d9329e117",
+    "4f8ab724-2ea9-452e-8399-7ea4f5215c44"
+   ]
+  },
+  {
+   "t": "Anvers, en Belgique. La capitale mondiale du diamant.",
+   "sc": "nightcity",
+   "y": [
+    "DIAMANT"
+   ],
+   "cap": "ANVERS · 2003",
+   "q": "antwerp city",
+   "q2": "belgium city",
+   "img": [
+    "6e1f1cb9-22a7-4185-8687-0546890623c8",
+    "1febeff7-acd6-475c-ba9e-d35350b0576a"
+   ]
+  },
+  {
+   "t": "Sous l'Antwerp Diamond Centre, une chambre forte bourrée de détecteurs. Réputée imprenable.",
+   "say": "Sous l'Antouerp Diamond Center, une chambre forte bourrée de détecteurs. Réputée imprenable.",
+   "sc": "court",
+   "y": [
+    "IMPRENABLE"
+   ],
+   "q": "security vault door",
+   "q2": "vault",
+   "img": [
+    "f442d12d-1b29-4fbe-a44b-ab043d4743af"
+   ]
+  },
+  {
+   "t": "Un Italien, Leonardo Notarbartolo, loue un bureau dans l'immeuble. Pendant des mois, il observe.",
+   "say": "Un Italien, Léonardo Notarbartolo, loue un bureau dans l'immeuble. Pendant des mois, il observe.",
+   "sc": "nightcity",
+   "y": [
+    "OBSERVE"
+   ],
+   "q": "office window blinds",
+   "q2": "office",
+   "img": [
+    "8d92a428-39b7-4804-81ae-32a4c1a6acd1",
+    "029f2a95-50f5-44dc-8537-bac4557e33bf"
+   ]
+  },
+  {
+   "t": "Février 2003. Un week-end, son équipe entre dans la chambre forte.",
+   "sc": "year",
+   "p": "2003",
+   "y": [
+    "ENTRE"
+   ],
+   "q": "security camera",
+   "q2": "camera",
+   "img": [
+    "19177ad4-cf7f-4b8f-8011-587ca3a3ef07"
+   ]
+  },
+  {
+   "t": "Plus d'une centaine de coffres sont vidés.",
+   "sc": "newspaper",
+   "p": "CASSE DU SIÈCLE À ANVERS",
+   "y": [
+    "CENTAINE"
+   ],
+   "q": "safe deposit boxes",
+   "q2": "vault",
+   "img": []
+  },
+  {
+   "t": "Diamants, or, bijoux : selon les estimations, plus de 100 millions de dollars.",
+   "say": "Diamants, or, bijoux : selon les estimations, plus de cent millions de dollars.",
+   "sc": "counter",
+   "p": "100000000|DOLLARS (ESTIMATION)",
+   "y": [
+    "DOLLARS"
+   ],
+   "q": "diamonds jewelry",
+   "q2": "jewelry",
+   "img": []
+  },
+  {
+   "t": "Mais en repartant, la bande se débarrasse d'un sac poubelle dans un bois, près de l'autoroute.",
+   "sc": "car",
+   "y": [
+    "POUBELLE"
+   ],
+   "q": "highway night",
+   "q2": "highway",
+   "img": [
+    "bde150bd-6169-43a0-b35f-b777e1728cad",
+    "d5db10fd-d277-46f6-b279-2fc6860d0ae0"
+   ]
+  },
+  {
+   "t": "Le propriétaire du terrain le trouve. Dedans : des documents, des enveloppes de diamants… et un sandwich entamé.",
+   "sc": "question",
+   "y": [
+    "SANDWICH"
+   ],
+   "q": "forest garbage bag",
+   "q2": "forest",
+   "img": []
+  },
+  {
+   "t": "Les enquêteurs remontent jusqu'à Notarbartolo. Il est arrêté.",
+   "sc": "prison",
+   "y": [
+    "ARRÊTÉ"
+   ],
+   "q": "detective investigation",
+   "q2": "investigation",
+   "img": []
+  },
+  {
+   "t": "Il est condamné à dix ans de prison. Mais les diamants, eux, n'ont pratiquement jamais été retrouvés.",
+   "sc": "court",
+   "y": [
+    "JAMAIS"
+   ],
+   "q": "prison cell bars",
+   "q2": "prison",
+   "img": [
+    "edbe4d76-0287-4202-a55e-763363e00c9b",
+    "61214310-80e6-4630-b0bf-c105364df381"
+   ]
+  },
+  {
+   "t": "Des années plus tard, il donne sa version : le butin aurait été bien plus petit, et le casse lié à une fraude à l'assurance.",
+   "sc": "duo",
+   "y": [
+    "FRAUDE"
+   ],
+   "q": "old documents",
+   "q2": "documents",
+   "img": []
+  },
+  {
+   "t": "Une version qu'il n'a jamais prouvée.",
+   "sc": "question",
+   "y": [
+    "PROUVÉE"
+   ],
+   "q": "magnifying glass",
+   "q2": "magnifying glass",
+   "img": [
+    "ac94e781-7144-4b99-8d38-992909b07fde"
+   ]
+  },
+  {
+   "t": "Génie du crime, ou pion dans une arnaque encore plus grosse ? Dis-le en commentaire. Abonne-toi pour la prochaine histoire.",
+   "sc": "end",
+   "y": [
+    "COMMENTAIRE"
+   ],
+   "q": "sunset silhouette",
+   "q2": "sunset",
+   "img": []
+  }
+ ],
+ "v": 2
+}

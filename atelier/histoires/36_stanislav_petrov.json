@@ -1,0 +1,141 @@
+{
+ "titre": "Stanislav Petrov — l'homme qui a évité la guerre nucléaire",
+ "accroche": "Il a peut-être sauvé le monde…",
+ "legende": "Une seule décision a évité la catastrophe ☢️ #histoirevraie #unevoixunehistoire #petrov #guerrefroide #pourtoi",
+ "segments": [
+  {
+   "t": "En 1983, un homme a peut-être évité une guerre nucléaire.",
+   "sc": "question",
+   "y": [
+    "NUCLÉAIRE"
+   ],
+   "img": [
+    "faac116b-9b79-47f2-bb2f-de7bcd71ca55"
+   ]
+  },
+  {
+   "t": "26 septembre 1983, en pleine Guerre froide.",
+   "say": "Le 26 septembre 1983, en pleine Guerre froide.",
+   "sc": "year",
+   "p": "1983",
+   "y": [
+    "FROIDE"
+   ],
+   "img": [
+    "fad40dd3-4fa8-4b73-89d7-8c36d506af65"
+   ]
+  },
+  {
+   "t": "Près de Moscou, l'officier Stanislav Petrov surveille le système d'alerte par satellite.",
+   "say": "Près de Moscou, l'officier Stanislave Pétrov surveille le système d'alerte par satellite.",
+   "sc": "nightcity",
+   "y": [
+    "PETROV"
+   ],
+   "cap": "PRÈS DE MOSCOU",
+   "img": [
+    "143354c5-0a7d-4615-8ea3-62d324c5e5b7"
+   ]
+  },
+  {
+   "t": "Soudain, l'alarme : un missile aurait été lancé depuis les États-Unis.",
+   "sc": "airport",
+   "p": "ALERTE|LANCEMENT DÉTECTÉ|ÉTATS-UNIS",
+   "y": [
+    "MISSILE"
+   ],
+   "img": [
+    "a48f4c9f-d48b-4de2-8714-c1d2b7bbff12",
+    "6a4c5f08-961c-4a3e-87f5-2638dab1a83c"
+   ]
+  },
+  {
+   "t": "Puis un deuxième. Un troisième… jusqu'à cinq.",
+   "sc": "counter",
+   "p": "5|MISSILES DÉTECTÉS",
+   "y": [
+    "CINQ"
+   ],
+   "img": []
+  },
+  {
+   "t": "Son rôle : transmettre l'alerte à ses chefs. Qui pourraient riposter.",
+   "sc": "duo",
+   "y": [
+    "RIPOSTER"
+   ],
+   "img": []
+  },
+  {
+   "t": "Mais Petrov doute. Pourquoi attaquer avec seulement cinq missiles ?",
+   "say": "Mais Pétrov doute. Pourquoi attaquer avec seulement cinq missiles ?",
+   "sc": "question",
+   "y": [
+    "DOUTE"
+   ],
+   "img": []
+  },
+  {
+   "t": "Il signale une panne. Puis il attend.",
+   "sc": "nightcity",
+   "y": [
+    "PANNE"
+   ],
+   "img": []
+  },
+  {
+   "t": "Les minutes passent. Rien. Il avait raison.",
+   "sc": "question",
+   "y": [
+    "RAISON"
+   ],
+   "img": []
+  },
+  {
+   "t": "Le satellite avait pris des reflets du soleil sur les nuages pour des missiles.",
+   "sc": "newspaper",
+   "p": "FAUSSE ALERTE",
+   "y": [
+    "SOLEIL"
+   ],
+   "img": [
+    "0a34d6f5-a024-4d22-95a8-1fc07734fb89"
+   ]
+  },
+  {
+   "t": "Petrov n'est pas récompensé, et l'affaire reste secrète.",
+   "say": "Pétrov n'est pas récompensé, et l'affaire reste secrète.",
+   "sc": "court",
+   "y": [
+    "SECRÈTE"
+   ],
+   "img": []
+  },
+  {
+   "t": "Le monde ne découvre son histoire qu'en 1998.",
+   "sc": "year",
+   "p": "1998",
+   "y": [
+    "DÉCOUVRE"
+   ],
+   "img": []
+  },
+  {
+   "t": "Sa mort, en 2017, ne sera connue que des mois plus tard.",
+   "sc": "question",
+   "y": [
+    "MOIS"
+   ],
+   "img": []
+  },
+  {
+   "t": "Toi, à sa place, tu aurais transmis l'alerte ? Dis-le en commentaire. Abonne-toi pour la prochaine histoire.",
+   "sc": "end",
+   "y": [
+    "TRANSMIS"
+   ],
+   "img": []
+  }
+ ],
+ "v": 2
+}

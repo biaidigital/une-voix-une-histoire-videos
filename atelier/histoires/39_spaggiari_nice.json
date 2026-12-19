@@ -1,0 +1,178 @@
+{
+ "titre": "Albert Spaggiari — le casse des égouts de Nice",
+ "accroche": "Ils ont vidé une banque par les égouts…",
+ "legende": "Le casse « sans armes, ni haine, ni violence » 🏦 #histoirevraie #unevoixunehistoire #spaggiari #nice #faitdivers",
+ "segments": [
+  {
+   "t": "Ils ont vidé une banque sans un coup de feu. Et leur chef s'est évadé… par la fenêtre du juge.",
+   "sc": "question",
+   "y": [
+    "BANQUE",
+    "FENÊTRE"
+   ],
+   "q": "bank vault door",
+   "q2": "vault",
+   "img": [
+    "12e3a81b-8b33-4234-b030-3abbafc50b70",
+    "f27de258-46b8-48a0-a21b-4274fe9b4a11"
+   ]
+  },
+  {
+   "t": "Nice, été 1976. Albert Spaggiari est photographe.",
+   "sc": "nightcity",
+   "y": [
+    "PHOTOGRAPHE"
+   ],
+   "cap": "NICE · 1976",
+   "q": "nice coast riviera",
+   "q2": "french riviera",
+   "img": [
+    "687ccc59-e0dd-45ee-86f0-e5e301786101",
+    "a28ca50c-02f4-4295-a0ce-0366a43482bd"
+   ]
+  },
+  {
+   "t": "Mais avec une équipe, il creuse un tunnel depuis les égouts.",
+   "sc": "car",
+   "y": [
+    "ÉGOUTS"
+   ],
+   "cap": "NICE · 1976",
+   "q": "sewer tunnel",
+   "q2": "tunnel",
+   "img": [
+    "f6c7ee92-16f7-4e8d-b82f-52838a96e7fc"
+   ]
+  },
+  {
+   "t": "Leur cible : la salle des coffres de la Société Générale, juste au-dessus.",
+   "sc": "court",
+   "y": [
+    "COFFRES"
+   ],
+   "q": "safe deposit boxes",
+   "q2": "vault",
+   "img": [
+    "4ca57f24-5b1a-40a1-abaa-10aa6428e6dc"
+   ]
+  },
+  {
+   "t": "Un week-end de juillet, ils percent le mur et fracturent des centaines de coffres.",
+   "sc": "nightcity",
+   "y": [
+    "CENTAINES"
+   ],
+   "q": "drilling concrete wall",
+   "q2": "drill",
+   "img": [
+    "5ccdf634-6ccd-497a-b0c6-21b9922bea83",
+    "f0edb32d-7971-41be-8ca5-274d9329e117"
+   ]
+  },
+  {
+   "t": "Le butin est estimé à des dizaines de millions de francs.",
+   "sc": "newspaper",
+   "p": "CASSE DU SIÈCLE À NICE",
+   "y": [
+    "MILLIONS"
+   ],
+   "q": "jewelry gold pile",
+   "q2": "jewelry",
+   "img": []
+  },
+  {
+   "t": "Avant de repartir, ils laissent un message sur le mur : « Sans armes, ni haine, ni violence ».",
+   "sc": "question",
+   "y": [
+    "MESSAGE"
+   ],
+   "q": "graffiti wall writing",
+   "q2": "wall",
+   "img": [
+    "1b684665-7012-4692-926c-21e9c2a73a85"
+   ]
+  },
+  {
+   "t": "En octobre, Spaggiari est arrêté. Il finit par avouer.",
+   "sc": "prison",
+   "y": [
+    "ARRÊTÉ"
+   ],
+   "cap": "OCTOBRE 1976",
+   "q": "police handcuffs closeup",
+   "q2": "police",
+   "img": []
+  },
+  {
+   "t": "Mars 1977. Il est interrogé dans le bureau du juge. Soudain, il saute par la fenêtre.",
+   "sc": "court",
+   "y": [
+    "SAUTE"
+   ],
+   "cap": "MARS 1977",
+   "q": "office window open",
+   "q2": "window",
+   "img": [
+    "130783a5-3be0-47ca-918f-3e943e4d6c7f",
+    "73afc834-94cc-48ab-bc72-cc12244ab6db"
+   ]
+  },
+  {
+   "t": "Il atterrit sur le toit d'une voiture, puis s'enfuit à moto avec un complice.",
+   "sc": "car",
+   "y": [
+    "MOTO"
+   ],
+   "q": "motorcycle night street",
+   "q2": "motorcycle",
+   "img": [
+    "f3cff487-3dde-458c-896e-251314f46cc9",
+    "98405da0-ec6d-4e59-8c8b-1991b9c67961"
+   ]
+  },
+  {
+   "t": "Il ne sera jamais repris. La justice le condamne en son absence à la prison à vie.",
+   "sc": "prison",
+   "y": [
+    "JAMAIS"
+   ],
+   "q": "courtroom gavel",
+   "q2": "court",
+   "img": []
+  },
+  {
+   "t": "Il meurt en 1989, en Italie, de maladie. L'essentiel du butin n'a jamais été retrouvé.",
+   "sc": "year",
+   "p": "1989",
+   "y": [
+    "BUTIN"
+   ],
+   "q": "italian village",
+   "q2": "italy",
+   "img": []
+  },
+  {
+   "t": "Et aujourd'hui encore, certains doutent qu'il ait vraiment été le cerveau de ce casse.",
+   "sc": "question",
+   "y": [
+    "CERVEAU"
+   ],
+   "q": "chess pieces",
+   "q2": "chess",
+   "img": [
+    "ff5b23e8-d735-42c8-9823-29c27a2a8d6e"
+   ]
+  },
+  {
+   "t": "Sans violence, ça reste un vol. Tu trouves qu'on en fait trop un héros ? Dis-le en commentaire. Abonne-toi pour la prochaine histoire.",
+   "sc": "end",
+   "y": [
+    "HÉROS"
+   ],
+   "q": "sunset silhouette",
+   "q2": "sunset",
+   "img": []
+  }
+ ],
+ "v": 2
+}

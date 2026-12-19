@@ -1,0 +1,130 @@
+{
+ "titre": "Le casse de la Voûte verte — Dresde, 2019",
+ "accroche": "Des diamants royaux volés en minutes…",
+ "legende": "Des joyaux royaux volés en quelques minutes 💎 #histoirevraie #unevoixunehistoire #dresde #casse #pourtoi",
+ "segments": [
+  {
+   "t": "Des trésors royaux vieux de trois siècles, volés en quelques minutes.",
+   "sc": "question",
+   "y": [
+    "minutes"
+   ],
+   "img": [
+    "8efded01-fd6b-4cf3-8b18-683ea28a8d5d"
+   ]
+  },
+  {
+   "t": "25 novembre 2019, à Dresde, en Allemagne. Il est environ cinq heures du matin.",
+   "sc": "year",
+   "y": [
+    "Dresde"
+   ],
+   "p": "2019",
+   "cap": "DRESDE · 2019",
+   "img": [
+    "eec6454e-4f21-4145-a3a4-1f856ad5cb16",
+    "5513f1a6-749c-4cb4-bc86-7be11c1eff37"
+   ]
+  },
+  {
+   "t": "Un incendie se déclare dans un boîtier électrique. Les lumières de la rue s'éteignent.",
+   "sc": "nightcity",
+   "y": [
+    "lumières"
+   ],
+   "img": [
+    "d97c93a4-5f06-48c9-808d-023e50aa060f",
+    "e49e5cf4-c902-4de1-a452-bff4aaacaac8"
+   ]
+  },
+  {
+   "t": "Au château, deux hommes passent par une fenêtre dont les barreaux avaient été sciés à l'avance.",
+   "sc": "museum",
+   "y": [
+    "barreaux"
+   ],
+   "img": [
+    "05e61af6-c3b2-4d7a-8793-24d376de3abf",
+    "fb825d8a-a9eb-4c73-8529-5aaebae7a7a0"
+   ]
+  },
+  {
+   "t": "À coups de hache, ils brisent une vitrine de la Voûte verte, le trésor des rois de Saxe.",
+   "sc": "museum",
+   "y": [
+    "hache"
+   ],
+   "p": "vide",
+   "img": []
+  },
+  {
+   "t": "Ils emportent des bijoux du dix-huitième siècle, sertis de plus de 4 300 diamants.",
+   "sc": "counter",
+   "y": [
+    "diamants"
+   ],
+   "p": "4300|DIAMANTS",
+   "img": []
+  },
+  {
+   "t": "Leur voiture est retrouvée incendiée dans un parking. Le butin est estimé à plus de cent millions d'euros.",
+   "sc": "car",
+   "y": [
+    "voiture"
+   ],
+   "img": []
+  },
+  {
+   "t": "Un an plus tard, la police arrête plusieurs membres d'un clan criminel de Berlin.",
+   "sc": "nightcity",
+   "y": [
+    "Berlin"
+   ],
+   "cap": "BERLIN · 2020",
+   "img": []
+  },
+  {
+   "t": "L'un d'eux avait déjà été condamné pour le vol d'une pièce d'or géante de cent kilos.",
+   "sc": "question",
+   "y": [
+    "or"
+   ],
+   "img": []
+  },
+  {
+   "t": "Pendant le procès, un accord est trouvé. La plupart des bijoux sont rendus, certains très abîmés.",
+   "sc": "court",
+   "y": [
+    "accord"
+   ],
+   "cap": "DRESDE · 2023",
+   "img": []
+  },
+  {
+   "t": "En mai 2023, cinq hommes sont condamnés à des peines de quatre à plus de six ans de prison.",
+   "sc": "prison",
+   "y": [
+    "six"
+   ],
+   "img": []
+  },
+  {
+   "t": "Mais certaines pièces manquent toujours, dont une broche de la reine de Saxe.",
+   "sc": "museum",
+   "y": [
+    "manquent"
+   ],
+   "p": "vide",
+   "img": []
+  },
+  {
+   "t": "Des peines trop légères selon toi ? Dis-le en commentaire. Abonne-toi pour la prochaine histoire.",
+   "sc": "end",
+   "y": [
+    "peines"
+   ],
+   "img": []
+  }
+ ],
+ "v": 2
+}

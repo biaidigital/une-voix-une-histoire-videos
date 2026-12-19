@@ -1,0 +1,129 @@
+{
+ "titre": "Soundiata Keïta — l'enfant qui ne marchait pas",
+ "accroche": "Enfant, il ne pouvait pas marcher…",
+ "legende": "De l'enfant moqué au fondateur de l'empire du Mali 👑 #histoirevraie #unevoixunehistoire #soundiata #mali #pourtoi",
+ "segments": [
+  {
+   "t": "Enfant, il ne pouvait pas marcher. Adulte, il a fondé un empire.",
+   "sc": "question",
+   "y": [
+    "EMPIRE"
+   ],
+   "img": [
+    "3f01c0fc-a29a-4a1d-9e3e-bb5bcf0c740b"
+   ]
+  },
+  {
+   "t": "Afrique de l'Ouest, treizième siècle. Son histoire nous vient surtout des griots, les gardiens de la parole.",
+   "sc": "kora",
+   "y": [
+    "GRIOTS"
+   ],
+   "cap": "MANDING · XIIIe SIÈCLE",
+   "img": [
+    "1db3ddd9-3609-4772-9788-81018e007e88"
+   ]
+  },
+  {
+   "t": "Selon l'épopée, Soundiata est le fils d'un roi mandingue et de Sogolon, une femme moquée pour sa laideur.",
+   "sc": "village",
+   "y": [
+    "SOGOLON"
+   ],
+   "img": [
+    "d9c7fe4a-93bc-4a47-9342-9c49963f5a78"
+   ]
+  },
+  {
+   "t": "L'enfant rampe pendant des années. Tout le monde se moque de lui.",
+   "sc": "village",
+   "y": [
+    "RAMPE"
+   ],
+   "img": []
+  },
+  {
+   "t": "Un jour, raconte la légende, il se lève en s'appuyant sur une barre de fer, qui plie sous son poids.",
+   "sc": "question",
+   "y": [
+    "LÉGENDE"
+   ],
+   "img": []
+  },
+  {
+   "t": "Mais ses rivaux le poussent à l'exil, avec sa mère.",
+   "sc": "duo",
+   "y": [
+    "EXIL"
+   ],
+   "img": [
+    "e1dda8ef-c408-4e96-be0a-601bc9ab4ea4"
+   ]
+  },
+  {
+   "t": "Pendant ce temps, Soumaoro Kanté, le roi du Sosso, écrase le pays mandingue.",
+   "sc": "duo",
+   "y": [
+    "SOSSO"
+   ],
+   "img": []
+  },
+  {
+   "t": "Vers 1235, Soundiata revient à la tête d'une alliance et le bat à Kirina.",
+   "sc": "year",
+   "p": "1235",
+   "y": [
+    "KIRINA"
+   ],
+   "cap": "KIRINA · VERS 1235",
+   "img": []
+  },
+  {
+   "t": "C'est la naissance de l'empire du Mali.",
+   "sc": "village",
+   "y": [
+    "MALI"
+   ],
+   "img": [
+    "27f645ff-6c3a-42de-9df8-45831c07940c"
+   ]
+  },
+  {
+   "t": "La tradition lui attribue aussi la charte du Manden, aujourd'hui inscrite au patrimoine de l'Unesco.",
+   "sc": "court",
+   "y": [
+    "CHARTE"
+   ],
+   "img": []
+  },
+  {
+   "t": "Un siècle plus tard, cet empire sera dirigé par Mansa Moussa, réputé l'un des hommes les plus riches de l'histoire.",
+   "sc": "museum",
+   "y": [
+    "MOUSSA"
+   ],
+   "img": [
+    "35e6d0c6-d7f6-400d-ac32-ce35469b281a"
+   ]
+  },
+  {
+   "t": "Ce qui est sûr : Soundiata a existé. Les prodiges, eux, appartiennent à l'épopée.",
+   "sc": "kora",
+   "y": [
+    "ÉPOPÉE"
+   ],
+   "img": [
+    "d33f47cc-1148-4b6f-91a5-517dfc2969ea"
+   ]
+  },
+  {
+   "t": "Tu connaissais l'épopée de Soundiata ? Dis-le en commentaire. Abonne-toi pour la prochaine histoire.",
+   "sc": "end",
+   "y": [
+    "SOUNDIATA"
+   ],
+   "img": []
+  }
+ ],
+ "v": 2
+}

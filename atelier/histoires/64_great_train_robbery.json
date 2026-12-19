@@ -1,0 +1,131 @@
+{
+ "titre": "L'attaque du train postal — The Great Train Robbery",
+ "accroche": "Ils ont arrêté un train avec un faux feu…",
+ "legende": "Le casse du siècle… et un plateau de Monopoly 🚂 #histoirevraie #unevoixunehistoire #greattrainrobbery #angleterre #pourtoi",
+ "segments": [
+  {
+   "t": "Pour voler un train entier, ils n'ont eu besoin que d'un faux feu rouge.",
+   "sc": "question",
+   "y": [],
+   "cap": "feu",
+   "img": []
+  },
+  {
+   "t": "Nuit du 8 août 1963. Le train postal Glasgow–Londres traverse la campagne anglaise.",
+   "sc": "year",
+   "y": [
+    "nuit"
+   ],
+   "p": "1963",
+   "cap": "ANGLETERRE · 1963",
+   "img": [
+    "497d3353-8e55-4042-9c8e-ad0eb59b7935",
+    "bc59d016-d5f6-4bcd-bb08-693884e26511"
+   ]
+  },
+  {
+   "t": "À bord, des sacs remplis de vieux billets, en route vers Londres.",
+   "sc": "newspaper",
+   "y": [
+    "billets"
+   ],
+   "p": "DES MILLIONS DANS UN TRAIN",
+   "img": []
+  },
+  {
+   "t": "Une bande d'une quinzaine d'hommes a trafiqué un signal. Le train s'arrête.",
+   "sc": "duo",
+   "y": [
+    "signal"
+   ],
+   "img": []
+  },
+  {
+   "t": "Le conducteur est frappé et gravement blessé pendant l'attaque.",
+   "sc": "court",
+   "y": [
+    "blessé"
+   ],
+   "img": []
+  },
+  {
+   "t": "En une demi-heure, ils vident plus de cent sacs. Le butin : environ 2,6 millions de livres.",
+   "sc": "counter",
+   "y": [
+    "butin"
+   ],
+   "p": "2600000|LIVRES VOLÉES (ENVIRON)",
+   "img": []
+  },
+  {
+   "t": "La bande se cache dans une ferme isolée. Mais elle laisse des traces.",
+   "sc": "village",
+   "y": [
+    "ferme"
+   ],
+   "img": [
+    "02a9ff07-e287-4d00-bff2-697445915e4b"
+   ]
+  },
+  {
+   "t": "La police y trouve leurs empreintes, jusque sur un plateau de Monopoly.",
+   "sc": "question",
+   "y": [
+    "Monopoly"
+   ],
+   "img": []
+  },
+  {
+   "t": "En 1964, la plupart sont condamnés à de lourdes peines, jusqu'à trente ans de prison.",
+   "sc": "court",
+   "y": [
+    "trente"
+   ],
+   "img": []
+  },
+  {
+   "t": "Mais l'un d'eux, Ronnie Biggs, s'évade dès 1965.",
+   "sc": "prison",
+   "y": [
+    "évade"
+   ],
+   "img": []
+  },
+  {
+   "t": "Il finit au Brésil, où il échappe à la justice britannique pendant des décennies.",
+   "sc": "sea",
+   "y": [
+    "Brésil"
+   ],
+   "img": []
+  },
+  {
+   "t": "Malade, il rentre de lui-même en 2001 et retourne en prison.",
+   "sc": "airport",
+   "y": [
+    "2001"
+   ],
+   "p": "RIO → LONDRES",
+   "cap": "LONDRES · 2001",
+   "img": []
+  },
+  {
+   "t": "La majeure partie de l'argent n'a jamais été retrouvée.",
+   "sc": "newspaper",
+   "y": [
+    "retrouvé"
+   ],
+   "p": "L'ARGENT A DISPARU",
+   "img": []
+  },
+  {
+   "t": "Légende ou simple crime ? Dis-le en commentaire. Abonne-toi pour la prochaine histoire.",
+   "sc": "end",
+   "y": [
+    "crime"
+   ],
+   "img": []
+  }
+ ],
+ "v": 2
+}

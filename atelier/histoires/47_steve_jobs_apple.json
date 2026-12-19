@@ -1,0 +1,176 @@
+{
+ "titre": "Steve Jobs — écarté d'Apple, puis le grand retour",
+ "accroche": "Viré de sa propre entreprise…",
+ "legende": "Écarté de sa propre entreprise… puis le retour 🍏 #histoirevraie #unevoixunehistoire #stevejobs #apple #entrepreneur",
+ "segments": [
+  {
+   "t": "Il a été mis à la porte de l'entreprise qu'il avait créée. Douze ans plus tard, il en reprenait la tête.",
+   "sc": "question",
+   "y": [
+    "PORTE",
+    "TÊTE"
+   ],
+   "q": "office door closed",
+   "q2": "door",
+   "img": [
+    "c34fdd9f-f09c-43b3-830e-c890d0db1acf",
+    "5e61b84d-1451-4254-9514-c2e6a205508c",
+    "ff1e1754-9350-475b-b755-24703bfb0e30"
+   ]
+  },
+  {
+   "t": "1976 : Steve Jobs et Steve Wozniak fondent Apple. Jobs a 21 ans.",
+   "say": "1976 : Stive Djobz et Stive Ouozniak fondent Apple. Djobz a vingt et un ans.",
+   "sc": "year",
+   "p": "1976",
+   "y": [
+    "APPLE"
+   ],
+   "q": "garage workshop",
+   "q2": "garage",
+   "img": [
+    "54f11cb3-2443-4162-810f-5cf2749bb7be",
+    "146d3994-5b35-4eff-ad3a-883a92c13219"
+   ]
+  },
+  {
+   "t": "En 1983, Jobs fait venir un patron de chez Pepsi, John Sculley, pour diriger l'entreprise.",
+   "say": "En 1983, Djobz fait venir un patron de chez Pepsi, Djone Skeulli, pour diriger l'entreprise.",
+   "sc": "duo",
+   "y": [
+    "PEPSI"
+   ],
+   "q": "business meeting",
+   "q2": "meeting",
+   "img": []
+  },
+  {
+   "t": "En 1984 sort le Macintosh. Mais les ventes déçoivent.",
+   "sc": "newspaper",
+   "p": "LE MACINTOSH EST LÀ",
+   "y": [
+    "DÉÇOIVENT"
+   ],
+   "q": "vintage computer",
+   "q2": "computer",
+   "img": [
+    "6ffec09b-d440-4f03-a68a-4343aae3911e",
+    "a720f126-a4c1-41d9-af65-4cf78fadc8fc"
+   ]
+  },
+  {
+   "t": "Entre Jobs et Sculley, c'est la guerre. En 1985, le conseil d'administration donne raison à Sculley.",
+   "say": "Entre Djobz et Skeulli, c'est la guerre. En 1985, le conseil d'administration donne raison à Skeulli.",
+   "sc": "duo",
+   "y": [
+    "GUERRE"
+   ],
+   "cap": "1985",
+   "q": "boardroom meeting",
+   "q2": "meeting",
+   "img": []
+  },
+  {
+   "t": "Jobs perd toutes ses responsabilités. Quelques mois plus tard, il quitte Apple.",
+   "say": "Djobz perd toutes ses responsabilités. Quelques mois plus tard, il quitte Apple.",
+   "sc": "court",
+   "y": [
+    "QUITTE"
+   ],
+   "q": "man leaving office",
+   "q2": "office",
+   "img": []
+  },
+  {
+   "t": "Il fonde une nouvelle société, NeXT, puis rachète un petit studio d'animation : Pixar.",
+   "say": "Il fonde une nouvelle société, Nexte, puis rachète un petit studio d'animation : Pixar.",
+   "sc": "studio",
+   "y": [
+    "PIXAR"
+   ],
+   "q": "animation studio",
+   "q2": "animation",
+   "img": [
+    "8915c142-1e74-4440-9e8e-e94958118569",
+    "a398d1c1-28b9-4bf4-b2c0-3fc61c92299f"
+   ]
+  },
+  {
+   "t": "En 1995, Pixar sort Toy Story, le premier long métrage en images de synthèse.",
+   "say": "En 1995, Pixar sort Toï Story, le premier long métrage en images de synthèse.",
+   "sc": "year",
+   "p": "1995",
+   "y": [
+    "TOY"
+   ],
+   "q": "cinema audience",
+   "q2": "cinema",
+   "img": [
+    "f7a8279c-ac2a-4985-b5cf-82cd1c558f40"
+   ]
+  },
+  {
+   "t": "Pendant ce temps, Apple va mal.",
+   "sc": "newspaper",
+   "p": "APPLE AU BORD DU GOUFFRE",
+   "y": [
+    "MAL"
+   ],
+   "q": "rain window office",
+   "q2": "rain",
+   "img": []
+  },
+  {
+   "t": "Fin 1996, Apple rachète NeXT. Et avec elle, Steve Jobs revient.",
+   "say": "Fin 1996, Apple rachète Nexte. Et avec elle, Stive Djobz revient.",
+   "sc": "duo",
+   "y": [
+    "REVIENT"
+   ],
+   "cap": "1996",
+   "q": "office building",
+   "q2": "office",
+   "img": [
+    "ace0420f-712b-4703-9cf5-06adc4564caf"
+   ]
+  },
+  {
+   "t": "En 1997, il reprend la tête d'Apple. Suivront l'iMac, l'iPod, puis l'iPhone.",
+   "say": "En 1997, il reprend la tête d'Apple. Suivront l'aï Mac, l'aï Pod, puis l'aï Faune.",
+   "sc": "studio",
+   "y": [
+    "REPREND"
+   ],
+   "q": "smartphone closeup",
+   "q2": "smartphone",
+   "img": [
+    "1c7769c6-9db0-4b1c-9826-783b7feab67f",
+    "da3e3c05-1146-4d9c-8f28-ecbe5d4c8c7b",
+    "7b848612-0a09-4680-83c5-ffd79e25e373"
+   ]
+  },
+  {
+   "t": "En 2005, il dira que se faire virer d'Apple a été la meilleure chose qui pouvait lui arriver.",
+   "sc": "question",
+   "y": [
+    "MEILLEURE"
+   ],
+   "q": "graduation speech",
+   "q2": "speech",
+   "img": [
+    "0b36d9d8-dd98-45ea-9bad-09880dab009b"
+   ]
+  },
+  {
+   "t": "Un échec peut-il être une chance ? Dis-le en commentaire. Abonne-toi pour la prochaine histoire.",
+   "sc": "end",
+   "y": [
+    "CHANCE"
+   ],
+   "q": "sunset silhouette",
+   "q2": "sunset",
+   "img": []
+  }
+ ],
+ "v": 2
+}

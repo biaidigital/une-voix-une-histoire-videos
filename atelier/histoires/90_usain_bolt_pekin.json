@@ -1,0 +1,132 @@
+{
+ "titre": "Usain Bolt — 9''69 en ralentissant",
+ "accroche": "Record du monde… en ralentissant…",
+ "legende": "Il a battu le record du monde… en freinant 😳 #histoirevraie #unevoixunehistoire #usainbolt #jeuxolympiques #pourtoi",
+ "segments": [
+  {
+   "t": "Il a battu le record du monde du 100 mètres… en ralentissant.",
+   "sc": "question",
+   "y": [
+    "RALENTISSANT"
+   ],
+   "img": []
+  },
+  {
+   "t": "16 août 2008, Jeux olympiques de Pékin. Finale du 100 mètres.",
+   "sc": "year",
+   "y": [
+    "PÉKIN"
+   ],
+   "p": "2008",
+   "cap": "PÉKIN · 2008",
+   "img": [
+    "e50c67bf-73cd-42fa-9333-77dd5f19ca0d"
+   ]
+  },
+  {
+   "t": "Au départ, un grand Jamaïcain de 21 ans, Usain Bolt. Presque deux mètres.",
+   "sc": "duo",
+   "y": [
+    "BOLT"
+   ],
+   "img": [
+    "e26033a3-f8f0-452f-a4f1-ce607183f9ff"
+   ]
+  },
+  {
+   "t": "Il fait le clown avant la course. Il a l'air très décontracté.",
+   "sc": "crowd",
+   "y": [
+    "DÉCONTRACTÉ"
+   ],
+   "img": [
+    "5dab6ad1-7f39-445a-87cb-c2dc3e4e396c"
+   ]
+  },
+  {
+   "t": "Le coup de feu part. Après soixante mètres, Bolt est déjà seul devant.",
+   "sc": "crowd",
+   "y": [
+    "SEUL"
+   ],
+   "img": [
+    "b0568610-f3c1-491c-8172-9de0551ee3ba"
+   ]
+  },
+  {
+   "t": "Et là, à quelques mètres de la ligne, il écarte les bras et se tape sur la poitrine.",
+   "sc": "duo",
+   "y": [
+    "POITRINE"
+   ],
+   "img": []
+  },
+  {
+   "t": "Il franchit la ligne en ralentissant. Le chrono affiche 9 secondes 69.",
+   "sc": "counter",
+   "y": [
+    "CHRONO"
+   ],
+   "p": "969|CENTIÈMES DE SECONDE",
+   "img": []
+  },
+  {
+   "t": "Nouveau record du monde. Et en plus, l'un de ses lacets était défait.",
+   "sc": "newspaper",
+   "y": [
+    "LACETS"
+   ],
+   "p": "RECORD DU MONDE",
+   "img": [
+    "6b6e739e-d372-48ac-ac99-fc2f817b605f"
+   ]
+  },
+  {
+   "t": "Les scientifiques calculent qu'à fond jusqu'au bout, il aurait pu aller encore plus vite.",
+   "sc": "question",
+   "y": [
+    "SCIENTIFIQUES"
+   ],
+   "img": []
+  },
+  {
+   "t": "Quatre jours plus tard, sur 200 mètres, il bat le record de Michael Johnson, vieux de douze ans.",
+   "sc": "year",
+   "y": [
+    "200"
+   ],
+   "p": "19''30",
+   "cap": "PÉKIN · 2008",
+   "img": [
+    "fac6b0c3-db2b-485a-b8f5-37e576267076",
+    "17542ca5-ffee-4684-8179-28871c28c395"
+   ]
+  },
+  {
+   "t": "Un an plus tard, à Berlin, il court le 100 mètres en 9 secondes 58. Un record qui tient toujours.",
+   "sc": "newspaper",
+   "y": [
+    "BERLIN"
+   ],
+   "p": "9''58 À BERLIN",
+   "img": []
+  },
+  {
+   "t": "Petit détail : à Pékin, il raconte s'être nourri surtout de nuggets de poulet.",
+   "sc": "question",
+   "y": [
+    "NUGGETS"
+   ],
+   "img": []
+  },
+  {
+   "t": "Jusqu'où aurait-il pu descendre en courant à fond ? Dis-le en commentaire. Abonne-toi pour la prochaine histoire.",
+   "sc": "end",
+   "y": [
+    "FOND"
+   ],
+   "img": []
+  }
+ ],
+ "v": 2
+}

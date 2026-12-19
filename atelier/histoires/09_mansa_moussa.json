@@ -1,0 +1,185 @@
+{
+ "accroche": "Il a fait chuter le prix de l'or.",
+ "titre": "Mansa Moussa — l'homme le plus riche de l'histoire ?",
+ "legende": "Le roi du Mali qui a fait chuter le prix de l'or au Caire 👑 #histoirevraie #unevoixunehistoire #mansamoussa #mali #afrique",
+ "segments": [
+  {
+   "t": "Il a distribué tellement d'or qu'il a fait chuter son prix au Caire. Pendant des années.",
+   "sc": "question",
+   "y": [
+    "TELLEMENT",
+    "CAIRE"
+   ],
+   "q": "gold coins pouring",
+   "q2": "gold",
+   "img": [
+    "47e1e5df-4f41-41f6-8f74-24ecec64f644",
+    "5d66e82c-a274-42a3-b9ad-e32ef1b25ebc"
+   ]
+  },
+  {
+   "t": "Il s'appelle Mansa Moussa. Au 14e siècle, il règne sur l'empire du Mali.",
+   "say": "Il s'appelle Mansa Moussa. Au quatorzième siècle, il règne sur l'empire du Mali.",
+   "sc": "village",
+   "y": [
+    "MALI"
+   ],
+   "cap": "MALI · XIVe SIÈCLE",
+   "q": "african desert sahara",
+   "q2": "desert",
+   "img": [
+    "27f645ff-6c3a-42de-9df8-45831c07940c",
+    "0f05a604-3cdf-484c-8978-f89c1f59cad4"
+   ]
+  },
+  {
+   "t": "Un empire immense d'Afrique de l'Ouest, riche en or.",
+   "sc": "village",
+   "y": [
+    "IMMENSE"
+   ],
+   "q": "gold nuggets",
+   "q2": "gold",
+   "img": [
+    "cf5d510d-471f-4a83-94cc-7065d35ecb00",
+    "736fc38e-57d9-4fcc-9e40-138f86a792e2"
+   ]
+  },
+  {
+   "t": "En 1324, ce souverain musulman part en pèlerinage à La Mecque.",
+   "sc": "year",
+   "p": "1324",
+   "y": [
+    "MECQUE"
+   ],
+   "q": "desert caravan camels",
+   "q2": "camels",
+   "img": [
+    "f04a3868-6f22-4376-ab1e-ba403f582bcf"
+   ]
+  },
+  {
+   "t": "Selon les chroniqueurs, sa caravane compte des milliers de personnes, et beaucoup d'or.",
+   "sc": "village",
+   "y": [
+    "CARAVANE"
+   ],
+   "q": "camel caravan sunset",
+   "q2": "caravan",
+   "img": [
+    "d8a7995e-4ecf-4edf-88ab-a008b781e9d0",
+    "0b42ea07-eb32-4068-bb4d-8fd414cb8ee5"
+   ]
+  },
+  {
+   "t": "En passant au Caire, en Égypte, il dépense et distribue de l'or partout.",
+   "sc": "court",
+   "y": [
+    "ÉGYPTE"
+   ],
+   "cap": "LE CAIRE · 1324",
+   "q": "cairo old city",
+   "q2": "egypt",
+   "img": [
+    "c01af11a-1a93-468b-b194-4db704592f12",
+    "735c4fc4-8024-4cd4-8d8c-c80638a08ee6"
+   ]
+  },
+  {
+   "t": "Trop d'or circule : il perd de sa valeur.",
+   "sc": "court",
+   "y": [
+    "VALEUR"
+   ],
+   "q": "gold bars",
+   "q2": "gold",
+   "img": [
+    "f523daa8-49a5-49a4-a26c-dac1d22b1b1e"
+   ]
+  },
+  {
+   "t": "Un chroniqueur arabe, al-Omari, écrit qu'environ douze ans plus tard, l'or n'avait toujours pas retrouvé son prix.",
+   "sc": "counter",
+   "p": "12|ANNÉES PLUS TARD",
+   "y": [
+    "DOUZE"
+   ],
+   "q": "old manuscript",
+   "q2": "manuscript",
+   "img": []
+  },
+  {
+   "t": "Le twist : au retour, Mansa Moussa n'a plus assez d'or. Il doit emprunter… à des marchands du Caire.",
+   "sc": "question",
+   "y": [
+    "EMPRUNTER"
+   ],
+   "q": "market merchants",
+   "q2": "market",
+   "img": [
+    "95151d10-7acf-4267-aa6c-e42845d50727",
+    "ae09bf45-6a49-4e98-9171-c50201685605"
+   ]
+  },
+  {
+   "t": "De retour au Mali, on lui attribue la grande mosquée Djingareyber, à Tombouctou.",
+   "say": "De retour au Mali, on lui attribue la grande mosquée Djinguéréber, à Tombouctou.",
+   "sc": "village",
+   "y": [
+    "TOMBOUCTOU"
+   ],
+   "q": "mud mosque africa",
+   "q2": "mosque",
+   "img": [
+    "f496ce5a-54e4-44d9-b460-2ca0fb9a6058"
+   ]
+  },
+  {
+   "t": "En 1375, une carte européenne, l'Atlas catalan, le montre sur un trône, de l'or à la main.",
+   "sc": "museum",
+   "y": [
+    "TRÔNE"
+   ],
+   "cap": "ATLAS CATALAN · 1375",
+   "q": "old map",
+   "q2": "map",
+   "img": [
+    "35e6d0c6-d7f6-400d-ac32-ce35469b281a"
+   ]
+  },
+  {
+   "t": "Aujourd'hui, on le présente souvent comme l'homme le plus riche de l'histoire.",
+   "sc": "newspaper",
+   "p": "L'HOMME LE PLUS RICHE",
+   "y": [
+    "RICHE"
+   ],
+   "q": "gold treasure",
+   "q2": "treasure",
+   "img": [
+    "e7421648-f3f8-4e5a-863e-b95ffd88d24b"
+   ]
+  },
+  {
+   "t": "Mais en vérité, sa fortune est impossible à chiffrer. Incalculable.",
+   "sc": "question",
+   "y": [
+    "INCALCULABLE"
+   ],
+   "q": "desert dunes wind",
+   "q2": "desert",
+   "img": []
+  },
+  {
+   "t": "Tu connaissais Mansa Moussa avant cette vidéo ? Dis-le en commentaire. Abonne-toi pour la prochaine histoire.",
+   "sc": "end",
+   "y": [
+    "MOUSSA"
+   ],
+   "q": "desert sunset silhouette",
+   "q2": "sunset",
+   "img": []
+  }
+ ],
+ "v": 2
+}

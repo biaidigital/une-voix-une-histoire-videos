@@ -1,0 +1,185 @@
+{
+ "accroche": "La Joconde a disparu du Louvre…",
+ "titre": "Le jour où la Joconde a disparu",
+ "legende": "Le vol qui a rendu la Joconde célèbre dans le monde entier 🖼️ #histoirevraie #unevoixunehistoire #joconde #louvre #faitdivers",
+ "segments": [
+  {
+   "t": "En 1911, la Joconde disparaît du Louvre. Pendant plus d'une journée, personne ne s'en aperçoit.",
+   "sc": "museum",
+   "p": "vide",
+   "y": [
+    "DISPARAÎT",
+    "PERSONNE"
+   ],
+   "q": "museum gallery empty",
+   "q2": "museum",
+   "img": [
+    "967de4f3-68e7-451c-afa6-974373de8f56"
+   ]
+  },
+  {
+   "t": "Lundi 21 août 1911. Le musée est fermé au public.",
+   "say": "Lundi vingt-et-un août 1911. Le musée est fermé au public.",
+   "sc": "city",
+   "y": [
+    "FERMÉ"
+   ],
+   "cap": "PARIS · 1911",
+   "q": "paris old street",
+   "q2": "paris",
+   "img": [
+    "7c4aa597-5349-43bf-a234-777b0763a5b0"
+   ]
+  },
+  {
+   "t": "Un homme en blouse d'ouvrier entre dans le salon Carré.",
+   "sc": "museum",
+   "y": [
+    "BLOUSE"
+   ],
+   "q": "museum corridor walking",
+   "q2": "museum",
+   "img": [
+    "f1d38c2f-a07e-4630-826e-6b718606721d"
+   ]
+  },
+  {
+   "t": "C'est Vincenzo Peruggia, un vitrier italien. Et il a déjà travaillé… au Louvre.",
+   "say": "C'est Vinntchenzo Pérroudja, un vitrier italien. Et il a déjà travaillé… au Louvre.",
+   "sc": "question",
+   "y": [
+    "LOUVRE"
+   ],
+   "q": "worker silhouette",
+   "q2": "silhouette",
+   "img": []
+  },
+  {
+   "t": "Il décroche le tableau, enlève le cadre, cache la peinture sous sa blouse et sort tranquillement.",
+   "sc": "museum",
+   "p": "vide",
+   "y": [
+    "TRANQUILLEMENT"
+   ],
+   "q": "empty picture frame",
+   "q2": "frame",
+   "img": [
+    "a8f70a1f-01a6-4891-a751-85e0f596a8ba",
+    "b4eeab99-6ae2-4f53-873c-69583b64421e"
+   ]
+  },
+  {
+   "t": "Le lendemain, un peintre trouve le mur vide. Panique.",
+   "sc": "newspaper",
+   "p": "LA JOCONDE A DISPARU",
+   "y": [
+    "VIDE"
+   ],
+   "q": "empty wall gallery",
+   "q2": "wall",
+   "img": []
+  },
+  {
+   "t": "La police soupçonne même le poète Apollinaire, qui passe quelques jours en prison. Picasso est interrogé.",
+   "sc": "prison",
+   "y": [
+    "APOLLINAIRE"
+   ],
+   "q": "prison cell bars",
+   "q2": "prison",
+   "img": [
+    "ac666040-8c33-4aa1-9062-b5301871ccee",
+    "b5c7970c-60d6-4999-a0dd-71557d488a87"
+   ]
+  },
+  {
+   "t": "Ils sont innocents. La Joconde, elle, est cachée dans la chambre de Peruggia, à Paris.",
+   "say": "Ils sont innocents. La Joconde, elle, est cachée dans la chambre de Pérroudja, à Paris.",
+   "sc": "city",
+   "y": [
+    "CHAMBRE"
+   ],
+   "q": "paris rooftops",
+   "q2": "paris",
+   "img": [
+    "509eb675-9d1d-42c5-857b-65d11fca7bac"
+   ]
+  },
+  {
+   "t": "Elle va y rester plus de deux ans.",
+   "sc": "year",
+   "p": "2 ANS",
+   "y": [
+    "DEUX"
+   ],
+   "q": "calendar pages",
+   "q2": "calendar",
+   "img": []
+  },
+  {
+   "t": "Fin 1913, il l'emporte à Florence pour la vendre à un marchand d'art.",
+   "sc": "museum",
+   "y": [
+    "FLORENCE"
+   ],
+   "cap": "FLORENCE · 1913",
+   "q": "florence city italy",
+   "q2": "italy",
+   "img": [
+    "95b550c7-6d28-46f7-822a-3eb30b93c4c7",
+    "0eb7f57f-e778-4a1e-bb93-88491ee4f99f"
+   ]
+  },
+  {
+   "t": "Le marchand fait examiner le tableau… puis prévient la police. Peruggia est arrêté.",
+   "say": "Le marchand fait examiner le tableau… puis prévient la police. Pérroudja est arrêté.",
+   "sc": "prison",
+   "y": [
+    "ARRÊTÉ"
+   ],
+   "q": "magnifying glass painting",
+   "q2": "magnifying glass",
+   "img": [
+    "e86d07a1-f680-4040-a1e4-b19f34cc03db"
+   ]
+  },
+  {
+   "t": "Il dit qu'il voulait la rendre à son pays. Il fait quelques mois de prison. Le tableau revient au Louvre.",
+   "sc": "court",
+   "y": [
+    "PAYS"
+   ],
+   "q": "police car lights",
+   "q2": "police",
+   "img": [
+    "994c8b48-910f-4d4a-bc85-865ad7a69d1f",
+    "ec2b1256-1bb0-4772-8f5b-11b76fd4906d",
+    "67c0f2a6-a621-4bfb-8cf8-dd1fc0cceea4"
+   ]
+  },
+  {
+   "t": "Le twist : avant le vol, la Joconde était surtout connue des amateurs d'art. Sa disparition l'a rendue célèbre dans le monde entier.",
+   "sc": "museum",
+   "y": [
+    "MONDE"
+   ],
+   "q": "art gallery visitors",
+   "q2": "art gallery",
+   "img": [
+    "f7c94277-7bb4-40dd-b332-4f090835f32a",
+    "c7e430a2-0116-4f00-b9b8-be911825de51"
+   ]
+  },
+  {
+   "t": "Tu crois qu'il a agi seul ? Dis-le en commentaire. Abonne-toi pour la prochaine histoire.",
+   "sc": "end",
+   "y": [
+    "SEUL"
+   ],
+   "q": "sunset silhouette",
+   "q2": "sunset",
+   "img": []
+  }
+ ],
+ "v": 2
+}

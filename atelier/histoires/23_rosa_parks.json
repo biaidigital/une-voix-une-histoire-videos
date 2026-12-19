@@ -1,0 +1,178 @@
+{
+ "accroche": "Elle a dit non. Tout a changé.",
+ "titre": "Rosa Parks — Montgomery, 1955",
+ "legende": "Un simple non qui a changé l'Amérique 🚌 #histoirevraie #unevoixunehistoire #rosaparks #droitsciviques #pourtoi",
+ "segments": [
+  {
+   "t": "Elle a refusé de se lever. Et toute une communauté a boycotté les bus pendant plus d'un an.",
+   "sc": "question",
+   "y": [
+    "LEVER"
+   ],
+   "q": "city bus",
+   "q2": "bus",
+   "img": [
+    "7d7c19e9-6572-4395-a036-7e4afc07fbbd"
+   ]
+  },
+  {
+   "t": "Montgomery, Alabama, 1er décembre 1955. Dans les bus, les Noirs doivent céder leur place aux Blancs.",
+   "say": "Montgomery, Alabama, premier décembre 1955. Dans les bus, les Noirs doivent céder leur place aux Blancs.",
+   "sc": "car",
+   "y": [
+    "PLACE"
+   ],
+   "cap": "MONTGOMERY · 1955",
+   "q": "vintage bus",
+   "q2": "bus",
+   "img": [
+    "a4a3aa7a-7a64-4172-be97-a4f50ab66c4c",
+    "5d0216f3-a35f-4495-a3a5-beb22c3f2428"
+   ]
+  },
+  {
+   "t": "Ce soir-là, Rosa Parks, couturière de 42 ans, rentre du travail.",
+   "say": "Ce soir-là, Rosa Parks, couturière de quarante-deux ans, rentre du travail.",
+   "sc": "car",
+   "y": [
+    "COUTURIÈRE"
+   ],
+   "q": "sewing machine",
+   "q2": "sewing",
+   "img": [
+    "45636a89-a0d7-4969-bb3f-f560f21f96ee",
+    "6debbc4c-d60c-4559-88ec-6447bc86f191"
+   ]
+  },
+  {
+   "t": "Le chauffeur lui ordonne de laisser son siège à un passager blanc. Elle dit non.",
+   "sc": "duo",
+   "y": [
+    "NON"
+   ],
+   "q": "bus seats empty",
+   "q2": "bus",
+   "img": [
+    "ba151d58-fe4b-4f22-85b3-113f673929cb",
+    "f7a73bae-53ab-47b1-97f0-230c5c3efd85"
+   ]
+  },
+  {
+   "t": "Elle est arrêtée et emmenée au poste.",
+   "sc": "prison",
+   "y": [
+    "ARRÊTÉE"
+   ],
+   "q": "police car vintage",
+   "q2": "police",
+   "img": []
+  },
+  {
+   "t": "On raconte qu'elle était juste fatiguée. Faux. Elle a expliqué qu'elle était surtout fatiguée de céder.",
+   "sc": "question",
+   "y": [
+    "FAUX"
+   ],
+   "q": "tired woman silhouette",
+   "q2": "silhouette",
+   "img": []
+  },
+  {
+   "t": "Rosa Parks était déjà militante, secrétaire d'une grande association pour les droits civiques.",
+   "sc": "court",
+   "y": [
+    "MILITANTE"
+   ],
+   "q": "typewriter office",
+   "q2": "typewriter",
+   "img": []
+  },
+  {
+   "t": "Et autre surprise : elle n'était pas la première. Quelques mois plus tôt, Claudette Colvin, 15 ans, avait fait pareil.",
+   "say": "Et autre surprise : elle n'était pas la première. Quelques mois plus tôt, Clodette Colvine, quinze ans, avait fait pareil.",
+   "sc": "museum",
+   "y": [
+    "COLVIN"
+   ],
+   "q": "empty bus seat",
+   "q2": "bus",
+   "img": []
+  },
+  {
+   "t": "Mais cette fois, la communauté noire se mobilise : boycott des bus.",
+   "sc": "crowd",
+   "y": [
+    "BOYCOTT"
+   ],
+   "q": "people walking street",
+   "q2": "walking",
+   "img": []
+  },
+  {
+   "t": "À sa tête, un jeune pasteur de 26 ans : Martin Luther King.",
+   "say": "À sa tête, un jeune pasteur de vingt-six ans : Martine Luther King.",
+   "sc": "band",
+   "y": [
+    "KING"
+   ],
+   "q": "church interior",
+   "q2": "church",
+   "img": [
+    "d772f882-9f98-4295-bf95-8dbcec6fd04e",
+    "3c6a9f8d-0a85-4831-9daa-08084c73d3af"
+   ]
+  },
+  {
+   "t": "Les gens marchent, partagent leurs voitures… pendant 381 jours.",
+   "say": "Les gens marchent, partagent leurs voitures… pendant trois cent quatre-vingt-un jours.",
+   "sc": "counter",
+   "p": "381|JOURS DE BOYCOTT",
+   "y": [
+    "381"
+   ],
+   "q": "crowd walking",
+   "q2": "walking",
+   "img": []
+  },
+  {
+   "t": "En 1956, la Cour suprême déclare la ségrégation dans les bus contraire à la Constitution.",
+   "sc": "court",
+   "y": [
+    "SUPRÊME"
+   ],
+   "cap": "1956",
+   "q": "supreme court building",
+   "q2": "court",
+   "img": [
+    "56255450-1d9c-4fc8-bca5-29a2780e80fe",
+    "895038cb-01e7-45d6-a2df-d4fd93973940"
+   ]
+  },
+  {
+   "t": "À sa mort, en 2005, elle devient la première femme honorée dans la rotonde du Capitole, à Washington.",
+   "sc": "newspaper",
+   "p": "ADIEU À ROSA PARKS",
+   "y": [
+    "CAPITOLE"
+   ],
+   "q": "capitol dome washington",
+   "q2": "washington",
+   "img": [
+    "6f1d6d45-9666-4d6b-bdbd-165c363b2c92",
+    "11780fe6-f093-4f33-bbd6-bbbf96437d1e",
+    "f6df0ef1-0cc7-4b0b-925a-5a0ef8995f88"
+   ]
+  },
+  {
+   "t": "Un simple non peut-il changer l'histoire ? Dis-le en commentaire. Abonne-toi pour la prochaine histoire.",
+   "sc": "end",
+   "y": [
+    "NON"
+   ],
+   "q": "sunset silhouette",
+   "q2": "sunset",
+   "img": []
+  }
+ ],
+ "v": 2
+}

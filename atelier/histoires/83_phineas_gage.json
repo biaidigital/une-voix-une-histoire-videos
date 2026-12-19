@@ -1,0 +1,122 @@
+{
+ "titre": "Phineas Gage — L'homme à la barre de fer",
+ "accroche": "Une barre de fer lui traverse le crâne…",
+ "legende": "Il a survécu à l'impossible… et a changé la science du cerveau 🧠 #histoirevraie #unevoixunehistoire #phineasgage #cerveau #pourtoi",
+ "segments": [
+  {
+   "t": "Une barre de fer lui a traversé la tête. Et quelques minutes plus tard, il parlait.",
+   "sc": "question",
+   "y": [
+    "PARLAIT"
+   ],
+   "img": []
+  },
+  {
+   "t": "13 septembre 1848, dans le Vermont. Phineas Gage, 25 ans, dirige une équipe sur un chantier de chemin de fer.",
+   "sc": "year",
+   "p": "1848",
+   "y": [
+    "CHEMIN DE FER"
+   ],
+   "cap": "VERMONT · 1848",
+   "img": [
+    "2653fb1c-3221-4e2f-be1c-bcbd1cda74f5"
+   ]
+  },
+  {
+   "t": "Son travail : faire sauter la roche, en tassant la poudre avec une barre de fer.",
+   "sc": "mountain",
+   "y": [
+    "POUDRE"
+   ],
+   "img": []
+  },
+  {
+   "t": "Mais une étincelle fait exploser la charge. La barre, longue d'environ un mètre, est projetée.",
+   "sc": "question",
+   "y": [
+    "ÉTINCELLE"
+   ],
+   "img": []
+  },
+  {
+   "t": "Elle traverse sa tête de part en part, et retombe plusieurs mètres plus loin.",
+   "sc": "counter",
+   "p": "6|KILOS DE FER",
+   "y": [
+    "TRAVERSE"
+   ],
+   "img": []
+  },
+  {
+   "t": "Incroyable : Gage reste conscient. On l'emmène en charrette chez le médecin.",
+   "sc": "village",
+   "y": [
+    "CONSCIENT"
+   ],
+   "img": []
+  },
+  {
+   "t": "Le docteur John Harlow le soigne. Et Gage survit.",
+   "sc": "studio",
+   "y": [
+    "SURVIT"
+   ],
+   "img": []
+  },
+  {
+   "t": "Mais selon son médecin, son caractère a changé : il devient impulsif et grossier.",
+   "sc": "duo",
+   "y": [
+    "CARACTÈRE"
+   ],
+   "img": []
+  },
+  {
+   "t": "Pour la première fois, la science comprend qu'une partie du cerveau contrôle la personnalité.",
+   "sc": "newspaper",
+   "p": "LE CERVEAU ET LA PERSONNALITÉ",
+   "y": [
+    "PERSONNALITÉ"
+   ],
+   "img": []
+  },
+  {
+   "t": "Le plus surprenant ? Il part au Chili, et conduit des diligences pendant des années.",
+   "sc": "car",
+   "y": [
+    "CHILI"
+   ],
+   "img": [
+    "81e467e9-60d4-448e-9f3c-1f2f9ed398fc"
+   ]
+  },
+  {
+   "t": "Pour beaucoup de chercheurs, ça prouve que son cerveau avait en partie récupéré.",
+   "sc": "question",
+   "y": [
+    "RÉCUPÉRÉ"
+   ],
+   "img": [
+    "482881ad-6ca7-4509-8eed-c3d1bc376d81"
+   ]
+  },
+  {
+   "t": "Il meurt en 1860. Son crâne et sa barre sont aujourd'hui exposés à Harvard.",
+   "sc": "museum",
+   "y": [
+    "HARVARD"
+   ],
+   "img": []
+  },
+  {
+   "t": "Un accident peut-il changer qui on est ? Dis-le en commentaire. Abonne-toi pour la prochaine histoire.",
+   "sc": "end",
+   "y": [
+    "ACCIDENT"
+   ],
+   "img": []
+  }
+ ],
+ "v": 2
+}

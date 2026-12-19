@@ -1,0 +1,117 @@
+{
+ "titre": "Harry Houdini, le roi de l'évasion",
+ "accroche": "Aucune prison ne pouvait le retenir…",
+ "legende": "Il s'évadait de tout… sauf d'une chose 🔗 #histoirevraie #unevoixunehistoire #houdini #magie #pourtoi",
+ "segments": [
+  {
+   "t": "Aucune menotte, aucune cellule ne pouvait le retenir. Sauf une seule chose.",
+   "sc": "question",
+   "y": [
+    "retenir"
+   ],
+   "img": []
+  },
+  {
+   "t": "Il naît en 1874 à Budapest, sous le nom d'Erik Weisz. Enfant, il part avec sa famille aux États-Unis.",
+   "sc": "year",
+   "y": [
+    "Budapest"
+   ],
+   "p": "1874",
+   "cap": "BUDAPEST · 1874",
+   "img": []
+  },
+  {
+   "t": "Il choisit un nom de scène en hommage à un magicien français, Robert-Houdin. Il devient Harry Houdini.",
+   "sc": "museum",
+   "y": [
+    "magicien"
+   ],
+   "img": [
+    "d55c5b8d-7a55-48d9-8819-1e33ae79692e"
+   ]
+  },
+  {
+   "t": "Son numéro : se libérer de n'importe quelles menottes, même celles de la police.",
+   "sc": "crowd",
+   "y": [
+    "menottes"
+   ],
+   "img": [
+    "9eb9756a-a9b1-4a26-8978-d26723a685b0"
+   ]
+  },
+  {
+   "t": "Suspendu la tête en bas au-dessus de la foule, il se libère d'une camisole de force.",
+   "sc": "nightcity",
+   "y": [
+    "camisole"
+   ],
+   "img": []
+  },
+  {
+   "t": "Son numéro le plus célèbre : enfermé tête en bas dans une cuve remplie d'eau. Et il ressort.",
+   "sc": "sea",
+   "y": [
+    "eau"
+   ],
+   "img": []
+  },
+  {
+   "t": "Plus tard, il part en guerre contre les faux médiums qui prétendent parler aux morts.",
+   "sc": "court",
+   "y": [
+    "médiums"
+   ],
+   "img": [
+    "8de9265b-9154-4fff-b9d9-6133cae3be96"
+   ]
+  },
+  {
+   "t": "En 1926, un étudiant lui donne des coups dans le ventre, par surprise, dans sa loge.",
+   "sc": "duo",
+   "y": [
+    "ventre"
+   ],
+   "img": []
+  },
+  {
+   "t": "Quelques jours plus tard, il meurt d'une péritonite, le soir d'Halloween. Le lien avec les coups reste débattu.",
+   "sc": "year",
+   "y": [
+    "Halloween"
+   ],
+   "p": "1926",
+   "cap": "1926",
+   "img": [
+    "c269bc45-3422-4ff1-a76f-117ee16c59b4"
+   ]
+  },
+  {
+   "t": "Avec sa femme, il avait convenu d'un code secret, pour lui parler depuis l'au-delà s'il le pouvait.",
+   "sc": "question",
+   "y": [
+    "code"
+   ],
+   "img": []
+  },
+  {
+   "t": "Pendant dix ans, elle organise des séances. Le message n'est jamais venu.",
+   "sc": "counter",
+   "y": [
+    "séances"
+   ],
+   "p": "10|ANS DE SÉANCES",
+   "img": []
+  },
+  {
+   "t": "Quelle évasion t'impressionne le plus ? Dis-le en commentaire. Abonne-toi pour la prochaine histoire.",
+   "sc": "end",
+   "y": [
+    "évasion"
+   ],
+   "img": []
+  }
+ ],
+ "v": 2
+}

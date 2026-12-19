@@ -1,0 +1,179 @@
+{
+ "accroche": "Interdite de rentrer chez elle… 30 ans.",
+ "titre": "Miriam Makeba — Mama Africa, 30 ans d'exil",
+ "legende": "Elle voulait enterrer sa mère. Son pays lui a fermé la porte 🇿🇦 #histoirevraie #unevoixunehistoire #miriammakeba #mamaafrica #pourtoi",
+ "segments": [
+  {
+   "t": "Elle voulait enterrer sa mère. Son pays lui a fermé la porte… pendant 30 ans.",
+   "say": "Elle voulait enterrer sa mère. Son pays lui a fermé la porte… pendant trente ans.",
+   "sc": "question",
+   "y": [
+    "PORTE"
+   ],
+   "q": "closed door",
+   "q2": "door",
+   "img": []
+  },
+  {
+   "t": "Miriam Makeba naît en 1932 à Johannesburg, en Afrique du Sud.",
+   "say": "Miriam Makéba naît en 1932 à Johannesbourg, en Afrique du Sud.",
+   "sc": "nightcity",
+   "y": [
+    "JOHANNESBURG"
+   ],
+   "cap": "AFRIQUE DU SUD · 1932",
+   "q": "johannesburg city",
+   "q2": "city",
+   "img": [
+    "78baca56-feeb-4295-9096-b4e7ea4f573a"
+   ]
+  },
+  {
+   "t": "Selon ses mémoires, bébé, elle passe des mois en prison avec sa mère, qui vendait de la bière maison.",
+   "sc": "prison",
+   "y": [
+    "PRISON"
+   ],
+   "q": "prison corridor",
+   "q2": "prison",
+   "img": []
+  },
+  {
+   "t": "Sa voix fait d'elle une star. En 1959, elle apparaît dans un film contre l'apartheid.",
+   "sc": "band",
+   "y": [
+    "FILM"
+   ],
+   "cap": "1959",
+   "q": "vintage film projector",
+   "q2": "cinema",
+   "img": [
+    "0de4deb0-b309-439d-9cb5-6f3bfe13c751"
+   ]
+  },
+  {
+   "t": "Le film l'emmène en Europe, puis à New York, où Harry Belafonte l'aide à percer.",
+   "say": "Le film l'emmène en Europe, puis à New York, où Harry Bélafonté l'aide à percer.",
+   "sc": "airport",
+   "p": "VENISE|LONDRES|NEW YORK",
+   "y": [
+    "BELAFONTE"
+   ],
+   "q": "new york vintage",
+   "q2": "new york",
+   "img": [
+    "6e711831-3c8b-47f0-8968-89f53d5fd309",
+    "87e2a26d-bbf8-482c-973e-68e8014fa9d8"
+   ]
+  },
+  {
+   "t": "En 1960, sa mère meurt. Miriam veut rentrer. L'Afrique du Sud annule son passeport.",
+   "sc": "court",
+   "y": [
+    "PASSEPORT"
+   ],
+   "cap": "1960",
+   "q": "passport stamp",
+   "q2": "passport",
+   "img": []
+  },
+  {
+   "t": "En 1963, elle dénonce l'apartheid aux Nations unies. Son pays la prive de sa nationalité et interdit ses disques.",
+   "sc": "court",
+   "y": [
+    "NATIONALITÉ"
+   ],
+   "cap": "NEW YORK · 1963",
+   "q": "united nations flags",
+   "q2": "flags",
+   "img": [
+    "db2f3ee9-8591-4cde-aa0e-8fc14f9f1421",
+    "c3f4782f-9cdf-4458-8eb0-eebf2f85328b"
+   ]
+  },
+  {
+   "t": "Elle devient la voix de l'Afrique : on la surnomme Mama Africa.",
+   "sc": "crowd",
+   "y": [
+    "AFRICA"
+   ],
+   "q": "singer microphone silhouette",
+   "q2": "microphone",
+   "img": [
+    "a01ad2ac-a0d9-4c14-8068-7ac45a8a56a2"
+   ]
+  },
+  {
+   "t": "En 1966, elle remporte un Grammy, avec Harry Belafonte.",
+   "say": "En 1966, elle remporte un Grammy, avec Harry Bélafonté.",
+   "sc": "year",
+   "p": "1966",
+   "y": [
+    "GRAMMY"
+   ],
+   "q": "golden trophy",
+   "q2": "trophy",
+   "img": []
+  },
+  {
+   "t": "En 1967, sa chanson Pata Pata devient un tube aux États-Unis.",
+   "sc": "vinyl",
+   "p": "PATA PATA|1967",
+   "y": [
+    "TUBE"
+   ],
+   "q": "old vinyl record spinning",
+   "q2": "vinyl",
+   "img": []
+  },
+  {
+   "t": "Elle vit longtemps en Guinée, qui lui offre un passeport.",
+   "sc": "village",
+   "y": [
+    "GUINÉE"
+   ],
+   "q": "guinea landscape",
+   "q2": "africa landscape",
+   "img": [
+    "25f99891-dd29-4ad8-8c0a-d6c16eabbc26"
+   ]
+  },
+  {
+   "t": "En 1990, Mandela sort de prison… et l'encourage à revenir.",
+   "sc": "year",
+   "p": "1990",
+   "y": [
+    "REVENIR"
+   ],
+   "q": "prison gate",
+   "q2": "prison",
+   "img": []
+  },
+  {
+   "t": "Après plus de 30 ans, Mama Africa rentre enfin chez elle.",
+   "say": "Après plus de trente ans, Mama Africa rentre enfin chez elle.",
+   "sc": "crowd",
+   "y": [
+    "ENFIN"
+   ],
+   "q": "airplane landing",
+   "q2": "airplane",
+   "img": [
+    "2ad8cc02-ad9e-4392-a7d3-a4d550e13871",
+    "0d7e0998-9537-4aef-8f19-d2a333227945"
+   ]
+  },
+  {
+   "t": "30 ans d'exil pour avoir dit la vérité : tu aurais tenu ? Dis-le en commentaire. Abonne-toi pour la prochaine histoire.",
+   "say": "Trente ans d'exil pour avoir dit la vérité : tu aurais tenu ? Dis-le en commentaire. Abonne-toi pour la prochaine histoire.",
+   "sc": "end",
+   "y": [
+    "TENU"
+   ],
+   "q": "sunset silhouette",
+   "q2": "sunset",
+   "img": []
+  }
+ ],
+ "v": 2
+}

@@ -1,0 +1,169 @@
+{
+ "titre": "Victor Lustig — l'homme qui a « vendu » la tour Eiffel",
+ "accroche": "Il a vendu la tour Eiffel…",
+ "legende": "Il a « vendu » la tour Eiffel 🗼 #histoirevraie #unevoixunehistoire #toureiffel #arnaque #paris",
+ "segments": [
+  {
+   "t": "Un homme a vendu la tour Eiffel. Et la victime n'a même pas osé porter plainte.",
+   "sc": "question",
+   "y": [
+    "VENDU",
+    "PLAINTE"
+   ],
+   "q": "paris night eiffel",
+   "q2": "paris",
+   "img": [
+    "084ccaef-423c-40ee-ae6d-bdacd0104af8"
+   ]
+  },
+  {
+   "t": "Paris, 1925. Victor Lustig est un escroc né en Autriche-Hongrie, qui parle plusieurs langues.",
+   "say": "Paris, 1925. Victor Lustigue est un escroc né en Autriche-Hongrie, qui parle plusieurs langues.",
+   "sc": "city",
+   "y": [
+    "ESCROC"
+   ],
+   "cap": "PARIS · 1925",
+   "q": "paris 1920s vintage",
+   "q2": "paris",
+   "img": [
+    "d87e2b8d-9816-4adc-b19d-2a0584a5bbd5",
+    "094ff2fa-0de3-47a2-9b84-62dbf19cde2c"
+   ]
+  },
+  {
+   "t": "Il lit dans la presse que la tour coûte cher à entretenir.",
+   "sc": "newspaper",
+   "p": "QUE FAIRE DE LA TOUR ?",
+   "y": [
+    "CHER"
+   ],
+   "q": "newspaper reading",
+   "q2": "newspaper",
+   "img": [
+    "06dd826f-535b-49e1-a6e9-d637dfdb5f6f"
+   ]
+  },
+  {
+   "t": "Il a une idée. Il se fait passer pour un haut fonctionnaire du gouvernement.",
+   "sc": "court",
+   "y": [
+    "FONCTIONNAIRE"
+   ],
+   "q": "man in suit hat",
+   "q2": "suit",
+   "img": []
+  },
+  {
+   "t": "Il réunit des ferrailleurs dans un grand hôtel parisien.",
+   "sc": "city",
+   "y": [
+    "FERRAILLEURS"
+   ],
+   "q": "luxury hotel lobby",
+   "q2": "hotel",
+   "img": [
+    "b1934b92-3bc7-460e-a95f-84ff2e82b103"
+   ]
+  },
+  {
+   "t": "Son message : la tour va être démolie et vendue au poids de sa ferraille. Mais c'est secret, pour éviter le scandale.",
+   "sc": "duo",
+   "y": [
+    "SECRET"
+   ],
+   "q": "scrap metal",
+   "q2": "scrap",
+   "img": []
+  },
+  {
+   "t": "Un ferrailleur, André Poisson, mord à l'hameçon.",
+   "sc": "city",
+   "y": [
+    "POISSON"
+   ],
+   "q": "businessman handshake",
+   "q2": "handshake",
+   "img": []
+  },
+  {
+   "t": "Il paie. Et Lustig disparaît avec l'argent.",
+   "say": "Il paie. Et Lustigue disparaît avec l'argent.",
+   "sc": "car",
+   "y": [
+    "DISPARAÎT"
+   ],
+   "q": "money cash",
+   "q2": "money",
+   "img": []
+  },
+  {
+   "t": "Poisson comprend qu'il s'est fait avoir. Mais il a tellement honte qu'il ne dit rien.",
+   "sc": "question",
+   "y": [
+    "HONTE"
+   ],
+   "q": "ashamed man silhouette",
+   "q2": "silhouette",
+   "img": []
+  },
+  {
+   "t": "Selon ses biographes, Lustig aurait même retenté le coup avec d'autres acheteurs.",
+   "say": "Selon ses biographes, Lustigue aurait même retenté le coup avec d'autres acheteurs.",
+   "sc": "city",
+   "y": [
+    "RETENTÉ"
+   ],
+   "q": "vintage telephone",
+   "q2": "telephone",
+   "img": [
+    "d7865f1d-fb60-4961-9033-84fb972f9151"
+   ]
+  },
+  {
+   "t": "Il part ensuite aux États-Unis, où il se lance dans la fausse monnaie.",
+   "sc": "nightcity",
+   "y": [
+    "MONNAIE"
+   ],
+   "q": "money printing",
+   "q2": "money",
+   "img": []
+  },
+  {
+   "t": "Arrêté en 1935, il est envoyé à Alcatraz. Il meurt en détention en 1947.",
+   "sc": "prison",
+   "y": [
+    "ALCATRAZ"
+   ],
+   "cap": "1935",
+   "q": "prison island bay",
+   "q2": "prison",
+   "img": [
+    "8314fa9d-c7c6-4a48-8a28-4ebfdd78f0dd",
+    "dd87f828-0a52-4ef0-a0dd-70fa9df3812c"
+   ]
+  },
+  {
+   "t": "Le plus fou ? Aucune plainte n'a jamais été déposée. L'histoire nous vient surtout de récits publiés après coup.",
+   "sc": "question",
+   "y": [
+    "AUCUNE"
+   ],
+   "q": "old books library",
+   "q2": "books",
+   "img": []
+  },
+  {
+   "t": "Tu serais tombé dans le piège, toi ? Dis-le en commentaire. Abonne-toi pour la prochaine histoire.",
+   "sc": "end",
+   "y": [
+    "PIÈGE"
+   ],
+   "q": "paris sunset",
+   "q2": "sunset",
+   "img": []
+  }
+ ],
+ "v": 2
+}

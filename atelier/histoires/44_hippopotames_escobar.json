@@ -1,0 +1,172 @@
+{
+ "titre": "Les hippopotames de Pablo Escobar",
+ "accroche": "Des hippopotames sauvages… en Colombie ?",
+ "legende": "4 hippos devenus plus de 150 🦛 #histoirevraie #unevoixunehistoire #escobar #colombie #hippopotame",
+ "segments": [
+  {
+   "t": "En Colombie, des hippopotames vivent en liberté. Et c'est à cause de Pablo Escobar.",
+   "sc": "question",
+   "y": [
+    "HIPPOPOTAMES"
+   ],
+   "q": "hippo river",
+   "q2": "hippo",
+   "img": [
+    "eeedf590-2397-48e5-a9ec-f94e4bfd597b",
+    "f74574ee-9207-40ff-948f-f39d76d4d800"
+   ]
+  },
+  {
+   "t": "Dans les années 80, le baron de la drogue se fait construire un immense domaine : l'Hacienda Nápoles.",
+   "say": "Dans les années quatre-vingt, le baron de la drogue se fait construire un immense domaine : l'Hacienda Napolès.",
+   "sc": "year",
+   "p": "ANNÉES 80",
+   "y": [
+    "DOMAINE"
+   ],
+   "q": "colombia landscape",
+   "q2": "jungle",
+   "img": [
+    "89043434-191e-4e00-affa-7f0387c4ad6b"
+   ]
+  },
+  {
+   "t": "Il y installe un zoo privé, avec des animaux exotiques… dont quatre hippopotames.",
+   "sc": "counter",
+   "p": "4|HIPPOPOTAMES",
+   "y": [
+    "ZOO"
+   ],
+   "q": "zoo animals",
+   "q2": "zoo",
+   "img": []
+  },
+  {
+   "t": "Un mâle et trois femelles.",
+   "sc": "duo",
+   "y": [
+    "FEMELLES"
+   ],
+   "q": "hippos water",
+   "q2": "hippo",
+   "img": [
+    "08ce9de1-ce4c-4295-9ae0-64aa41a762a9"
+   ]
+  },
+  {
+   "t": "En 1993, Escobar meurt lors d'une opération de police.",
+   "sc": "newspaper",
+   "p": "LA FIN D'ESCOBAR",
+   "y": [
+    "1993"
+   ],
+   "q": "police helicopter",
+   "q2": "police",
+   "img": []
+  },
+  {
+   "t": "Les autorités déplacent une grande partie des animaux. Mais les hippopotames sont trop lourds et trop dangereux.",
+   "sc": "court",
+   "y": [
+    "DANGEREUX"
+   ],
+   "q": "hippo mouth open",
+   "q2": "hippo",
+   "img": [
+    "9842dd39-ce06-4f31-8848-3c4e1d94b669"
+   ]
+  },
+  {
+   "t": "Alors on les laisse sur place. Peu à peu, ils gagnent les rivières de la région.",
+   "sc": "sea",
+   "y": [
+    "RIVIÈRES"
+   ],
+   "q": "tropical river",
+   "q2": "river",
+   "img": [
+    "ab656cca-35d1-48d7-b6db-5c90a8b9703f",
+    "cff1c6a6-094e-4fc3-9d85-c936be6fae10"
+   ]
+  },
+  {
+   "t": "Ici, ils n'ont aucun prédateur. Et de l'eau toute l'année.",
+   "sc": "question",
+   "y": [
+    "PRÉDATEUR"
+   ],
+   "q": "hippo swimming",
+   "q2": "hippo",
+   "img": [
+    "6f4d6dff-c078-4d58-a027-900de218300e"
+   ]
+  },
+  {
+   "t": "Résultat : ils se multiplient. Aujourd'hui, on estime qu'ils sont plus de 150.",
+   "say": "Résultat : ils se multiplient. Aujourd'hui, on estime qu'ils sont plus de cent cinquante.",
+   "sc": "counter",
+   "p": "150|HIPPOPOTAMES (ESTIMATION)",
+   "y": [
+    "MULTIPLIENT"
+   ],
+   "q": "hippos herd",
+   "q2": "hippo",
+   "img": []
+  },
+  {
+   "t": "Ils perturbent les rivières, menacent des espèces locales, et peuvent être dangereux pour les habitants.",
+   "sc": "sea",
+   "y": [
+    "HABITANTS"
+   ],
+   "q": "muddy river",
+   "q2": "river",
+   "img": [
+    "319847e8-e70c-40e0-8b53-1b42af5142b0"
+   ]
+  },
+  {
+   "t": "En 2022, la Colombie les déclare officiellement espèce envahissante.",
+   "sc": "year",
+   "p": "2022",
+   "y": [
+    "ENVAHISSANTE"
+   ],
+   "q": "tropical wetland",
+   "q2": "wetland",
+   "img": []
+  },
+  {
+   "t": "Le gouvernement prévoit de les stériliser, d'en envoyer à l'étranger… et n'exclut pas d'en abattre une partie.",
+   "sc": "court",
+   "y": [
+    "STÉRILISER"
+   ],
+   "q": "veterinarian wild animal",
+   "q2": "vet",
+   "img": []
+  },
+  {
+   "t": "Car selon une étude, sans rien faire, ils pourraient être plus d'un millier d'ici 2040.",
+   "sc": "counter",
+   "p": "1000|HIPPOS EN 2040 ?",
+   "y": [
+    "MILLIER"
+   ],
+   "q": "calendar pages",
+   "q2": "calendar",
+   "img": []
+  },
+  {
+   "t": "Quatre animaux, et un casse-tête pour tout un pays. À ton avis, que faut-il faire ? Dis-le en commentaire. Abonne-toi pour la prochaine histoire.",
+   "sc": "end",
+   "y": [
+    "AVIS"
+   ],
+   "q": "river sunset",
+   "q2": "sunset",
+   "img": []
+  }
+ ],
+ "v": 2
+}

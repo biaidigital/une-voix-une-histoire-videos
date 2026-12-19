@@ -1,0 +1,126 @@
+{
+ "titre": "Mauro Prosperi — 9 jours perdu dans le Sahara",
+ "accroche": "Il courait un marathon… il s'est perdu…",
+ "legende": "Une tempête de sable, et il disparaît pendant 9 jours 🏜️ #histoirevraie #unevoixunehistoire #sahara #survie #pourtoi",
+ "segments": [
+  {
+   "t": "Il s'est perdu en pleine course, au milieu du Sahara. Pendant neuf jours.",
+   "sc": "question",
+   "y": [
+    "NEUF JOURS"
+   ],
+   "img": [
+    "3378008a-2b89-43d6-8908-04518a381b9e"
+   ]
+  },
+  {
+   "t": "1994, au Maroc. L'Italien Mauro Prosperi, 39 ans, ancien pentathlète, court le Marathon des sables.",
+   "sc": "year",
+   "p": "1994",
+   "y": [
+    "SABLES"
+   ],
+   "cap": "MAROC · 1994",
+   "img": [
+    "a19c9747-fd15-48e8-9b7a-9a28b82a2ca6"
+   ]
+  },
+  {
+   "t": "Mais pendant une étape, une violente tempête de sable se lève. Il ne voit plus rien.",
+   "sc": "mountain",
+   "y": [
+    "TEMPÊTE"
+   ],
+   "img": [
+    "caebbdf7-a223-4a3a-949b-e3d35d7f986a"
+   ]
+  },
+  {
+   "t": "Quand le vent tombe, plus aucun repère. Il est seul, et presque sans eau.",
+   "sc": "question",
+   "y": [
+    "SEUL"
+   ],
+   "img": [
+    "e8702959-006e-45d6-b88c-60020c86ba8c"
+   ]
+  },
+  {
+   "t": "Il trouve refuge dans un petit sanctuaire abandonné. Pour survivre, il mange les chauves-souris qui y vivent.",
+   "sc": "village",
+   "y": [
+    "CHAUVES-SOURIS"
+   ],
+   "img": []
+  },
+  {
+   "t": "Un avion de recherche passe au-dessus de lui. Personne ne le voit.",
+   "sc": "airport",
+   "p": "RECHERCHES|COUREUR DISPARU|SAHARA",
+   "y": [
+    "AVION"
+   ],
+   "img": []
+  },
+  {
+   "t": "Alors il marche, en suivant les nuages à l'horizon.",
+   "sc": "nightcity",
+   "y": [
+    "NUAGES"
+   ],
+   "img": [
+    "6d94535b-046c-472c-abf4-08b139ad5f40"
+   ]
+  },
+  {
+   "t": "Enfin, il tombe sur une petite oasis. Puis sur des bergers nomades.",
+   "sc": "village",
+   "y": [
+    "OASIS"
+   ],
+   "img": [
+    "7e407485-c9cf-442b-ba2d-88f895a9ce13",
+    "1c2cd55e-ad88-4e27-929d-ca8bbb0e5d69"
+   ]
+  },
+  {
+   "t": "Le choc : il n'est plus au Maroc. Il a dérivé jusqu'en Algérie, à plus de 200 kilomètres du parcours.",
+   "sc": "counter",
+   "p": "200|KILOMÈTRES HORS PARCOURS",
+   "y": [
+    "ALGÉRIE"
+   ],
+   "img": []
+  },
+  {
+   "t": "Il a perdu environ 15 kilos. Il lui faudra des mois pour s'en remettre.",
+   "sc": "newspaper",
+   "p": "LE COUREUR RETROUVÉ VIVANT",
+   "y": [
+    "15 KILOS"
+   ],
+   "img": [
+    "1d5a9f17-73d5-4527-9713-85d0281b10a8"
+   ]
+  },
+  {
+   "t": "Et l'organisateur de la course a même douté de son récit. Mauro, lui, est revenu courir dans le désert.",
+   "sc": "duo",
+   "y": [
+    "DOUTÉ"
+   ],
+   "img": [
+    "1734e516-0654-47a4-9d4d-0efb355bbd52"
+   ]
+  },
+  {
+   "t": "Toi, tu aurais tenu combien de jours ? Dis-le en commentaire. Abonne-toi pour la prochaine histoire.",
+   "sc": "end",
+   "y": [
+    "JOURS"
+   ],
+   "img": []
+  }
+ ],
+ "v": 2
+}

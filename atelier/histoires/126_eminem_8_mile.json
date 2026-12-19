@@ -1,0 +1,148 @@
+{
+ "titre": "Eminem — de Detroit à 8 Mile",
+ "accroche": "Il a zappé son propre Oscar…",
+ "legende": "Le gamin fauché de Detroit qui a gagné un Oscar 🎤 #histoirevraie #unevoixunehistoire #eminem #rap #pourtoi",
+ "segments": [
+  {
+   "t": "Un gamin fauché de Detroit va gagner un Oscar… et ne sera même pas là.",
+   "sc": "question",
+   "y": [
+    "OSCAR"
+   ],
+   "img": [
+    "75a0a44a-d773-4887-8769-72d4ec16277d"
+   ]
+  },
+  {
+   "t": "Marshall Mathers naît en 1972 dans le Missouri. Avec sa mère, il déménage sans arrêt.",
+   "sc": "year",
+   "p": "1972",
+   "y": [
+    "DÉMÉNAGE"
+   ],
+   "cap": "MISSOURI · 1972",
+   "img": [
+    "c41f5d29-9e62-4c2b-b54f-df884389f0ed"
+   ]
+  },
+  {
+   "t": "Ado, il atterrit près de 8 Mile Road, la route qui borde Detroit.",
+   "sc": "nightcity",
+   "y": [
+    "DETROIT"
+   ],
+   "cap": "DETROIT",
+   "img": [
+    "024c3c51-ab6a-4841-ae01-079e47ee4c4b",
+    "8bbc3509-3c4f-4dab-865d-48710ea0f968"
+   ]
+  },
+  {
+   "t": "Le soir, il enchaîne les battles de rap. Un rappeur blanc, là où on ne l'attend pas.",
+   "sc": "crowd",
+   "y": [
+    "BATTLES"
+   ],
+   "img": [
+    "79c5f0c0-5c56-4d74-9d6b-029ea188e179",
+    "f17d78b0-881f-45e9-bd96-33622e9f5505"
+   ]
+  },
+  {
+   "t": "En 1996, son premier album, Infinite, fait un flop total.",
+   "sc": "vinyl",
+   "p": "INFINITE|1996",
+   "y": [
+    "FLOP"
+   ],
+   "img": [
+    "2c0dd9e9-4162-4f10-b5dd-f3932a99740f"
+   ]
+  },
+  {
+   "t": "En 1997, il finit seulement deuxième aux Rap Olympics de Los Angeles.",
+   "sc": "duo",
+   "y": [
+    "DEUXIÈME"
+   ],
+   "cap": "LOS ANGELES · 1997",
+   "img": [
+    "599fffb4-b259-4360-aa2f-ec2bdcacae56"
+   ]
+  },
+  {
+   "t": "Sa cassette arrive jusqu'à Dr Dre, qui le signe.",
+   "sc": "studio",
+   "y": [
+    "DRE"
+   ],
+   "img": [
+    "1cfeacbd-945f-411d-84ae-00870618e1f7"
+   ]
+  },
+  {
+   "t": "En 1999, The Slim Shady LP explose. Eminem devient une star mondiale.",
+   "sc": "vinyl",
+   "p": "THE SLIM SHADY LP|1999",
+   "y": [
+    "STAR"
+   ],
+   "img": [
+    "cd9e297a-da7c-44c9-b680-bf8395758e61",
+    "0476b256-e484-4870-bd02-8e5ce408d6ed"
+   ]
+  },
+  {
+   "t": "En 2002, il joue dans 8 Mile, un film inspiré de sa jeunesse.",
+   "sc": "nightcity",
+   "y": [
+    "JEUNESSE"
+   ],
+   "cap": "DETROIT · 2002",
+   "img": [
+    "e0eb34a7-4046-4dd5-8eed-75fcd77cf850",
+    "7b075848-8954-4cef-ac72-9df4a5e8878c"
+   ]
+  },
+  {
+   "t": "Son morceau Lose Yourself reste 12 semaines numéro un aux États-Unis.",
+   "sc": "counter",
+   "p": "12|SEMAINES NUMÉRO UN",
+   "y": [
+    "12"
+   ],
+   "img": []
+  },
+  {
+   "t": "En 2003, il gagne l'Oscar de la meilleure chanson. Une première pour le rap.",
+   "sc": "newspaper",
+   "p": "OSCAR POUR EMINEM",
+   "y": [
+    "PREMIÈRE"
+   ],
+   "img": [
+    "24fed2f0-ef2f-45cd-9e7c-c56f0e30c91d",
+    "62495fad-54de-4b11-a9bc-ffcf375de6a1"
+   ]
+  },
+  {
+   "t": "Mais ce soir-là, Eminem est chez lui avec sa fille.",
+   "sc": "question",
+   "y": [
+    "CHEZ"
+   ],
+   "img": [
+    "92160950-672b-4865-b197-0907c4169c1b"
+   ]
+  },
+  {
+   "t": "Il chantera enfin aux Oscars en 2020. Tu le savais ? Dis-le en commentaire. Abonne-toi pour la prochaine histoire.",
+   "sc": "end",
+   "y": [
+    "2020"
+   ],
+   "img": []
+  }
+ ],
+ "v": 2
+}

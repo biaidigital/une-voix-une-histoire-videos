@@ -1,0 +1,115 @@
+{
+ "titre": "Christophe Rocancourt — le faux Rockefeller",
+ "accroche": "Un Français a berné Hollywood…",
+ "legende": "Il se faisait passer pour un Rockefeller… et Hollywood y a cru 🎭 #histoirevraie #unevoixunehistoire #rocancourt #escroc #pourtoi",
+ "segments": [
+  {
+   "t": "Un petit Normand a fait croire à Hollywood qu'il était un Rockefeller.",
+   "sc": "question",
+   "y": [
+    "Rockefeller"
+   ],
+   "img": [
+    "fe3b6b46-927c-498f-96b6-881ced38fef8"
+   ]
+  },
+  {
+   "t": "Christophe Rocancourt naît en 1967 en Normandie. Enfant, il est placé dans un orphelinat.",
+   "sc": "village",
+   "y": [
+    "orphelinat"
+   ],
+   "cap": "NORMANDIE",
+   "img": []
+  },
+  {
+   "t": "Jeune adulte, il monte à Paris et commence les petites escroqueries.",
+   "sc": "city",
+   "y": [
+    "escroqueries"
+   ],
+   "cap": "PARIS",
+   "img": []
+  },
+  {
+   "t": "Dans les années 1990, il part pour l'Amérique. Là, il change d'identité.",
+   "sc": "airport",
+   "y": [
+    "Amérique"
+   ],
+   "p": "PARIS → LOS ANGELES",
+   "img": []
+  },
+  {
+   "t": "Il se présente comme un membre de la famille Rockefeller, une dynastie de milliardaires.",
+   "sc": "nightcity",
+   "y": [
+    "milliardaires"
+   ],
+   "cap": "LOS ANGELES",
+   "img": [
+    "1cd79481-155b-4350-9ab4-4f9d7cc4625c"
+   ]
+  },
+  {
+   "t": "Il fréquente des stars d'Hollywood, roule en voitures de luxe, et promet des investissements incroyables.",
+   "sc": "crowd",
+   "y": [
+    "stars"
+   ],
+   "img": []
+  },
+  {
+   "t": "Le piège : les investisseurs doivent payer d'avance. L'argent disparaît.",
+   "sc": "duo",
+   "y": [
+    "avance"
+   ],
+   "img": []
+  },
+  {
+   "t": "Lui-même affirmera avoir soutiré plus de 35 millions de dollars au total.",
+   "sc": "counter",
+   "y": [
+    "millions"
+   ],
+   "p": "35000000|DOLLARS SELON LUI",
+   "img": []
+  },
+  {
+   "t": "Mais en 2001, après une fuite, il est arrêté au Canada.",
+   "sc": "court",
+   "y": [
+    "Canada"
+   ],
+   "cap": "CANADA · 2001",
+   "img": []
+  },
+  {
+   "t": "Il passe ensuite cinq ans en prison aux États-Unis.",
+   "sc": "prison",
+   "y": [
+    "cinq"
+   ],
+   "img": []
+  },
+  {
+   "t": "De retour en France, il raconte sa vie dans un livre. Mais il retombe plusieurs fois devant la justice.",
+   "sc": "newspaper",
+   "y": [
+    "livre"
+   ],
+   "p": "L'ESCROC DES STARS",
+   "img": []
+  },
+  {
+   "t": "Et toi, tu te serais laissé berner ? Dis-le en commentaire. Abonne-toi pour la prochaine histoire.",
+   "sc": "end",
+   "y": [
+    "berner"
+   ],
+   "img": []
+  }
+ ],
+ "v": 2
+}

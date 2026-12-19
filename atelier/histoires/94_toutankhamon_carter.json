@@ -1,0 +1,133 @@
+{
+ "titre": "Toutânkhamon — la malédiction qui n'existait pas",
+ "accroche": "La malédiction du pharaon ? Pas vraiment…",
+ "legende": "La malédiction de Toutânkhamon… une invention de journaux ? 🏺 #histoirevraie #unevoixunehistoire #egypte #toutankhamon #pourtoi",
+ "segments": [
+  {
+   "t": "Ouvrir le tombeau de Toutânkhamon, c'était signer son arrêt de mort ? Pas si vite.",
+   "sc": "question",
+   "y": [
+    "MORT"
+   ],
+   "img": [
+    "f5239372-a450-474c-b640-c93b75c2167f"
+   ]
+  },
+  {
+   "t": "Égypte, 1922. L'archéologue Howard Carter fouille la Vallée des Rois depuis des années.",
+   "sc": "year",
+   "y": [
+    "CARTER"
+   ],
+   "p": "1922",
+   "cap": "VALLÉE DES ROIS · 1922",
+   "img": [
+    "b85d02b0-df84-4a89-a0f6-11de825ed686",
+    "88936c60-63e5-449a-a5b5-d3b910944113"
+   ]
+  },
+  {
+   "t": "Son mécène, Lord Carnarvon, accepte de payer une toute dernière saison.",
+   "sc": "duo",
+   "y": [
+    "CARNARVON"
+   ],
+   "img": [
+    "a224feb2-162a-492d-aed4-23aa85c98e57"
+   ]
+  },
+  {
+   "t": "Le 4 novembre, son équipe dégage une marche taillée dans la roche. Puis un escalier.",
+   "sc": "mountain",
+   "y": [
+    "ESCALIER"
+   ],
+   "img": [
+    "2a298a39-3618-449b-8f5e-6cbc92915179"
+   ]
+  },
+  {
+   "t": "Fin novembre, Carter perce un trou dans la porte, une bougie à la main. Partout, des reflets d'or.",
+   "sc": "question",
+   "y": [
+    "OR"
+   ],
+   "img": []
+  },
+  {
+   "t": "Un tombeau presque intact, rempli de milliers d'objets.",
+   "sc": "museum",
+   "y": [
+    "INTACT"
+   ],
+   "img": [
+    "48a8de21-1ea2-4b15-a9dc-f1a526bd4612"
+   ]
+  },
+  {
+   "t": "Mais quelques mois plus tard, Lord Carnarvon meurt au Caire, d'une infection après une piqûre de moustique.",
+   "sc": "newspaper",
+   "y": [
+    "MOUSTIQUE"
+   ],
+   "p": "LA MALÉDICTION DU PHARAON",
+   "img": []
+  },
+  {
+   "t": "Les journaux s'emballent : une malédiction serait gravée dans le tombeau.",
+   "sc": "newspaper",
+   "y": [
+    "MALÉDICTION"
+   ],
+   "p": "LE PHARAON SE VENGE",
+   "img": []
+  },
+  {
+   "t": "Sauf qu'aucune inscription de ce genre n'a jamais été trouvée.",
+   "sc": "court",
+   "y": [
+    "AUCUNE"
+   ],
+   "img": []
+  },
+  {
+   "t": "Et Howard Carter, le premier à être entré ? Il meurt en 1939, plus de seize ans après la découverte.",
+   "sc": "year",
+   "y": [
+    "1939"
+   ],
+   "p": "1939",
+   "img": [
+    "c5ceba09-4da3-48b1-aedc-acc0d6075927"
+   ]
+  },
+  {
+   "t": "Une étude scientifique a comparé les personnes présentes à l'ouverture aux autres : aucune différence d'espérance de vie.",
+   "sc": "court",
+   "y": [
+    "ÉTUDE"
+   ],
+   "img": []
+  },
+  {
+   "t": "Le vrai trésor, c'est son masque d'or, admiré par des millions de visiteurs.",
+   "sc": "museum",
+   "y": [
+    "MASQUE"
+   ],
+   "img": [
+    "00080028-84a2-4232-bb78-7991fd9179a0",
+    "7342df3d-0705-4e21-aed0-91553edf4563"
+   ]
+  },
+  {
+   "t": "Tu crois aux malédictions ? Dis-le en commentaire. Abonne-toi pour la prochaine histoire.",
+   "sc": "end",
+   "y": [
+    "MALÉDICTIONS"
+   ],
+   "img": []
+  }
+ ],
+ "v": 2
+}

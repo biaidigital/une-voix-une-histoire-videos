@@ -1,0 +1,181 @@
+{
+ "titre": "Youssou N'Dour — le gamin de la Médina devenu ministre",
+ "accroche": "Son père lui interdisait de chanter…",
+ "legende": "De la Médina au gouvernement : l'incroyable destin de Youssou N'Dour 🇸🇳 #histoirevraie #unevoixunehistoire #youssoundour #senegal #pourtoi",
+ "segments": [
+  {
+   "t": "Son père ne voulait pas qu'il chante. Il est devenu la voix de toute l'Afrique.",
+   "say": "Son père ne voulait pas qu'il chante. Il est devenu la voix de toute l'Afrique.",
+   "sc": "question",
+   "y": [
+    "PAS",
+    "AFRIQUE"
+   ],
+   "q": "singer silhouette stage",
+   "q2": "stage lights",
+   "img": [
+    "69c20542-7181-4df0-bd5e-d167645935b7",
+    "27c5dee7-4ab4-47c3-99d3-4d8050451d41"
+   ]
+  },
+  {
+   "t": "Youssou N'Dour naît en 1959 à Dakar, dans le quartier de la Médina.",
+   "say": "Youssou Ndour naît en 1959 à Dakar, dans le quartier de la Médina.",
+   "sc": "dakar",
+   "y": [
+    "MÉDINA"
+   ],
+   "cap": "DAKAR · 1959",
+   "q": "dakar street",
+   "q2": "africa city",
+   "img": [
+    "07cb484e-4f59-4482-97db-57f85ccce8b7"
+   ]
+  },
+  {
+   "t": "Sa mère vient d'une famille de griots. Mais son père, lui, veut qu'il fasse des études.",
+   "sc": "dakar",
+   "y": [
+    "ÉTUDES"
+   ],
+   "cap": "DAKAR · 1959",
+   "q": "african street market",
+   "q2": "market",
+   "img": [
+    "403b5671-d90b-4902-918c-11c08ade2093"
+   ]
+  },
+  {
+   "t": "Le petit chante quand même, en cachette, dans les cérémonies du quartier.",
+   "sc": "village",
+   "y": [
+    "CACHETTE"
+   ],
+   "q": "african ceremony drums",
+   "q2": "drums",
+   "img": [
+    "e1f56d05-6bd1-47e3-ba1d-b23675d601e4"
+   ]
+  },
+  {
+   "t": "À 12 ans, tout le monde parle déjà de sa voix.",
+   "say": "À douze ans, tout le monde parle déjà de sa voix.",
+   "sc": "village",
+   "y": [
+    "VOIX"
+   ],
+   "q": "african children playing",
+   "q2": "children",
+   "img": [
+    "541cd6d0-4697-46d5-ad10-8f21be82198d"
+   ]
+  },
+  {
+   "t": "Adolescent, il chante avec le Star Band de Dakar. En 1979, il fonde son propre groupe : l'Étoile de Dakar.",
+   "say": "Adolescent, il chante avec le Star Bande de Dakar. En 1979, il fonde son propre groupe : l'Étoile de Dakar.",
+   "sc": "band",
+   "y": [
+    "ÉTOILE"
+   ],
+   "cap": "DAKAR · 1979",
+   "q": "band playing concert",
+   "q2": "concert",
+   "img": [
+    "1bdb4011-4155-4641-a37d-c4c8989894ec",
+    "c3f45a4c-2d4c-4526-aa9c-f91a4b0fe46d"
+   ]
+  },
+  {
+   "t": "Avec eux, il fait exploser un style : le mbalax, les tambours sabar mélangés aux guitares.",
+   "say": "Avec eux, il fait exploser un style : le m'balax, les tambours sabar mélangés aux guitares.",
+   "sc": "crowd",
+   "y": [
+    "MBALAX"
+   ],
+   "q": "african drummers",
+   "q2": "drums",
+   "img": []
+  },
+  {
+   "t": "Le monde le découvre. Il part en tournée avec Peter Gabriel.",
+   "say": "Le monde le découvre. Il part en tournée avec Piteur Gabriel.",
+   "sc": "band",
+   "y": [
+    "MONDE"
+   ],
+   "q": "tour bus road",
+   "q2": "highway",
+   "img": [
+    "f632633b-f50b-41b6-af7d-063e13b3c206"
+   ]
+  },
+  {
+   "t": "En 1994, il chante 7 Seconds avec Neneh Cherry. Un tube dans toute l'Europe.",
+   "say": "En 1994, il chante Sévène Sécondz, avec Néné Tchéri. Un tube dans toute l'Europe.",
+   "sc": "vinyl",
+   "p": "7 SECONDS|1994",
+   "y": [
+    "EUROPE"
+   ],
+   "q": "radio vintage music",
+   "q2": "radio",
+   "img": [
+    "cc7278ac-3945-4cf6-b79c-d160b4b85c73",
+    "dbe8e6bb-f16a-4f1b-aafb-c7002b60713d"
+   ]
+  },
+  {
+   "t": "En 2005, il gagne un Grammy Award.",
+   "say": "En 2005, il gagne un Grammy Award.",
+   "sc": "year",
+   "p": "2005",
+   "y": [
+    "GRAMMY"
+   ],
+   "q": "golden trophy",
+   "q2": "trophy",
+   "img": [
+    "13dd9a7e-7983-49c0-b32e-ca67441ddcfa"
+   ]
+  },
+  {
+   "t": "En 2012, il veut devenir président du Sénégal. Sa candidature est refusée.",
+   "sc": "court",
+   "y": [
+    "PRÉSIDENT"
+   ],
+   "cap": "2012",
+   "q": "ballot box election",
+   "q2": "election",
+   "img": [
+    "5a3dd0b1-17cb-4622-9b09-0556cdebb418",
+    "ec5da29d-1f4e-49ed-b81d-3e2e2b4ce0e0"
+   ]
+  },
+  {
+   "t": "Mais quelques mois plus tard, il entre au gouvernement… comme ministre de la Culture.",
+   "sc": "court",
+   "y": [
+    "MINISTRE"
+   ],
+   "cap": "2012",
+   "q": "government building flags",
+   "q2": "flags",
+   "img": [
+    "75483e97-4ae8-4c84-8dd1-3af4138ddcf1",
+    "d3fe14f9-9ff0-4a1d-ab13-d710ac3b1bf9"
+   ]
+  },
+  {
+   "t": "Du gamin qui chantait en cachette au gouvernement. Tu connais un autre artiste avec un parcours pareil ? Dis-le en commentaire. Abonne-toi pour la prochaine histoire.",
+   "sc": "end",
+   "y": [
+    "COMMENTAIRE"
+   ],
+   "q": "sunset silhouette",
+   "q2": "sunset",
+   "img": []
+  }
+ ],
+ "v": 2
+}

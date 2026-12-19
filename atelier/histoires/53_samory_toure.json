@@ -1,0 +1,119 @@
+{
+ "titre": "Samory Touré — 16 ans de résistance",
+ "accroche": "Il a fait trembler l'armée française…",
+ "legende": "L'homme qui a résisté à la France pendant 16 ans ⚔️ #histoirevraie #unevoixunehistoire #samorytoure #guinee #pourtoi",
+ "segments": [
+  {
+   "t": "Pendant seize ans, cet homme a fait reculer l'armée française.",
+   "sc": "question",
+   "y": [
+    "RECULER"
+   ],
+   "img": []
+  },
+  {
+   "t": "Il s'appelle Samory Touré. Il naît vers 1830, dans l'actuelle Guinée.",
+   "sc": "village",
+   "y": [
+    "SAMORY"
+   ],
+   "cap": "GUINÉE · VERS 1830",
+   "img": [
+    "25f99891-dd29-4ad8-8c0a-d6c16eabbc26"
+   ]
+  },
+  {
+   "t": "D'abord marchand ambulant, il devient soldat, puis chef de guerre.",
+   "sc": "village",
+   "y": [
+    "MARCHAND"
+   ],
+   "img": []
+  },
+  {
+   "t": "En quelques années, il bâtit un immense empire : le Wassoulou.",
+   "sc": "court",
+   "y": [
+    "WASSOULOU"
+   ],
+   "img": []
+  },
+  {
+   "t": "Mais au début des années 1880, les Français avancent en Afrique de l'Ouest.",
+   "sc": "year",
+   "p": "1882",
+   "y": [
+    "FRANÇAIS"
+   ],
+   "img": []
+  },
+  {
+   "t": "Samory refuse de se soumettre. Il achète des fusils modernes, et ses forgerons apprennent à les copier.",
+   "sc": "duo",
+   "y": [
+    "FORGERONS"
+   ],
+   "img": []
+  },
+  {
+   "t": "Son armée est disciplinée, rapide, et connaît le terrain par cœur.",
+   "sc": "duo",
+   "y": [
+    "RAPIDE"
+   ],
+   "img": []
+  },
+  {
+   "t": "Quand les Français approchent, il déplace carrément son empire vers l'est, des centaines de kilomètres plus loin.",
+   "sc": "village",
+   "y": [
+    "EMPIRE"
+   ],
+   "img": []
+  },
+  {
+   "t": "La traque dure des années.",
+   "sc": "counter",
+   "p": "16|ANS DE RÉSISTANCE",
+   "y": [
+    "TRAQUE"
+   ],
+   "img": []
+  },
+  {
+   "t": "Le 29 septembre 1898, affaibli par la famine, il est capturé par surprise par une colonne française.",
+   "sc": "year",
+   "p": "1898",
+   "y": [
+    "CAPTURÉ"
+   ],
+   "cap": "29 SEPTEMBRE 1898",
+   "img": []
+  },
+  {
+   "t": "Il est exilé au Gabon, où il meurt en 1900.",
+   "sc": "prison",
+   "y": [
+    "GABON"
+   ],
+   "img": []
+  },
+  {
+   "t": "Mais son nom ne s'efface pas. Le premier président de la Guinée indépendante, Sékou Touré, se présentait comme son descendant.",
+   "sc": "court",
+   "y": [
+    "DESCENDANT"
+   ],
+   "img": []
+  },
+  {
+   "t": "Résistant héroïque ou conquérant redouté ? Dis-le en commentaire. Abonne-toi pour la prochaine histoire.",
+   "sc": "end",
+   "y": [
+    "RÉSISTANT"
+   ],
+   "img": []
+  }
+ ],
+ "v": 2
+}

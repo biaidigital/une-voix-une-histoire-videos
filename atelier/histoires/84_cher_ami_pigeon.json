@@ -1,0 +1,125 @@
+{
+ "titre": "Cher Ami — Le pigeon qui a sauvé un bataillon",
+ "accroche": "Un pigeon décoré de la Croix de guerre…",
+ "legende": "Le héros de 1918… était un pigeon 🕊️ #histoirevraie #unevoixunehistoire #cherami #premiereguerremondiale #pourtoi",
+ "segments": [
+  {
+   "t": "Ce héros de la Grande Guerre pesait moins d'un demi-kilo. C'était un pigeon.",
+   "sc": "question",
+   "y": [
+    "PIGEON"
+   ],
+   "img": [
+    "80149a5a-9bb2-4da8-a048-cde64b39a690"
+   ]
+  },
+  {
+   "t": "Octobre 1918, forêt d'Argonne. Plus de 500 soldats américains sont encerclés par les Allemands.",
+   "sc": "year",
+   "p": "1918",
+   "y": [
+    "ENCERCLÉS"
+   ],
+   "cap": "ARGONNE · 1918",
+   "img": [
+    "e119f7ef-2494-4821-9c01-1691d2af5314"
+   ]
+  },
+  {
+   "t": "Pas de radio : pour appeler à l'aide, ils n'ont que des pigeons voyageurs.",
+   "sc": "duo",
+   "y": [
+    "PIGEONS"
+   ],
+   "img": [
+    "d5d7b705-390d-432c-921e-dd7ff001efbf"
+   ]
+  },
+  {
+   "t": "Le 4 octobre, leur propre artillerie leur tire dessus, par erreur.",
+   "sc": "newspaper",
+   "p": "LE BATAILLON PERDU",
+   "y": [
+    "ERREUR"
+   ],
+   "img": []
+  },
+  {
+   "t": "Dernier pigeon : Cher Ami. On lui attache un message : arrêtez les tirs !",
+   "sc": "question",
+   "y": [
+    "CHER AMI"
+   ],
+   "img": []
+  },
+  {
+   "t": "Il s'envole sous les balles. Touché, il continue de voler.",
+   "sc": "mountain",
+   "y": [
+    "TOUCHÉ"
+   ],
+   "img": []
+  },
+  {
+   "t": "Il arrive à son pigeonnier, blessé à la poitrine, une patte presque arrachée. Avec le message.",
+   "sc": "village",
+   "y": [
+    "MESSAGE"
+   ],
+   "img": [
+    "57ac1b2b-e11d-46d7-8ac0-d84d5bbca727"
+   ]
+  },
+  {
+   "t": "Les tirs s'arrêtent. Quelques jours plus tard, environ 200 survivants sont sauvés.",
+   "sc": "counter",
+   "p": "200|SURVIVANTS",
+   "y": [
+    "SURVIVANTS"
+   ],
+   "img": []
+  },
+  {
+   "t": "On lui fabrique une petite patte en bois. La France lui décerne la Croix de guerre.",
+   "sc": "court",
+   "y": [
+    "CROIX DE GUERRE"
+   ],
+   "img": []
+  },
+  {
+   "t": "Mort en 1919, il est aujourd'hui exposé dans un musée à Washington.",
+   "sc": "museum",
+   "y": [
+    "WASHINGTON"
+   ],
+   "img": []
+  },
+  {
+   "t": "Twist : on l'a longtemps cru femelle. En 2021, l'ADN a prouvé que c'était un mâle.",
+   "sc": "year",
+   "p": "2021",
+   "y": [
+    "ADN"
+   ],
+   "img": []
+  },
+  {
+   "t": "Et certains historiens doutent même qu'il ait porté ce message. La légende, elle, reste.",
+   "sc": "question",
+   "y": [
+    "LÉGENDE"
+   ],
+   "img": []
+  },
+  {
+   "t": "D'autres animaux héros ? Dis-le en commentaire. Abonne-toi pour la prochaine histoire.",
+   "sc": "end",
+   "y": [
+    "ANIMAUX"
+   ],
+   "img": []
+  }
+ ],
+ "v": 2
+}

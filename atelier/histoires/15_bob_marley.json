@@ -1,0 +1,173 @@
+{
+ "accroche": "Blessé par balle, il monte sur scène…",
+ "titre": "Bob Marley — visé par des tireurs, sur scène deux jours après",
+ "legende": "Deux jours après l'attaque, il chante pour la paix 🇯🇲 #histoirevraie #unevoixunehistoire #bobmarley #reggae #pourtoi",
+ "segments": [
+  {
+   "t": "Visé par des tireurs, il monte sur scène deux jours plus tard.",
+   "sc": "question",
+   "y": [
+    "SCÈNE"
+   ],
+   "q": "concert stage lights",
+   "q2": "stage",
+   "img": []
+  },
+  {
+   "t": "Jamaïque, 1976. Le pays est déchiré par la violence politique.",
+   "sc": "nightcity",
+   "y": [
+    "VIOLENCE"
+   ],
+   "cap": "KINGSTON · 1976",
+   "q": "jamaica beach palm",
+   "q2": "caribbean",
+   "img": [
+    "a0485f6d-239c-4f57-9e41-4f517ed126ff",
+    "1c65a2bc-3529-43f7-910a-ed5a53461a9a"
+   ]
+  },
+  {
+   "t": "Bob Marley, la plus grande star de l'île, accepte de donner un concert gratuit pour la paix : Smile Jamaica.",
+   "say": "Bob Marley, la plus grande star de l'île, accepte de donner un concert gratuit pour la paix : Smaïle Djamaïka.",
+   "sc": "crowd",
+   "y": [
+    "PAIX"
+   ],
+   "q": "reggae concert crowd",
+   "q2": "concert",
+   "img": [
+    "a25ec5a5-01c9-4f00-aab8-48c7a279f22a",
+    "eb86d08d-b34c-4372-92e3-69d8f8fd0a5b"
+   ]
+  },
+  {
+   "t": "Beaucoup y voient un soutien au gouvernement. L'ambiance devient dangereuse.",
+   "sc": "court",
+   "y": [
+    "DANGEREUSE"
+   ],
+   "q": "tense street night",
+   "q2": "street night",
+   "img": []
+  },
+  {
+   "t": "Le 3 décembre, deux jours avant le concert, des hommes armés entrent chez lui, à Kingston.",
+   "say": "Le trois décembre, deux jours avant le concert, des hommes armés entrent chez lui, à Kingston.",
+   "sc": "car",
+   "y": [
+    "ARMÉS"
+   ],
+   "cap": "3 DÉCEMBRE 1976",
+   "q": "tropical house night",
+   "q2": "house night",
+   "img": []
+  },
+  {
+   "t": "Bob est blessé à la poitrine et au bras. Sa femme Rita et son manager sont touchés aussi.",
+   "sc": "newspaper",
+   "p": "BOB MARLEY VISÉ PAR DES TIREURS",
+   "y": [
+    "BLESSÉ"
+   ],
+   "q": "ambulance lights night",
+   "q2": "ambulance",
+   "img": []
+  },
+  {
+   "t": "Par miracle, personne n'est tué.",
+   "sc": "question",
+   "y": [
+    "MIRACLE"
+   ],
+   "q": "candle flame dark",
+   "q2": "candle",
+   "img": []
+  },
+  {
+   "t": "Tout le monde croit le concert annulé. Bob se met à l'abri dans les collines.",
+   "sc": "mountain",
+   "y": [
+    "ANNULÉ"
+   ],
+   "q": "green hills mist",
+   "q2": "hills",
+   "img": [
+    "ac259555-4704-42e4-978e-e9a62e03f0f1",
+    "1da78914-6619-4d71-92f3-062caa843535"
+   ]
+  },
+  {
+   "t": "Le 5 décembre, il apparaît sur scène, encore blessé. Des dizaines de milliers de personnes sont là.",
+   "say": "Le cinq décembre, il apparaît sur scène, encore blessé. Des dizaines de milliers de personnes sont là.",
+   "sc": "crowd",
+   "y": [
+    "BLESSÉ"
+   ],
+   "cap": "5 DÉCEMBRE 1976",
+   "q": "huge concert crowd",
+   "q2": "crowd",
+   "img": [
+    "cd9ec388-ab8e-4db6-8bf7-bdbbb0f31a0d",
+    "f064f5ac-a9d6-47fe-9e3b-b9ac4423b373"
+   ]
+  },
+  {
+   "t": "Il devait chanter un seul morceau. Il joue environ une heure et demie.",
+   "sc": "band",
+   "y": [
+    "HEURE"
+   ],
+   "q": "guitar player stage",
+   "q2": "guitar",
+   "img": []
+  },
+  {
+   "t": "Juste après, il quitte la Jamaïque, et vit en exil plus d'un an, surtout à Londres.",
+   "sc": "airport",
+   "p": "NASSAU|LONDRES",
+   "y": [
+    "EXIL"
+   ],
+   "q": "london rain street",
+   "q2": "london",
+   "img": [
+    "6945b69f-9913-41d9-b4d9-9d83797ce199"
+   ]
+  },
+  {
+   "t": "Le twist ? Les tireurs n'ont jamais été condamnés.",
+   "sc": "prison",
+   "y": [
+    "JAMAIS"
+   ],
+   "q": "police lights night",
+   "q2": "police",
+   "img": []
+  },
+  {
+   "t": "En 1978, il revient pour un nouveau concert pour la paix. Et sur scène, il fait se tenir la main aux deux chefs rivaux.",
+   "sc": "duo",
+   "y": [
+    "MAIN"
+   ],
+   "cap": "KINGSTON · 1978",
+   "q": "crowd holding hands",
+   "q2": "hands",
+   "img": [
+    "00f04bcc-3cb3-4552-8458-064869f42ace"
+   ]
+  },
+  {
+   "t": "Remonter sur scène deux jours après : courage ou folie ? Dis-le en commentaire. Abonne-toi pour la prochaine histoire.",
+   "sc": "end",
+   "y": [
+    "COMMENTAIRE"
+   ],
+   "q": "sunset silhouette",
+   "q2": "sunset",
+   "img": []
+  }
+ ],
+ "v": 2
+}

@@ -1,0 +1,116 @@
+{
+ "titre": "Le lac Nyos — le lac qui a soufflé",
+ "accroche": "Un lac paisible… devenu mortel…",
+ "legende": "La nuit où un lac a libéré un nuage invisible 🌋 #histoirevraie #unevoixunehistoire #cameroun #lacnyos #pourtoi",
+ "segments": [
+  {
+   "t": "Une nuit de 1986, au Cameroun, un lac tranquille a libéré un nuage invisible.",
+   "sc": "question",
+   "y": [
+    "INVISIBLE"
+   ],
+   "img": []
+  },
+  {
+   "t": "Le lac Nyos est niché dans le cratère d'un ancien volcan, dans le nord-ouest du pays.",
+   "sc": "village",
+   "y": [
+    "CRATÈRE"
+   ],
+   "cap": "CAMEROUN · 1986",
+   "img": []
+  },
+  {
+   "t": "Au fond, du gaz carbonique venu des profondeurs s'accumule depuis des années.",
+   "sc": "sea",
+   "y": [
+    "GAZ"
+   ],
+   "img": []
+  },
+  {
+   "t": "21 août 1986, en début de soirée. Les eaux du lac se retournent brusquement.",
+   "sc": "year",
+   "y": [
+    "RETOURNENT"
+   ],
+   "p": "1986",
+   "img": []
+  },
+  {
+   "t": "Une énorme quantité de gaz s'échappe. Ce gaz est plus lourd que l'air.",
+   "sc": "question",
+   "y": [
+    "LOURD"
+   ],
+   "img": []
+  },
+  {
+   "t": "Le nuage descend les vallées, jusqu'à plus de vingt kilomètres. Il chasse l'oxygène.",
+   "sc": "mountain",
+   "y": [
+    "VALLÉES"
+   ],
+   "img": []
+  },
+  {
+   "t": "Dans les villages voisins, des familles entières s'endorment et ne se réveillent pas.",
+   "sc": "village",
+   "y": [
+    "VILLAGES"
+   ],
+   "img": []
+  },
+  {
+   "t": "Environ 1700 personnes perdent la vie cette nuit-là, et des milliers d'animaux.",
+   "sc": "counter",
+   "y": [
+    "PERSONNES"
+   ],
+   "p": "1700|VIES PERDUES",
+   "img": []
+  },
+  {
+   "t": "Au matin, les survivants découvrent un silence terrible. Le lac, lui, est devenu rouge.",
+   "sc": "village",
+   "y": [
+    "SILENCE"
+   ],
+   "img": []
+  },
+  {
+   "t": "Les scientifiques comprennent vite : le lac pourrait recommencer.",
+   "sc": "court",
+   "y": [
+    "RECOMMENCER"
+   ],
+   "img": []
+  },
+  {
+   "t": "À partir de 2001, on installe des tuyaux qui font remonter le gaz du fond vers la surface.",
+   "sc": "year",
+   "y": [
+    "TUYAUX"
+   ],
+   "p": "2001",
+   "img": []
+  },
+  {
+   "t": "Le gaz s'échappe désormais doucement, et le danger diminue d'année en année.",
+   "sc": "sea",
+   "y": [
+    "DANGER"
+   ],
+   "img": []
+  },
+  {
+   "t": "Tu connaissais cette catastrophe ? Une pensée pour les victimes en commentaire. Abonne-toi pour la prochaine histoire.",
+   "sc": "end",
+   "y": [
+    "VICTIMES"
+   ],
+   "img": []
+  }
+ ],
+ "v": 2
+}

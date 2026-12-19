@@ -1,0 +1,186 @@
+{
+ "accroche": "Amis… puis morts tous les deux.",
+ "titre": "Tupac & Biggie — d'amis à ennemis",
+ "legende": "La guerre qui a coûté la vie à deux légendes du rap 🎤 #histoirevraie #unevoixunehistoire #tupac #biggie #rap",
+ "segments": [
+  {
+   "t": "Ils étaient amis. Quelques années plus tard, ils étaient morts tous les deux.",
+   "sc": "duo",
+   "y": [
+    "AMIS",
+    "MORTS"
+   ],
+   "q": "two men silhouette",
+   "q2": "silhouette",
+   "img": []
+  },
+  {
+   "t": "Début des années 90. Tupac Shakur est une star. À Brooklyn, Biggie commence à percer.",
+   "say": "Début des années quatre-vingt-dix. Toupac Chakour est une star. À Broukline, Biggie commence à percer.",
+   "sc": "nightcity",
+   "y": [
+    "BIGGIE"
+   ],
+   "cap": "NEW YORK",
+   "q": "brooklyn street night",
+   "q2": "new york night",
+   "img": [
+    "d18b7db9-363a-416a-b2f2-7ae2e3e2499c",
+    "a945f0af-3b9c-4ecc-a507-d95960520fa3",
+    "dc7c177d-b463-4945-97fa-65f37db350cc"
+   ]
+  },
+  {
+   "t": "Ils deviennent potes.",
+   "sc": "band",
+   "y": [
+    "POTES"
+   ],
+   "q": "friends handshake",
+   "q2": "handshake",
+   "img": []
+  },
+  {
+   "t": "30 novembre 1994. Tupac est attaqué dans un studio à New York. Touché par balles, il survit.",
+   "say": "Trente novembre 1994. Toupac est attaqué dans un studio à New York. Touché par balles, il survit.",
+   "sc": "studio",
+   "y": [
+    "SURVIT"
+   ],
+   "cap": "NEW YORK · 1994",
+   "q": "recording studio dark",
+   "q2": "studio",
+   "img": [
+    "a75cbfe2-0787-4215-97dc-a041e8e31113",
+    "51385895-76f3-4d17-adc5-d8399b107d23"
+   ]
+  },
+  {
+   "t": "Biggie est dans l'immeuble. Tupac est persuadé qu'il savait. Biggie a toujours nié.",
+   "say": "Biggie est dans l'immeuble. Toupac est persuadé qu'il savait. Biggie a toujours nié.",
+   "sc": "duo",
+   "y": [
+    "SAVAIT"
+   ],
+   "q": "new york building night",
+   "q2": "building night",
+   "img": []
+  },
+  {
+   "t": "En 1995, Tupac, en prison pour une autre affaire, sort grâce au label Death Row. La guerre Est-Ouest du rap s'enflamme.",
+   "say": "En 1995, Toupac, en prison pour une autre affaire, sort grâce au label Dèss Rô. La guerre Est-Ouest du rap s'enflamme.",
+   "sc": "prison",
+   "y": [
+    "GUERRE"
+   ],
+   "q": "prison fence",
+   "q2": "prison",
+   "img": [
+    "84cc76b2-4b36-49d7-892d-a8bf7f8a0809",
+    "798a7ed1-9093-40e4-b4ba-0f47dbbdd42a"
+   ]
+  },
+  {
+   "t": "Tupac sort un morceau d'une violence rare contre Biggie.",
+   "say": "Toupac sort un morceau d'une violence rare contre Biggie.",
+   "sc": "vinyl",
+   "p": "CLASH|1996",
+   "y": [
+    "VIOLENCE"
+   ],
+   "q": "old vinyl record spinning",
+   "q2": "vinyl",
+   "img": [
+    "04af86be-31dd-41aa-b651-69b9abe8ee74"
+   ]
+  },
+  {
+   "t": "7 septembre 1996, Las Vegas. Tupac est touché par balles en voiture. Il meurt six jours après.",
+   "say": "Sept septembre 1996, Lasse Végasse. Toupac est touché par balles en voiture. Il meurt six jours après.",
+   "sc": "car",
+   "y": [
+    "VEGAS"
+   ],
+   "cap": "LAS VEGAS · 1996",
+   "q": "las vegas night",
+   "q2": "las vegas",
+   "img": [
+    "403f0b26-dc7a-4fb4-a248-4c008fa4e18b",
+    "b212a9f4-b190-4032-9893-497c5750acdd"
+   ]
+  },
+  {
+   "t": "Six mois plus tard, Biggie est tué à son tour, à Los Angeles.",
+   "sc": "car",
+   "y": [
+    "TOUR"
+   ],
+   "cap": "LOS ANGELES · 1997",
+   "q": "los angeles night",
+   "q2": "city night",
+   "img": [
+    "4953810f-7781-4193-b9e0-6df3d882e155",
+    "e83c2ec2-223f-4e57-980a-c35d162d09fe"
+   ]
+  },
+  {
+   "t": "Pendant presque trente ans, aucun coupable.",
+   "sc": "question",
+   "y": [
+    "AUCUN"
+   ],
+   "q": "police lights night",
+   "q2": "police",
+   "img": []
+  },
+  {
+   "t": "En 2023, Duane Davis, dit Keffe D, est accusé d'avoir organisé la fusillade contre Tupac.",
+   "say": "En 2023, Douéne Dévisse, dit Kiffi Di, est accusé d'avoir organisé la fusillade contre Toupac.",
+   "sc": "court",
+   "y": [
+    "ACCUSÉ"
+   ],
+   "cap": "2023",
+   "q": "courtroom gavel",
+   "q2": "court",
+   "img": []
+  },
+  {
+   "t": "En 2026, il est reconnu coupable : au moins 40 ans de prison. Il veut faire appel.",
+   "say": "En 2026, il est reconnu coupable : au moins quarante ans de prison. Il veut faire appel.",
+   "sc": "court",
+   "y": [
+    "COUPABLE"
+   ],
+   "cap": "2026",
+   "q": "prison cell bars",
+   "q2": "prison",
+   "img": []
+  },
+  {
+   "t": "Le meurtre de Biggie, lui, n'est toujours pas résolu.",
+   "sc": "newspaper",
+   "p": "BIGGIE : TOUJOURS AUCUN COUPABLE",
+   "y": [
+    "TOUJOURS"
+   ],
+   "q": "crime scene tape",
+   "q2": "police tape",
+   "img": [
+    "ada8e582-7501-4c0f-bc71-4721a47b5923"
+   ]
+  },
+  {
+   "t": "Team Tupac ou team Biggie ? Dis-le en commentaire. Abonne-toi pour la prochaine histoire.",
+   "say": "Tim Toupac ou tim Biggie ? Dis-le en commentaire. Abonne-toi pour la prochaine histoire.",
+   "sc": "end",
+   "y": [
+    "TEAM"
+   ],
+   "q": "sunset silhouette",
+   "q2": "sunset",
+   "img": []
+  }
+ ],
+ "v": 2
+}

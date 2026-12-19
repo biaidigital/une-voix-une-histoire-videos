@@ -1,0 +1,125 @@
+{
+ "titre": "Tham Luang — 13 prisonniers d'une grotte inondée",
+ "accroche": "Douze enfants piégés sous la montagne…",
+ "legende": "18 jours sous terre, et le monde entier retient son souffle 🌊 #histoirevraie #unevoixunehistoire #thailande #sauvetage #pourtoi",
+ "segments": [
+  {
+   "t": "Douze enfants et leur entraîneur, piégés au fond d'une grotte inondée. Et le monde entier qui retient son souffle.",
+   "sc": "question",
+   "y": [
+    "INONDÉE"
+   ],
+   "img": [
+    "61451610-7fec-4a97-82fd-62cee2e0710e"
+   ]
+  },
+  {
+   "t": "23 juin 2018, en Thaïlande. Une équipe de foot de jeunes entre dans la grotte de Tham Luang.",
+   "sc": "year",
+   "p": "2018",
+   "y": [
+    "GROTTE"
+   ],
+   "cap": "THAÏLANDE · 2018",
+   "img": [
+    "3043a00a-60ae-4589-98a0-c5b4fb5bd2b0"
+   ]
+  },
+  {
+   "t": "Mais la pluie de la mousson tombe. L'eau monte et bloque la sortie.",
+   "sc": "mountain",
+   "y": [
+    "MOUSSON"
+   ],
+   "img": []
+  },
+  {
+   "t": "Pendant neuf jours, personne ne sait s'ils sont encore en vie.",
+   "sc": "question",
+   "y": [
+    "VIE"
+   ],
+   "img": []
+  },
+  {
+   "t": "Le 2 juillet, deux plongeurs britanniques les retrouvent enfin, à plusieurs kilomètres de l'entrée. Ils sont tous vivants.",
+   "sc": "newspaper",
+   "p": "ILS SONT VIVANTS",
+   "y": [
+    "VIVANTS"
+   ],
+   "img": []
+  },
+  {
+   "t": "Mais comment les sortir ? Il faut plonger dans des boyaux étroits, sous une eau boueuse.",
+   "sc": "sea",
+   "y": [
+    "BOUEUSE"
+   ],
+   "img": [
+    "eaf62f85-34eb-47f8-8f7b-d6eefdb7cbad"
+   ]
+  },
+  {
+   "t": "Plus de 10 000 personnes se mobilisent, venues du monde entier.",
+   "sc": "counter",
+   "p": "10000|PERSONNES MOBILISÉES",
+   "y": [
+    "MONDE"
+   ],
+   "img": []
+  },
+  {
+   "t": "Le drame frappe : Saman Kunan, un ancien plongeur de la marine thaïlandaise, meurt pendant une mission.",
+   "sc": "duo",
+   "y": [
+    "SAMAN"
+   ],
+   "img": [
+    "9950880a-909e-47f3-800a-b14a627a8280"
+   ]
+  },
+  {
+   "t": "Alors on tente l'impensable : les enfants sont endormis par un médecin, puis portés par les plongeurs.",
+   "sc": "studio",
+   "y": [
+    "ENDORMIS"
+   ],
+   "img": []
+  },
+  {
+   "t": "Entre le 8 et le 10 juillet, les treize sortent, un par un.",
+   "sc": "year",
+   "p": "13/13",
+   "y": [
+    "TREIZE"
+   ],
+   "img": []
+  },
+  {
+   "t": "Tous sont sauvés. La Thaïlande explose de joie.",
+   "sc": "crowd",
+   "y": [
+    "SAUVÉS"
+   ],
+   "img": []
+  },
+  {
+   "t": "Saman Kunan est devenu un héros national. Une statue lui rend hommage près de la grotte.",
+   "sc": "museum",
+   "y": [
+    "HÉROS"
+   ],
+   "img": []
+  },
+  {
+   "t": "Toi, tu aurais eu le courage de plonger ? Dis-le en commentaire. Abonne-toi pour la prochaine histoire.",
+   "sc": "end",
+   "y": [
+    "COURAGE"
+   ],
+   "img": []
+  }
+ ],
+ "v": 2
+}

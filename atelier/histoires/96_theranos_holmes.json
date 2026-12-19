@@ -1,0 +1,127 @@
+{
+ "titre": "Elizabeth Holmes et Theranos",
+ "accroche": "9 milliards de dollars… pour du vent…",
+ "legende": "La start-up à 9 milliards qui ne marchait pas 🩸 #histoirevraie #unevoixunehistoire #theranos #arnaque #pourtoi",
+ "segments": [
+  {
+   "t": "Elle a séduit les plus grands investisseurs… avec une machine qui ne marchait pas.",
+   "sc": "question",
+   "y": [
+    "MACHINE"
+   ],
+   "img": []
+  },
+  {
+   "t": "2003, Californie. Elizabeth Holmes, 19 ans, quitte Stanford pour créer sa start-up : Theranos.",
+   "sc": "year",
+   "y": [
+    "THERANOS"
+   ],
+   "p": "2003",
+   "cap": "CALIFORNIE · 2003",
+   "img": [
+    "c1ac8a2c-4182-4791-82c0-ec5070404c38",
+    "6b169605-243e-42ed-aa95-467289f32936",
+    "2853de66-dd1e-41ba-b3d7-e138c215bc98"
+   ]
+  },
+  {
+   "t": "Sa promesse : des centaines d'analyses avec quelques gouttes de sang prises au bout du doigt.",
+   "sc": "question",
+   "y": [
+    "GOUTTES"
+   ],
+   "img": [
+    "465e4664-dfc6-4c90-b9f4-633d8c39512e"
+   ]
+  },
+  {
+   "t": "Plus besoin de seringues. Une révolution.",
+   "sc": "court",
+   "y": [
+    "RÉVOLUTION"
+   ],
+   "img": [
+    "ef346f48-d45f-4207-b753-66b4c1c3294f"
+   ]
+  },
+  {
+   "t": "Col roulé noir, voix grave : elle se présente comme la nouvelle Steve Jobs.",
+   "sc": "duo",
+   "y": [
+    "JOBS"
+   ],
+   "img": [
+    "4ef02c3d-fd61-48ee-80db-9ee3d39fe527"
+   ]
+  },
+  {
+   "t": "Les investisseurs se bousculent. En 2014, Theranos est évaluée à environ 9 milliards de dollars.",
+   "sc": "counter",
+   "y": [
+    "MILLIARDS"
+   ],
+   "p": "9|MILLIARDS DE DOLLARS",
+   "img": []
+  },
+  {
+   "t": "Ses tests arrivent même en pharmacie.",
+   "sc": "nightcity",
+   "y": [
+    "PHARMACIE"
+   ],
+   "img": []
+  },
+  {
+   "t": "Mais à l'intérieur, des employés s'inquiètent. La machine donne des résultats faux.",
+   "sc": "question",
+   "y": [
+    "FAUX"
+   ],
+   "img": []
+  },
+  {
+   "t": "En secret, la plupart des tests sont faits sur des machines classiques, achetées ailleurs.",
+   "sc": "court",
+   "y": [
+    "SECRET"
+   ],
+   "img": []
+  },
+  {
+   "t": "En 2015, un journaliste du Wall Street Journal révèle tout, grâce à des lanceurs d'alerte.",
+   "sc": "newspaper",
+   "y": [
+    "JOURNALISTE"
+   ],
+   "p": "THERANOS DÉMASQUÉE",
+   "img": []
+  },
+  {
+   "t": "L'empire s'écroule. En 2018, Theranos est dissoute.",
+   "sc": "year",
+   "y": [
+    "ÉCROULE"
+   ],
+   "p": "2018",
+   "img": []
+  },
+  {
+   "t": "En 2022, Elizabeth Holmes est reconnue coupable d'avoir trompé ses investisseurs. Elle écope de plus de onze ans de prison.",
+   "sc": "prison",
+   "y": [
+    "COUPABLE"
+   ],
+   "img": []
+  },
+  {
+   "t": "Génie dépassé ou arnaqueuse ? Dis-le en commentaire. Abonne-toi pour la prochaine histoire.",
+   "sc": "end",
+   "y": [
+    "ARNAQUEUSE"
+   ],
+   "img": []
+  }
+ ],
+ "v": 2
+}

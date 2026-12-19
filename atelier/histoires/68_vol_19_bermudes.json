@@ -1,0 +1,118 @@
+{
+ "titre": "Le vol 19 et le mythe du Triangle des Bermudes",
+ "accroche": "Cinq avions disparus sans laisser de trace…",
+ "legende": "Le Triangle des Bermudes ? Voici ce qui s'est vraiment passé ✈️ #histoirevraie #unevoixunehistoire #trianglebermudes #mystere #pourtoi",
+ "segments": [
+  {
+   "t": "Cinq avions militaires disparaissent au-dessus de la mer. Et une légende est née.",
+   "sc": "question",
+   "y": [
+    "disparaissent"
+   ],
+   "img": [
+    "00a70811-8c83-436d-a373-032765614755"
+   ]
+  },
+  {
+   "t": "5 décembre 1945, en Floride. Cinq bombardiers de l'US Navy décollent pour un vol d'entraînement.",
+   "sc": "year",
+   "y": [
+    "Floride"
+   ],
+   "p": "1945",
+   "cap": "FLORIDE · 1945",
+   "img": [
+    "1c8af6f8-79bb-4f58-9482-ba4161c3ab51",
+    "19f42b90-1b72-4c1f-8063-cf0564dfb8d6"
+   ]
+  },
+  {
+   "t": "À bord, quatorze aviateurs. C'est le vol 19.",
+   "sc": "counter",
+   "y": [
+    "aviateurs"
+   ],
+   "p": "14|AVIATEURS À BORD",
+   "img": []
+  },
+  {
+   "t": "En plein vol, le chef de patrouille perd ses repères. Ses boussoles semblent ne plus fonctionner.",
+   "sc": "airport",
+   "y": [
+    "perd"
+   ],
+   "p": "VOL 19 · FORT LAUDERDALE",
+   "img": []
+  },
+  {
+   "t": "Il se croit au-dessus des îles de Floride. Il part dans la mauvaise direction, vers le large.",
+   "sc": "sea",
+   "y": [
+    "direction"
+   ],
+   "img": []
+  },
+  {
+   "t": "La nuit tombe, la mer est agitée. Les avions finissent par manquer de carburant.",
+   "sc": "sea",
+   "y": [
+    "carburant"
+   ],
+   "img": []
+  },
+  {
+   "t": "Un hydravion de secours part à leur recherche. Lui aussi disparaît, avec treize hommes à bord.",
+   "sc": "question",
+   "y": [
+    "secours"
+   ],
+   "img": [
+    "b168c168-05d0-4704-9719-04184039bff9",
+    "0e7ffbba-5b3c-4ac7-84a4-e8d2ccdbc2aa"
+   ]
+  },
+  {
+   "t": "Près de vingt ans plus tard, des auteurs racontent l'histoire et inventent le Triangle des Bermudes.",
+   "sc": "newspaper",
+   "y": [
+    "Triangle"
+   ],
+   "p": "LE TRIANGLE DU DIABLE",
+   "img": []
+  },
+  {
+   "t": "Mais c'est un mythe. Cette zone n'est pas plus dangereuse que les autres.",
+   "sc": "question",
+   "y": [
+    "mythe"
+   ],
+   "img": []
+  },
+  {
+   "t": "Un navire a vu une explosion là où volait l'hydravion. Un modèle surnommé « le réservoir volant ».",
+   "sc": "counter",
+   "y": [
+    "explosion"
+   ],
+   "p": "27|HOMMES DISPARUS",
+   "img": []
+  },
+  {
+   "t": "Et la région est simplement l'une des plus fréquentées par les bateaux et les avions.",
+   "sc": "sea",
+   "y": [
+    "fréquentées"
+   ],
+   "img": []
+  },
+  {
+   "t": "Tu croyais au Triangle des Bermudes ? Dis-le en commentaire. Abonne-toi pour la prochaine histoire.",
+   "sc": "end",
+   "y": [
+    "Triangle"
+   ],
+   "img": []
+  }
+ ],
+ "v": 2
+}

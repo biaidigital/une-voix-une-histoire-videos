@@ -1,0 +1,182 @@
+{
+ "accroche": "Ce tableau raconte un vrai naufrage.",
+ "titre": "Le Radeau de la Méduse",
+ "legende": "Le naufrage qui a scandalisé la France… et inspiré un chef-d'œuvre 🎨 #histoirevraie #unevoixunehistoire #meduse #gericault #louvre",
+ "segments": [
+  {
+   "t": "Ce tableau du Louvre raconte un vrai naufrage. Un drame qui a scandalisé la France.",
+   "sc": "museum",
+   "y": [
+    "NAUFRAGE"
+   ],
+   "q": "old painting museum",
+   "q2": "museum",
+   "img": [
+    "7046aaa9-a8aa-40f6-92e4-36f2837a408f",
+    "73cf4da5-f4b2-47c1-b3b6-2b8df7d6f5b8"
+   ]
+  },
+  {
+   "t": "Juin 1816. La frégate la Méduse quitte la France pour Saint-Louis du Sénégal.",
+   "sc": "sea",
+   "y": [
+    "SÉNÉGAL"
+   ],
+   "cap": "JUIN 1816",
+   "q": "old sailing ship",
+   "q2": "sailing ship",
+   "img": [
+    "a498863c-30b6-4865-a741-b01aa844859e",
+    "054cbac6-0895-4842-ab8e-7328426b8a15"
+   ]
+  },
+  {
+   "t": "À bord, environ 400 personnes, dont le futur gouverneur.",
+   "say": "À bord, environ quatre cents personnes, dont le futur gouverneur.",
+   "sc": "counter",
+   "p": "400|PERSONNES À BORD",
+   "y": [
+    "GOUVERNEUR"
+   ],
+   "q": "ship deck crowd",
+   "q2": "ship",
+   "img": []
+  },
+  {
+   "t": "Le commandant n'a quasiment pas navigué depuis plus de vingt ans.",
+   "sc": "question",
+   "y": [
+    "VINGT"
+   ],
+   "q": "ship captain wheel",
+   "q2": "ship wheel",
+   "img": []
+  },
+  {
+   "t": "Le 2 juillet, la frégate s'échoue sur un banc de sable, au large de la Mauritanie.",
+   "say": "Le deux juillet, la frégate s'échoue sur un banc de sable, au large de la Mauritanie.",
+   "sc": "sea",
+   "y": [
+    "SABLE"
+   ],
+   "q": "sandbank shallow sea",
+   "q2": "beach",
+   "img": [
+    "17a0e02d-0ce5-47ac-8649-de3e4b9f7653",
+    "a1cd2587-43d1-4c36-b778-9f6235570a65"
+   ]
+  },
+  {
+   "t": "Pas assez de canots pour tout le monde. On construit un radeau.",
+   "sc": "sea",
+   "y": [
+    "CANOTS"
+   ],
+   "q": "wooden raft sea",
+   "q2": "raft",
+   "img": [
+    "24ba3a3d-03f1-44fe-8495-dde7ce43d4c9"
+   ]
+  },
+  {
+   "t": "Environ 150 personnes montent dessus. Les canots doivent le remorquer…",
+   "say": "Environ cent cinquante personnes montent dessus. Les canots doivent le remorquer…",
+   "sc": "counter",
+   "p": "150|PERSONNES SUR LE RADEAU",
+   "y": [
+    "REMORQUER"
+   ],
+   "q": "raft ocean waves",
+   "q2": "ocean waves",
+   "img": []
+  },
+  {
+   "t": "Mais les cordes sont larguées. Le radeau est abandonné en pleine mer.",
+   "sc": "sea",
+   "y": [
+    "ABANDONNÉ"
+   ],
+   "q": "rope cut water",
+   "q2": "rope",
+   "img": [
+    "8b813d1a-cbbc-4858-b0cc-83a269e9f2fe",
+    "16d2170d-0257-46e4-9a07-58c5108d237d"
+   ]
+  },
+  {
+   "t": "Treize jours de dérive, presque sans eau ni nourriture. Révoltes, folie, désespoir.",
+   "sc": "year",
+   "p": "13 JOURS",
+   "y": [
+    "DÉRIVE"
+   ],
+   "q": "ocean horizon empty",
+   "q2": "ocean",
+   "img": [
+    "fe1ee549-0279-4820-a38d-3aad421dbbac"
+   ]
+  },
+  {
+   "t": "Quand l'Argus les retrouve, il ne reste que 15 survivants.",
+   "say": "Quand l'Argusse les retrouve, il ne reste que quinze survivants.",
+   "sc": "sea",
+   "y": [
+    "SURVIVANTS"
+   ],
+   "q": "ship on horizon",
+   "q2": "ship",
+   "img": [
+    "5307fa4b-eb05-44e4-8860-ce43223dd984"
+   ]
+  },
+  {
+   "t": "Deux survivants racontent tout dans un livre. Scandale. Le commandant est condamné à trois ans de prison.",
+   "sc": "newspaper",
+   "p": "LE SCANDALE DE LA MÉDUSE",
+   "y": [
+    "SCANDALE"
+   ],
+   "q": "old book pages",
+   "q2": "old book",
+   "img": []
+  },
+  {
+   "t": "Le peintre Théodore Géricault s'empare de l'histoire. Il interroge des survivants, fait construire une maquette du radeau.",
+   "sc": "museum",
+   "y": [
+    "GÉRICAULT"
+   ],
+   "q": "painter brush canvas",
+   "q2": "painting",
+   "img": [
+    "280611f8-bb98-457b-b097-84a60fab230d",
+    "5829c344-7897-4df1-a3c8-07a537817079"
+   ]
+  },
+  {
+   "t": "En 1819, il expose une toile de plus de sept mètres. Tout en haut, l'homme qui agite un tissu est un homme noir.",
+   "sc": "museum",
+   "y": [
+    "NOIR"
+   ],
+   "cap": "SALON · 1819",
+   "q": "art gallery large painting",
+   "q2": "art gallery",
+   "img": [
+    "aa5e5910-d114-4cb5-aa9f-f7aeb5569e0b",
+    "e3aa3c08-30d5-4742-9c9a-86c78cec98ba"
+   ]
+  },
+  {
+   "t": "Tu l'as déjà vu en vrai, ce tableau ? Dis-le en commentaire. Abonne-toi pour la prochaine histoire.",
+   "sc": "end",
+   "y": [
+    "VRAI"
+   ],
+   "q": "ocean sunset calm",
+   "q2": "sunset",
+   "img": []
+  }
+ ],
+ "v": 2
+}

@@ -1,0 +1,146 @@
+{
+ "titre": "Le vol MH370 — l'avion qui a disparu",
+ "accroche": "239 personnes, disparues sans laisser de trace…",
+ "legende": "239 personnes, aucune réponse depuis 2014 ✈️ #histoirevraie #unevoixunehistoire #mh370 #mystere #pourtoi",
+ "segments": [
+  {
+   "t": "Un avion avec 239 personnes à bord a disparu. Plus de dix ans après, personne ne sait où il est.",
+   "say": "Un avion avec deux cent trente-neuf personnes à bord a disparu. Plus de dix ans après, personne ne sait où il est.",
+   "sc": "question",
+   "y": [
+    "DISPARU"
+   ],
+   "img": [
+    "b8069796-78a1-4eae-b686-39aed0ac863d",
+    "86613307-68d2-45ec-9987-fb33bd343e95"
+   ]
+  },
+  {
+   "t": "8 mars 2014. Le vol MH370 décolle de Kuala Lumpur, direction Pékin.",
+   "say": "Le 8 mars 2014. Le vol èm ache trois cent soixante-dix décolle de Kouala Loumpour, direction Pékin.",
+   "sc": "airport",
+   "p": "MH370 PÉKIN|DÉPART 00:41|À L'HEURE",
+   "y": [
+    "PÉKIN"
+   ],
+   "cap": "KUALA LUMPUR · 2014",
+   "img": [
+    "03aeaeec-7386-403b-80e2-6b9bb3376f70",
+    "3def3401-7f7c-43e6-8419-41b9471e3612"
+   ]
+  },
+  {
+   "t": "Peu après le décollage, le pilote dit bonne nuit au contrôle aérien. Puis, plus rien.",
+   "sc": "nightcity",
+   "y": [
+    "NUIT"
+   ],
+   "img": [
+    "8ca07aac-26c7-4137-9154-f7ac371d7c8a"
+   ]
+  },
+  {
+   "t": "Le transpondeur, qui permet de suivre l'avion, s'éteint.",
+   "sc": "question",
+   "y": [
+    "TRANSPONDEUR"
+   ],
+   "img": []
+  },
+  {
+   "t": "Mais les radars militaires le voient encore : il a fait demi-tour, vers l'ouest.",
+   "sc": "newspaper",
+   "p": "IL A FAIT DEMI-TOUR",
+   "y": [
+    "DEMI-TOUR"
+   ],
+   "img": [
+    "0fd4b10b-7047-483d-b40f-c1df755823ac"
+   ]
+  },
+  {
+   "t": "Le plus fou ? Un satellite capte encore ses signaux pendant environ six heures.",
+   "sc": "year",
+   "p": "6 HEURES",
+   "y": [
+    "SATELLITE"
+   ],
+   "img": [
+    "075b0b98-cf52-4faf-bf99-300630866433",
+    "2d695253-3b35-4707-99b9-4fc2564fc714"
+   ]
+  },
+  {
+   "t": "Les calculs le situent dans le sud de l'océan Indien, loin de toute terre.",
+   "sc": "sea",
+   "y": [
+    "INDIEN"
+   ],
+   "img": [
+    "0a34d6f5-a024-4d22-95a8-1fc07734fb89"
+   ]
+  },
+  {
+   "t": "Commence la plus grande recherche de l'histoire de l'aviation.",
+   "sc": "counter",
+   "p": "120000|KILOMÈTRES CARRÉS FOUILLÉS",
+   "y": [
+    "RECHERCHE"
+   ],
+   "img": []
+  },
+  {
+   "t": "Rien. Jusqu'en 2015 : un morceau d'aile s'échoue sur une plage de La Réunion.",
+   "sc": "newspaper",
+   "p": "UN DÉBRIS À LA RÉUNION",
+   "y": [
+    "RÉUNION"
+   ],
+   "cap": "LA RÉUNION · 2015",
+   "img": [
+    "b1f31486-e1d7-48f3-a13e-dbb39632968c",
+    "76dbb2f4-2f88-4eae-91c4-e2bb54452f30"
+   ]
+  },
+  {
+   "t": "C'est bien un morceau du MH370. D'autres débris arriveront en Afrique.",
+   "say": "C'est bien un morceau du èm ache trois cent soixante-dix. D'autres débris arriveront en Afrique.",
+   "sc": "sea",
+   "y": [
+    "DÉBRIS"
+   ],
+   "img": [
+    "23b5446d-0779-487f-b6dc-fc12e33994e0"
+   ]
+  },
+  {
+   "t": "À ce jour, l'épave reste introuvable.",
+   "sc": "question",
+   "y": [
+    "INTROUVABLE"
+   ],
+   "img": [
+    "e5b6d75f-3061-44b7-a3dc-e87a80dca972",
+    "23b48a34-3d50-474a-af33-27c58902e2f9"
+   ]
+  },
+  {
+   "t": "Même le rapport officiel de 2018 n'explique pas ce changement de route.",
+   "sc": "court",
+   "y": [
+    "ROUTE"
+   ],
+   "cap": "RAPPORT · 2018",
+   "img": []
+  },
+  {
+   "t": "Selon toi, que s'est-il passé ? Dis-le en commentaire. Abonne-toi pour la prochaine histoire.",
+   "sc": "end",
+   "y": [
+    "COMMENTAIRE"
+   ],
+   "img": []
+  }
+ ],
+ "v": 2
+}

@@ -1,0 +1,96 @@
+{
+ "titre": "Malcolm X — de la prison à la voix d'une génération",
+ "accroche": "En prison, il a recopié le dictionnaire…",
+ "legende": "De la cellule à la voix de toute une génération ✊🏾 #histoirevraie #unevoixunehistoire #malcolmx #droitsciviques #pourtoi",
+ "segments": [
+  {
+   "t": "Il a appris à parler à des millions de gens… en recopiant un dictionnaire, en prison.",
+   "sc": "question",
+   "y": [
+    "DICTIONNAIRE"
+   ]
+  },
+  {
+   "t": "Il s'appelle Malcolm Little. Il naît en 1925 aux États-Unis.",
+   "sc": "year",
+   "p": "1925",
+   "y": [
+    "MALCOLM"
+   ]
+  },
+  {
+   "t": "Son père meurt quand il a six ans. Sa mère est internée.",
+   "sc": "village",
+   "y": [
+    "INTERNÉE"
+   ]
+  },
+  {
+   "t": "Ado, il tombe dans les combines. En 1946, à 20 ans, il est condamné pour cambriolage.",
+   "sc": "prison",
+   "y": [
+    "CAMBRIOLAGE"
+   ],
+   "cap": "BOSTON · 1946"
+  },
+  {
+   "t": "Mais en cellule, il découvre les livres. Il recopie le dictionnaire page par page pour apprendre des mots.",
+   "sc": "studio",
+   "y": [
+    "PAGE PAR PAGE"
+   ]
+  },
+  {
+   "t": "Il rejoint aussi la Nation of Islam. Il abandonne son nom Little, hérité de l'esclavage, pour un X.",
+   "sc": "question",
+   "y": [
+    "X"
+   ]
+  },
+  {
+   "t": "Libéré en 1952, il devient l'orateur le plus redouté d'Amérique. Sans filtre.",
+   "sc": "crowd",
+   "y": [
+    "ORATEUR"
+   ]
+  },
+  {
+   "t": "Puis en 1964, il quitte le mouvement et part en pèlerinage à La Mecque.",
+   "sc": "airport",
+   "p": "NEW YORK|LE CAIRE|DJEDDAH",
+   "y": [
+    "MECQUE"
+   ]
+  },
+  {
+   "t": "Là-bas, il prie avec des musulmans de toutes les couleurs. Et il change de regard.",
+   "sc": "duo",
+   "y": [
+    "COULEURS"
+   ]
+  },
+  {
+   "t": "Le 21 février 1965, à New York, il est assassiné en plein discours. Il avait 39 ans.",
+   "sc": "nightcity",
+   "y": [
+    "39 ANS"
+   ],
+   "cap": "NEW YORK · 1965"
+  },
+  {
+   "t": "Et en 2021, deux hommes condamnés pour ce meurtre ont été innocentés, après plus de 50 ans.",
+   "sc": "newspaper",
+   "p": "DEUX HOMMES INNOCENTÉS",
+   "y": [
+    "INNOCENTÉS"
+   ]
+  },
+  {
+   "t": "Tu connaissais son histoire ? Dis-le en commentaire. Abonne-toi pour la prochaine histoire.",
+   "sc": "end",
+   "y": [
+    "HISTOIRE"
+   ]
+  }
+ ]
+}

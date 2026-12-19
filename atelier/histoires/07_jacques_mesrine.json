@@ -1,0 +1,179 @@
+{
+ "accroche": "Il s'est évadé en plein jour…",
+ "titre": "Jacques Mesrine — l'ennemi public numéro un",
+ "legende": "L'ennemi public numéro un : arrestation ou exécution ? 🚔 #histoirevraie #unevoixunehistoire #mesrine #faitdivers #france",
+ "segments": [
+  {
+   "t": "On l'a surnommé l'ennemi public numéro un. Il s'est évadé de la prison de la Santé.",
+   "say": "On l'a surnommé l'ennemi public numéro un. Il s'est évadé de la prison de la Santé.",
+   "sc": "prison",
+   "y": [
+    "ÉVADÉ"
+   ],
+   "q": "prison wall",
+   "q2": "prison",
+   "img": [
+    "1a323959-1422-4a8a-9640-f707d56e23b7"
+   ]
+  },
+  {
+   "t": "Jacques Mesrine naît en 1936 à Clichy, près de Paris.",
+   "say": "Jacques Mérine naît en 1936 à Clichy, près de Paris.",
+   "sc": "city",
+   "y": [
+    "CLICHY"
+   ],
+   "cap": "CLICHY · 1936",
+   "q": "paris 1950s vintage",
+   "q2": "paris",
+   "img": []
+  },
+  {
+   "t": "Après la guerre d'Algérie, il bascule dans le grand banditisme : braquages, enlèvements.",
+   "sc": "nightcity",
+   "y": [
+    "BANDITISME"
+   ],
+   "q": "night city crime",
+   "q2": "city night",
+   "img": [
+    "dae4fcf8-d0fc-4904-9ba4-885e5e5c33a1",
+    "05c7e867-defb-4b71-92bb-0eaf61c422a3"
+   ]
+  },
+  {
+   "t": "Il change souvent d'apparence : perruques, moustaches, faux papiers.",
+   "sc": "question",
+   "y": [
+    "PERRUQUES"
+   ],
+   "q": "disguise mirror",
+   "q2": "mirror",
+   "img": []
+  },
+  {
+   "t": "En 1972, au Canada, il s'évade d'une prison de haute sécurité.",
+   "sc": "prison",
+   "y": [
+    "CANADA"
+   ],
+   "cap": "CANADA · 1972",
+   "q": "canada snow forest",
+   "q2": "canada",
+   "img": [
+    "e075812b-eaa4-40ef-9566-31d5733ea478",
+    "b682a2f8-eeac-42ca-b7a7-1e4339eb9b21"
+   ]
+  },
+  {
+   "t": "Deux semaines plus tard, il revient pour tenter de libérer d'autres détenus. Échec.",
+   "sc": "prison",
+   "y": [
+    "ÉCHEC"
+   ],
+   "q": "prison yard fence",
+   "q2": "prison",
+   "img": [
+    "84cc76b2-4b36-49d7-892d-a8bf7f8a0809"
+   ]
+  },
+  {
+   "t": "Arrêté à Paris en 1973, il écrit en prison un livre : L'Instinct de mort.",
+   "sc": "court",
+   "y": [
+    "LIVRE"
+   ],
+   "cap": "PARIS · 1973",
+   "q": "typewriter writing",
+   "q2": "typewriter",
+   "img": [
+    "1df6a1cd-6ac7-4f16-8197-bbb7acd649e6"
+   ]
+  },
+  {
+   "t": "Le 8 mai 1978, il s'évade de la Santé. Une évasion spectaculaire, en plein jour.",
+   "say": "Le huit mai 1978, il s'évade de la Santé. Une évasion spectaculaire, en plein jour.",
+   "sc": "prison",
+   "y": [
+    "SANTÉ"
+   ],
+   "cap": "PARIS · 1978",
+   "q": "prison escape rope",
+   "q2": "prison",
+   "img": [
+    "1206c15b-42e2-4e75-b397-19a09bd3f8de",
+    "fab9674e-4be4-4735-9c20-511e99cc301b"
+   ]
+  },
+  {
+   "t": "Pendant sa cavale, il nargue la police et donne des interviews.",
+   "sc": "newspaper",
+   "p": "MESRINE NARGUE LA POLICE",
+   "y": [
+    "NARGUE"
+   ],
+   "q": "old newspaper printing",
+   "q2": "newspaper",
+   "img": [
+    "bb5b421f-97e0-4573-bc29-3860158f2be2",
+    "6d9c7e5d-7287-488c-aa20-fe996c1ef8ad"
+   ]
+  },
+  {
+   "t": "2 novembre 1979, porte de Clignancourt. Mesrine est au volant, arrêté à un carrefour.",
+   "say": "Deux novembre 1979, porte de Clignancourt. Mérine est au volant, arrêté à un carrefour.",
+   "sc": "car",
+   "y": [
+    "CLIGNANCOURT"
+   ],
+   "cap": "PARIS · 1979",
+   "q": "paris traffic night",
+   "q2": "traffic",
+   "img": [
+    "02214196-c035-41f8-ba41-eede17bfe383",
+    "6f5aa148-95f4-458b-b135-575800920280"
+   ]
+  },
+  {
+   "t": "Un camion bâché se place devant lui. Des policiers ouvrent le feu, sans sommation. Il meurt sur place.",
+   "sc": "car",
+   "y": [
+    "SOMMATION"
+   ],
+   "q": "police lights night",
+   "q2": "police",
+   "img": []
+  },
+  {
+   "t": "Sa famille porte plainte. Aucun policier ne sera poursuivi.",
+   "sc": "court",
+   "y": [
+    "AUCUN"
+   ],
+   "q": "courthouse building",
+   "q2": "court",
+   "img": []
+  },
+  {
+   "t": "Encore aujourd'hui, la question divise : légitime défense… ou exécution ?",
+   "sc": "question",
+   "y": [
+    "EXÉCUTION"
+   ],
+   "q": "scales of justice",
+   "q2": "justice",
+   "img": []
+  },
+  {
+   "t": "Et toi, qu'est-ce que t'en penses ? Dis-le en commentaire. Abonne-toi pour la prochaine histoire.",
+   "sc": "end",
+   "y": [
+    "PENSES"
+   ],
+   "q": "sunset silhouette",
+   "q2": "sunset",
+   "img": []
+  }
+ ],
+ "v": 2
+}

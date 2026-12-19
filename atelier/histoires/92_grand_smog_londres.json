@@ -1,0 +1,132 @@
+{
+ "titre": "Le grand smog de Londres",
+ "accroche": "Un brouillard qui a tué des milliers…",
+ "legende": "5 jours de brouillard qui ont changé l'air qu'on respire 🌫️ #histoirevraie #unevoixunehistoire #londres #pollution #pourtoi",
+ "segments": [
+  {
+   "t": "En 1952, un simple brouillard a plongé Londres dans le noir pendant cinq jours.",
+   "sc": "question",
+   "y": [
+    "BROUILLARD"
+   ],
+   "img": [
+    "eaf8a60d-09fd-4325-acd0-870b9499b508"
+   ]
+  },
+  {
+   "t": "5 décembre 1952. Il fait très froid. Des millions de Londoniens chauffent leur maison au charbon.",
+   "sc": "year",
+   "y": [
+    "CHARBON"
+   ],
+   "p": "1952",
+   "cap": "LONDRES · 1952",
+   "img": [
+    "4946be44-16b2-469b-986d-108a2b1935e7"
+   ]
+  },
+  {
+   "t": "Les usines et les centrales en brûlent aussi.",
+   "sc": "nightcity",
+   "y": [
+    "USINES"
+   ],
+   "img": [
+    "7f45d19f-ab3a-4efb-b3d6-deeedcf2ede7",
+    "92836572-7403-45dd-b687-d98c2f9deae8"
+   ]
+  },
+  {
+   "t": "Mais il n'y a pas un souffle de vent. Un couvercle d'air froid bloque la fumée au sol.",
+   "sc": "question",
+   "y": [
+    "COUVERCLE"
+   ],
+   "img": []
+  },
+  {
+   "t": "Le brouillard devient jaune, presque noir. On ne voit plus ses propres pieds.",
+   "sc": "nightcity",
+   "y": [
+    "JAUNE"
+   ],
+   "img": [
+    "9125e5e7-82de-4df7-b547-1c80ad8d68e5"
+   ]
+  },
+  {
+   "t": "Les bus roulent au pas, guidés par des hommes qui marchent devant avec des torches.",
+   "sc": "car",
+   "y": [
+    "TORCHES"
+   ],
+   "img": [
+    "ce382138-a443-47c5-b2c6-f498ea274cf1"
+   ]
+  },
+  {
+   "t": "Même à l'intérieur, la fumée entre. Un opéra doit s'arrêter : le public ne voit plus la scène.",
+   "sc": "crowd",
+   "y": [
+    "OPÉRA"
+   ],
+   "img": []
+  },
+  {
+   "t": "Et surtout, les gens respirent ce poison. Les hôpitaux se remplissent de malades.",
+   "sc": "court",
+   "y": [
+    "POISON"
+   ],
+   "img": []
+  },
+  {
+   "t": "Le 9 décembre, le vent revient enfin et chasse le smog.",
+   "sc": "sea",
+   "y": [
+    "VENT"
+   ],
+   "img": [
+    "53663e4f-0093-463e-a509-39c1a046aa60"
+   ]
+  },
+  {
+   "t": "À l'époque, on compte environ 4000 morts. Les chercheurs estiment aujourd'hui le bilan à près de 12 000.",
+   "sc": "counter",
+   "y": [
+    "CHERCHEURS"
+   ],
+   "p": "12000|DÉCÈS ESTIMÉS",
+   "img": []
+  },
+  {
+   "t": "En 1956, le Royaume-Uni vote une grande loi sur la qualité de l'air.",
+   "sc": "newspaper",
+   "y": [
+    "LOI"
+   ],
+   "p": "LOI SUR L'AIR PUR",
+   "img": []
+  },
+  {
+   "t": "Les fumées de charbon sont peu à peu chassées des villes.",
+   "sc": "year",
+   "y": [
+    "CHASSÉES"
+   ],
+   "p": "1956",
+   "img": [
+    "4fc808fe-fb84-441a-a0ac-f7d2f25d0152"
+   ]
+  },
+  {
+   "t": "Et dans ta ville, l'air est-il vraiment propre ? Dis-le en commentaire. Abonne-toi pour la prochaine histoire.",
+   "sc": "end",
+   "y": [
+    "AIR"
+   ],
+   "img": []
+  }
+ ],
+ "v": 2
+}

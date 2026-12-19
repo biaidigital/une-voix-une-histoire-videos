@@ -1,0 +1,131 @@
+{
+ "titre": "Les deux pizzas à 10 000 bitcoins",
+ "accroche": "Deux pizzas… à un milliard de dollars…",
+ "legende": "Les pizzas les plus chères de l'histoire 🍕 #histoirevraie #unevoixunehistoire #bitcoin #crypto #pourtoi",
+ "segments": [
+  {
+   "t": "Ce sont sans doute les deux pizzas les plus chères de l'histoire.",
+   "sc": "question",
+   "y": [
+    "PIZZAS"
+   ],
+   "img": [
+    "39dfcf28-242e-41db-9add-429730c9d87c"
+   ]
+  },
+  {
+   "t": "Mai 2010, en Floride. Laszlo Hanyecz est un programmeur passionné par une monnaie toute neuve : le bitcoin.",
+   "sc": "year",
+   "y": [
+    "BITCOIN"
+   ],
+   "p": "2010",
+   "cap": "FLORIDE · 2010",
+   "img": [
+    "69868412-1f5c-423b-9723-b9848013fc81"
+   ]
+  },
+  {
+   "t": "À l'époque, presque personne n'en veut. On en fabrique avec un simple ordinateur, et ça ne vaut quasiment rien.",
+   "sc": "nightcity",
+   "y": [
+    "ORDINATEUR"
+   ],
+   "img": [
+    "785d1b84-3675-42ba-a49d-140632167082"
+   ]
+  },
+  {
+   "t": "Laszlo a une idée : prouver qu'on peut acheter quelque chose de réel avec.",
+   "sc": "question",
+   "y": [
+    "RÉEL"
+   ],
+   "img": []
+  },
+  {
+   "t": "Sur un forum, il propose 10 000 bitcoins à qui lui fera livrer deux grandes pizzas.",
+   "sc": "counter",
+   "y": [
+    "FORUM"
+   ],
+   "p": "10000|BITCOINS",
+   "img": []
+  },
+  {
+   "t": "Pendant plusieurs jours, personne ne répond. Puis un jeune internaute accepte le marché.",
+   "sc": "duo",
+   "y": [
+    "MARCHÉ"
+   ],
+   "img": []
+  },
+  {
+   "t": "Le 22 mai 2010, les pizzas arrivent chez Laszlo. C'est le premier achat connu d'un objet réel en bitcoins.",
+   "sc": "newspaper",
+   "y": [
+    "PREMIER"
+   ],
+   "p": "PREMIER ACHAT EN BITCOIN",
+   "img": [
+    "27daffb8-da08-45a4-9593-1f96ae53e2dd",
+    "7af7a335-fba3-49d4-9052-5597b0b7e878"
+   ]
+  },
+  {
+   "t": "Ce jour-là, ses 10 000 bitcoins valent environ 40 dollars.",
+   "sc": "year",
+   "y": [
+    "40"
+   ],
+   "p": "40 $",
+   "img": []
+  },
+  {
+   "t": "Mais les années passent… et le bitcoin s'envole.",
+   "sc": "nightcity",
+   "y": [
+    "ENVOLE"
+   ],
+   "img": [
+    "1ebad6de-48c2-462f-8880-5d50fac83cd9"
+   ]
+  },
+  {
+   "t": "En 2025, ces mêmes 10 000 bitcoins ont valu plus d'un milliard de dollars.",
+   "sc": "counter",
+   "y": [
+    "MILLIARD"
+   ],
+   "p": "1000000000|DOLLARS",
+   "img": []
+  },
+  {
+   "t": "Laszlo, lui, dit ne pas regretter : il voulait que le bitcoin serve à quelque chose.",
+   "sc": "duo",
+   "y": [
+    "REGRETTER"
+   ],
+   "img": []
+  },
+  {
+   "t": "Aujourd'hui, chaque 22 mai, les fans de crypto fêtent le Bitcoin Pizza Day.",
+   "sc": "crowd",
+   "y": [
+    "PIZZA"
+   ],
+   "img": [
+    "64bbadd9-ebca-4e49-b666-00fbf5a65370"
+   ]
+  },
+  {
+   "t": "Et toi, tu aurais gardé les bitcoins ou mangé les pizzas ? Dis-le en commentaire. Abonne-toi pour la prochaine histoire.",
+   "sc": "end",
+   "y": [
+    "PIZZAS"
+   ],
+   "img": []
+  }
+ ],
+ "v": 2
+}

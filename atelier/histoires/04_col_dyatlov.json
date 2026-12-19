@@ -1,0 +1,192 @@
+{
+ "accroche": "Ils ont découpé leur tente de l'intérieur…",
+ "titre": "Col Dyatlov — neuf randonneurs, une nuit, aucune explication",
+ "legende": "Neuf randonneurs, une nuit, et 60 ans de mystère 🏔️ #histoirevraie #unevoixunehistoire #dyatlov #mystere #enigme",
+ "segments": [
+  {
+   "t": "Neuf randonneurs ont découpé leur tente de l'intérieur. Puis ils sont sortis dans la neige, sans chaussures.",
+   "sc": "mountain",
+   "p": "tente",
+   "y": [
+    "DÉCOUPÉ",
+    "CHAUSSURES"
+   ],
+   "q": "tent snow night",
+   "q2": "snow night",
+   "img": [
+    "ac14c223-674c-4324-89df-9e42ca5e8f0b",
+    "40a0e520-5f1d-4e9a-8acb-796096971b72"
+   ]
+  },
+  {
+   "t": "Janvier 1959, Union soviétique. Un groupe part en expédition dans l'Oural.",
+   "sc": "mountain",
+   "y": [
+    "SOVIÉTIQUE"
+   ],
+   "cap": "OURAL · 1959",
+   "q": "snowy mountains",
+   "q2": "mountains",
+   "img": [
+    "39b1516d-69f1-4deb-b2c3-68275aeb1025",
+    "0f71c0bc-09df-4675-9319-67a7b6cf4897"
+   ]
+  },
+  {
+   "t": "Surtout des étudiants, tous expérimentés, menés par Igor Dyatlov, 23 ans.",
+   "say": "Surtout des étudiants, tous expérimentés, menés par Igor Diatlov, vingt-trois ans.",
+   "sc": "question",
+   "y": [
+    "DYATLOV"
+   ],
+   "q": "hikers snow backpack",
+   "q2": "hiking",
+   "img": []
+  },
+  {
+   "t": "Ils doivent donner des nouvelles vers le 12 février. Rien ne vient.",
+   "say": "Ils doivent donner des nouvelles vers le douze février. Rien ne vient.",
+   "sc": "year",
+   "p": "12 FÉVRIER",
+   "y": [
+    "RIEN"
+   ],
+   "q": "radio static",
+   "q2": "radio",
+   "img": []
+  },
+  {
+   "t": "Fin février, les secours retrouvent la tente, découpée au couteau de l'intérieur.",
+   "sc": "mountain",
+   "p": "tente",
+   "y": [
+    "COUTEAU"
+   ],
+   "q": "snow storm",
+   "q2": "blizzard",
+   "img": [
+    "4a7bb9f3-1972-4821-a54a-e4ce3d9ef278"
+   ]
+  },
+  {
+   "t": "Dedans : les chaussures et les manteaux.",
+   "sc": "mountain",
+   "p": "tente",
+   "y": [
+    "MANTEAUX"
+   ],
+   "q": "winter boots snow",
+   "q2": "snow",
+   "img": []
+  },
+  {
+   "t": "Des traces de pas mènent vers la forêt. Certains étaient en chaussettes.",
+   "sc": "mountain",
+   "y": [
+    "CHAUSSETTES"
+   ],
+   "q": "footprints in snow",
+   "q2": "snow",
+   "img": [
+    "47308047-f423-4578-a835-ad9661be7ff3",
+    "ec0190be-63ea-4b85-a96a-59165317e12e"
+   ]
+  },
+  {
+   "t": "Les premiers corps sont à plus d'un kilomètre. Ils sont morts de froid.",
+   "sc": "counter",
+   "p": "1500|MÈTRES DE LA TENTE",
+   "y": [
+    "FROID"
+   ],
+   "q": "frozen forest",
+   "q2": "winter forest",
+   "img": []
+  },
+  {
+   "t": "Les quatre derniers, retrouvés en mai, ont pour certains des blessures graves, comme après un énorme choc.",
+   "sc": "mountain",
+   "y": [
+    "CHOC"
+   ],
+   "q": "avalanche snow mountain",
+   "q2": "avalanche",
+   "img": [
+    "592ae645-89a0-4a1e-9cd5-b0de5a2208d9",
+    "b986ec8f-0f29-4cee-a7e4-255b020252b3"
+   ]
+  },
+  {
+   "t": "Sur certains vêtements, on mesure même de la radioactivité.",
+   "sc": "question",
+   "y": [
+    "RADIOACTIVITÉ"
+   ],
+   "q": "geiger counter radiation",
+   "q2": "radiation",
+   "img": []
+  },
+  {
+   "t": "L'enquête est close : une force naturelle irrésistible.",
+   "sc": "court",
+   "y": [
+    "IRRÉSISTIBLE"
+   ],
+   "cap": "1959",
+   "q": "old documents archive",
+   "q2": "documents",
+   "img": []
+  },
+  {
+   "t": "Pendant 60 ans, tout y passe : armée, ovnis, yéti…",
+   "say": "Pendant soixante ans, tout y passe : armée, ovnis, yéti…",
+   "sc": "newspaper",
+   "p": "LE MYSTÈRE DU COL DYATLOV",
+   "y": [
+    "OVNIS"
+   ],
+   "q": "ufo night sky",
+   "q2": "night sky",
+   "img": []
+  },
+  {
+   "t": "En 2020, la Russie conclut à une avalanche. Une étude de 2021 juge ça possible. Beaucoup restent sceptiques.",
+   "sc": "year",
+   "p": "2020",
+   "y": [
+    "AVALANCHE"
+   ],
+   "q": "snow avalanche slope",
+   "q2": "snow mountain",
+   "img": [
+    "ef1d1b3f-6351-452e-bdac-ffdd7e42cec6",
+    "65588503-f170-4518-bdbe-e53d9a595c7a"
+   ]
+  },
+  {
+   "t": "Et le dixième membre, Youri Youdine ? Malade, il avait fait demi-tour. Le seul survivant.",
+   "say": "Et le dixième membre, Youri Ioudine ? Malade, il avait fait demi-tour. Le seul survivant.",
+   "sc": "question",
+   "y": [
+    "SURVIVANT"
+   ],
+   "q": "lone hiker walking away",
+   "q2": "hiker",
+   "img": [
+    "ec471937-21c3-43d3-ba4c-f55130f76343",
+    "a566dda2-61f8-46fd-9a7a-60c2211b6e72"
+   ]
+  },
+  {
+   "t": "Avalanche ou autre chose ? Dis-le en commentaire. Abonne-toi pour la prochaine histoire.",
+   "sc": "end",
+   "y": [
+    "AVALANCHE"
+   ],
+   "q": "snowy mountains sunset",
+   "q2": "mountains sunset",
+   "img": []
+  }
+ ],
+ "v": 2
+}

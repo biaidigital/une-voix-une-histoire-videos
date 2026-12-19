@@ -1,0 +1,189 @@
+{
+ "accroche": "27 ans en prison… puis président.",
+ "titre": "Nelson Mandela — 27 ans de prison, puis président",
+ "legende": "Entré en prison à 44 ans, élu président à 75 🇿🇦 #histoirevraie #unevoixunehistoire #mandela #apartheid #pourtoi",
+ "segments": [
+  {
+   "t": "Entré en prison à 44 ans, sorti à 71 ans. Et quatre ans plus tard, président.",
+   "say": "Entré en prison à quarante-quatre ans, sorti à soixante et onze ans. Et quatre ans plus tard, président.",
+   "sc": "question",
+   "y": [
+    "PRÉSIDENT"
+   ],
+   "q": "prison cell bars",
+   "q2": "prison",
+   "img": [
+    "899bbf27-4d6e-4234-9f57-afcbb9711435",
+    "d1b96c3e-8f66-460b-b589-6cb2e88f62fa"
+   ]
+  },
+  {
+   "t": "Afrique du Sud. L'apartheid sépare les Noirs et les Blancs partout.",
+   "sc": "court",
+   "y": [
+    "L'APARTHEID"
+   ],
+   "cap": "AFRIQUE DU SUD",
+   "q": "south africa city",
+   "q2": "johannesburg",
+   "img": [
+    "2ceca1eb-60dd-495e-b6b6-7c253b951aa9",
+    "36470f07-856a-40f4-b278-4e7098ba4f42"
+   ]
+  },
+  {
+   "t": "Nelson Mandela est avocat. Il combat ce système, d'abord sans violence, puis par les armes.",
+   "sc": "nightcity",
+   "y": [
+    "AVOCAT"
+   ],
+   "q": "law books",
+   "q2": "books",
+   "img": [
+    "1376bbf6-c2d5-4a1d-944a-9c72e5f010a0"
+   ]
+  },
+  {
+   "t": "En 1964, au procès de Rivonia, il risque la peine de mort. Il est condamné à la prison à vie.",
+   "sc": "court",
+   "y": [
+    "VIE"
+   ],
+   "cap": "PRETORIA · 1964",
+   "q": "courtroom gavel",
+   "q2": "court",
+   "img": [
+    "dc08be21-1844-4229-a5a6-f8b126016037"
+   ]
+  },
+  {
+   "t": "Direction Robben Island. Il y passe 18 ans, dans une cellule minuscule.",
+   "say": "Direction Robène Aïlande. Il y passe dix-huit ans, dans une minuscule cellule.",
+   "sc": "prison",
+   "y": [
+    "CELLULE"
+   ],
+   "q": "island ocean waves",
+   "q2": "island",
+   "img": [
+    "9b065986-79f8-452a-ba72-841d0610f32a",
+    "9991cbb5-504c-4270-a8f6-3bb0ea59f4c2"
+   ]
+  },
+  {
+   "t": "Il casse des pierres dans une carrière de chaux. La lumière lui abîme les yeux.",
+   "sc": "mountain",
+   "y": [
+    "YEUX"
+   ],
+   "q": "stone quarry",
+   "q2": "quarry",
+   "img": [
+    "443e95ee-43d3-4a78-80aa-3ec2ee91e425",
+    "47aa2020-b4af-4e5b-b684-529a833a0c4d"
+   ]
+  },
+  {
+   "t": "Son numéro de prisonnier : 466/64.",
+   "say": "Son numéro de prisonnier : quatre cent soixante-six, soixante-quatre.",
+   "sc": "counter",
+   "p": "46664|NUMÉRO DE PRISONNIER",
+   "y": [
+    "NUMÉRO"
+   ],
+   "q": "prison door",
+   "q2": "prison",
+   "img": []
+  },
+  {
+   "t": "Partout dans le monde, on réclame sa libération.",
+   "sc": "crowd",
+   "y": [
+    "LIBÉRATION"
+   ],
+   "q": "protest crowd",
+   "q2": "protest",
+   "img": [
+    "3904ba4f-12ff-4f10-b1c8-af4ba7f0746d"
+   ]
+  },
+  {
+   "t": "Le 11 février 1990, après 27 ans, il sort enfin.",
+   "say": "Le onze février 1990, après vingt-sept ans, il sort enfin.",
+   "sc": "year",
+   "p": "27 ANS",
+   "y": [
+    "ENFIN"
+   ],
+   "cap": "11 FÉVRIER 1990",
+   "q": "prison gate opening",
+   "q2": "gate",
+   "img": [
+    "138cd015-d327-4f39-a9be-72cdf5aac0d2",
+    "c8da7b05-358d-4181-b537-c68e83cce259"
+   ]
+  },
+  {
+   "t": "Il aurait pu appeler à la vengeance. Il choisit la réconciliation.",
+   "sc": "duo",
+   "y": [
+    "RÉCONCILIATION"
+   ],
+   "q": "hands shaking",
+   "q2": "handshake",
+   "img": [
+    "c4ce5376-7ae1-4ba6-8671-103553a9c923"
+   ]
+  },
+  {
+   "t": "En 1993, il partage le prix Nobel de la paix avec le président Frederik de Klerk.",
+   "say": "En 1993, il partage le prix Nobel de la paix avec le président Frédérik de Klerk.",
+   "sc": "newspaper",
+   "p": "MANDELA PRIX NOBEL DE LA PAIX",
+   "y": [
+    "NOBEL"
+   ],
+   "q": "golden medal",
+   "q2": "medal",
+   "img": [
+    "7f559387-843b-4b48-b5e6-b63398069207"
+   ]
+  },
+  {
+   "t": "En 1994, lors des premières élections ouvertes à tous, il est élu président.",
+   "sc": "year",
+   "p": "1994",
+   "y": [
+    "ÉLU"
+   ],
+   "q": "voting queue",
+   "q2": "election",
+   "img": [
+    "65e20b5d-c0f9-41e1-ae5c-51cc9afbf152",
+    "e067b515-39e3-467c-b2a8-2b02ccab8b65"
+   ]
+  },
+  {
+   "t": "Le twist ? Jusqu'en 2008, il était encore sur une liste de surveillance antiterroriste américaine.",
+   "sc": "airport",
+   "p": "WASHINGTON|SURVEILLANCE|2008",
+   "y": [
+    "2008"
+   ],
+   "q": "surveillance camera",
+   "q2": "camera",
+   "img": []
+  },
+  {
+   "t": "Toi, à sa place, tu aurais pardonné ? Dis-le en commentaire. Abonne-toi pour la prochaine histoire.",
+   "sc": "end",
+   "y": [
+    "PARDONNÉ"
+   ],
+   "q": "sunset silhouette",
+   "q2": "sunset",
+   "img": []
+  }
+ ],
+ "v": 2
+}

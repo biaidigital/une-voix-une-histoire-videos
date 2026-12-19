@@ -1,0 +1,116 @@
+{
+ "titre": "George Weah — du Ballon d'or à la présidence",
+ "accroche": "Ballon d'or… puis président…",
+ "legende": "Du bidonville au Ballon d'or, puis à la présidence 🇱🇷 #histoirevraie #unevoixunehistoire #georgeweah #liberia #pourtoi",
+ "segments": [
+  {
+   "t": "Il a gagné le Ballon d'or. Puis il est devenu président de son pays.",
+   "sc": "question",
+   "y": [
+    "PRÉSIDENT"
+   ],
+   "img": []
+  },
+  {
+   "t": "George Weah naît en 1966 dans un quartier pauvre de Monrovia, au Liberia.",
+   "sc": "dakar",
+   "y": [
+    "MONROVIA"
+   ],
+   "cap": "LIBERIA · 1966",
+   "img": [
+    "fa6a4769-96d2-4b48-ab44-974298d90b84"
+   ]
+  },
+  {
+   "t": "En 1988, Arsène Wenger le repère et le fait venir à Monaco.",
+   "sc": "duo",
+   "y": [
+    "MONACO"
+   ],
+   "img": []
+  },
+  {
+   "t": "Puis le Paris Saint-Germain, et en 1995 l'AC Milan.",
+   "sc": "city",
+   "y": [
+    "MILAN"
+   ],
+   "img": []
+  },
+  {
+   "t": "Cette année-là, il remporte le Ballon d'or. C'est le premier, et toujours le seul, joueur africain à l'avoir gagné.",
+   "sc": "year",
+   "p": "1995",
+   "y": [
+    "SEUL"
+   ],
+   "cap": "BALLON D'OR · 1995",
+   "img": []
+  },
+  {
+   "t": "Pendant ce temps, son pays est ravagé par la guerre civile.",
+   "sc": "newspaper",
+   "p": "GUERRE CIVILE AU LIBERIA",
+   "y": [
+    "GUERRE"
+   ],
+   "img": []
+  },
+  {
+   "t": "Après sa carrière, il se lance en politique. En 2005, il perd l'élection présidentielle.",
+   "sc": "court",
+   "y": [
+    "PERD"
+   ],
+   "img": []
+  },
+  {
+   "t": "Beaucoup le croient fini. Il reprend même des études.",
+   "sc": "question",
+   "y": [
+    "ÉTUDES"
+   ],
+   "img": []
+  },
+  {
+   "t": "Fin 2017, il gagne enfin. L'ancien footballeur devient président du Liberia.",
+   "sc": "year",
+   "p": "2017",
+   "y": [
+    "PRÉSIDENT"
+   ],
+   "img": [
+    "4122e92b-6128-44e3-a1e5-79fc62346069"
+   ]
+  },
+  {
+   "t": "Six ans plus tard, il perd l'élection suivante, et reconnaît sa défaite.",
+   "sc": "counter",
+   "p": "6|ANS AU POUVOIR",
+   "y": [
+    "DÉFAITE"
+   ],
+   "img": [
+    "e580c331-73cf-484f-8598-85b883901d85"
+   ]
+  },
+  {
+   "t": "Et son fils Timothy joue aujourd'hui pour l'équipe des États-Unis.",
+   "sc": "crowd",
+   "y": [
+    "TIMOTHY"
+   ],
+   "img": []
+  },
+  {
+   "t": "Un footballeur peut-il faire un bon président ? Dis-le en commentaire. Abonne-toi pour la prochaine histoire.",
+   "sc": "end",
+   "y": [
+    "FOOTBALLEUR"
+   ],
+   "img": []
+  }
+ ],
+ "v": 2
+}

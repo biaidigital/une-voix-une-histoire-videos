@@ -1,0 +1,171 @@
+{
+ "accroche": "Le Sénégal a battu les champions du monde.",
+ "titre": "Sénégal 1 – France 0 : le choc du Mondial 2002",
+ "legende": "Le jour où les Lions ont fait tomber les champions du monde 🇸🇳⚽ #histoirevraie #unevoixunehistoire #senegal #papabouba #mondial2002",
+ "segments": [
+  {
+   "t": "Pour sa toute première Coupe du monde, le Sénégal a battu les champions du monde en titre.",
+   "sc": "question",
+   "y": [
+    "PREMIÈRE"
+   ],
+   "q": "football stadium crowd",
+   "q2": "stadium",
+   "img": [
+    "53a84ab8-afba-4ece-ab93-5aded0799ae6"
+   ]
+  },
+  {
+   "t": "31 mai 2002, Séoul, en Corée du Sud. Match d'ouverture du Mondial.",
+   "say": "Trente-et-un mai 2002, Séoul, en Corée du Sud. Match d'ouverture du Mondial.",
+   "sc": "crowd",
+   "y": [
+    "MONDIAL"
+   ],
+   "cap": "SÉOUL · 2002",
+   "q": "seoul city",
+   "q2": "city",
+   "img": [
+    "53e627b2-acfc-4ba7-b7b3-9364570fbb27"
+   ]
+  },
+  {
+   "t": "En face : la France. Championne du monde 1998, championne d'Europe 2000.",
+   "sc": "duo",
+   "y": [
+    "FRANCE"
+   ],
+   "q": "football players tunnel",
+   "q2": "football",
+   "img": []
+  },
+  {
+   "t": "Zidane est blessé. Mais il reste Henry, Trezeguet, Thuram, Desailly…",
+   "say": "Zidane est blessé. Mais il reste Henri, Trézéguet, Thuram, Desailly…",
+   "sc": "duo",
+   "y": [
+    "BLESSÉ"
+   ],
+   "q": "football training",
+   "q2": "football",
+   "img": [
+    "7df8e8cf-33c5-4171-8bf1-cdd8e7e0238b"
+   ]
+  },
+  {
+   "t": "Ironie : beaucoup de Sénégalais jouent dans le championnat de France. Et leur entraîneur, Bruno Metsu, est français.",
+   "say": "Ironie : beaucoup de Sénégalais jouent dans le championnat de France. Et leur entraîneur, Bruno Métsu, est français.",
+   "sc": "dakar",
+   "y": [
+    "FRANÇAIS"
+   ],
+   "q": "dakar street",
+   "q2": "africa city",
+   "img": [
+    "2184932b-6799-421d-bd7e-1eb84b6ae686"
+   ]
+  },
+  {
+   "t": "Trentième minute. El Hadji Diouf déborde à gauche et centre…",
+   "say": "Trentième minute. El Hadji Diouf déborde à gauche et centre…",
+   "sc": "crowd",
+   "y": [
+    "DIOUF"
+   ],
+   "q": "football dribbling",
+   "q2": "football",
+   "img": [
+    "5d74f965-5c96-4a73-81ac-9c7e8f9ca25c",
+    "a0040f36-fe96-49a8-b3b1-21dc3ab83ff6"
+   ]
+  },
+  {
+   "t": "Papa Bouba Diop, au sol, pousse le ballon dans le filet. 1 à 0 pour le Sénégal !",
+   "say": "Papa Bouba Diop, au sol, pousse le ballon dans le filet. Un à zéro pour le Sénégal !",
+   "sc": "counter",
+   "p": "1|BUT DE PAPA BOUBA DIOP",
+   "y": [
+    "DIOP"
+   ],
+   "q": "football goal net",
+   "q2": "goal",
+   "img": [
+    "956cf4c0-e2ad-4303-a928-5b88fd124b5e"
+   ]
+  },
+  {
+   "t": "Il court au poteau de corner, pose son maillot par terre, et ses coéquipiers dansent autour.",
+   "sc": "crowd",
+   "y": [
+    "DANSENT"
+   ],
+   "q": "football celebration",
+   "q2": "celebration",
+   "img": [
+    "680a5845-5042-4f39-a0fe-4eb708abae47",
+    "ec9e018c-473e-4d0e-9e55-cf2ee6525fba"
+   ]
+  },
+  {
+   "t": "Le score ne bouge plus. Au Sénégal, la foule envahit les rues.",
+   "sc": "dakar",
+   "y": [
+    "RUES"
+   ],
+   "q": "street celebration crowd",
+   "q2": "celebration",
+   "img": [
+    "ec5da29d-1f4e-49ed-b81d-3e2e2b4ce0e0",
+    "c5033fb8-ea9d-4bb5-ad4c-f4ac81cd4601"
+   ]
+  },
+  {
+   "t": "Et la suite est folle : la France est éliminée dès le premier tour, sans marquer un seul but.",
+   "sc": "newspaper",
+   "p": "LA FRANCE ÉLIMINÉE",
+   "y": [
+    "BUT"
+   ],
+   "q": "old newspaper printing",
+   "q2": "newspaper",
+   "img": []
+  },
+  {
+   "t": "Le Sénégal, lui, ira jusqu'en quarts de finale.",
+   "sc": "year",
+   "p": "2002",
+   "y": [
+    "QUARTS"
+   ],
+   "q": "stadium lights night",
+   "q2": "stadium",
+   "img": []
+  },
+  {
+   "t": "Papa Bouba Diop est mort en 2020, à 42 ans. Mais au Sénégal, ce but, personne ne l'a oublié.",
+   "say": "Papa Bouba Diop est mort en 2020, à quarante-deux ans. Mais au Sénégal, ce but, personne ne l'a oublié.",
+   "sc": "dakar",
+   "y": [
+    "OUBLIÉ"
+   ],
+   "q": "football field sunset",
+   "q2": "football",
+   "img": [
+    "956cf4c0-e2ad-4303-a928-5b88fd124b5e",
+    "25a0f99d-2fbf-4f99-82b2-46faba024ce4",
+    "d0322de2-47ac-42b0-a36e-7b8465e70e68"
+   ]
+  },
+  {
+   "t": "Tu te souviens de ce match ? Tu étais où ? Dis-le en commentaire. Abonne-toi pour la prochaine histoire.",
+   "sc": "end",
+   "y": [
+    "SOUVIENS"
+   ],
+   "q": "sunset silhouette",
+   "q2": "sunset",
+   "img": []
+  }
+ ],
+ "v": 2
+}

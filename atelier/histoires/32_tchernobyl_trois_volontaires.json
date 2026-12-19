@@ -1,0 +1,138 @@
+{
+ "titre": "Tchernobyl — les trois hommes qui ont plongé",
+ "accroche": "Ils sont descendus sous Tchernobyl…",
+ "legende": "La vraie fin de leur histoire n'est pas celle qu'on raconte ☢️ #histoirevraie #unevoixunehistoire #tchernobyl #heros #pourtoi",
+ "segments": [
+  {
+   "t": "Trois hommes sont descendus dans l'eau radioactive de Tchernobyl. On a longtemps raconté qu'ils en étaient morts.",
+   "sc": "question",
+   "y": [
+    "MORTS"
+   ],
+   "img": [
+    "d57d95dd-ae71-4d7a-8e14-d98342612ea3",
+    "d124b15b-576d-43bf-aef3-b84d8e1d53ea"
+   ]
+  },
+  {
+   "t": "26 avril 1986. Le réacteur numéro 4 de la centrale de Tchernobyl explose, en Ukraine soviétique.",
+   "say": "Le 26 avril 1986. Le réacteur numéro quatre de la centrale de Tchernobyl explose, en Ukraine soviétique.",
+   "sc": "year",
+   "p": "1986",
+   "y": [
+    "EXPLOSE"
+   ],
+   "cap": "UKRAINE · 1986",
+   "img": [
+    "4759cf76-9e0f-4bd4-880d-2718fdaeb2b6",
+    "b0a01d58-5465-4b7c-8dc0-469283b4d0ee"
+   ]
+  },
+  {
+   "t": "Sous le réacteur, il y a des bassins d'eau. Si le cœur en fusion les atteint, on craint une explosion de vapeur.",
+   "sc": "newspaper",
+   "p": "RISQUE DE NOUVELLE EXPLOSION",
+   "y": [
+    "VAPEUR"
+   ],
+   "img": [
+    "3a8801cc-caa0-4d30-9acb-3ab8a746e692",
+    "0afe1b57-e5e9-441a-beca-023d26277d6a"
+   ]
+  },
+  {
+   "t": "Il faut ouvrir des vannes, dans les sous-sols inondés.",
+   "sc": "duo",
+   "y": [
+    "VANNES"
+   ],
+   "img": [
+    "f45974f8-3dde-483e-953b-81b65dc150c2"
+   ]
+  },
+  {
+   "t": "Trois employés y vont : Alexeï Ananenko, Valeri Bespalov et Boris Baranov.",
+   "say": "Trois employés y vont : Alexeï Ananienko, Valéri Bespalov et Boris Baranov.",
+   "sc": "counter",
+   "p": "3|HOMMES",
+   "y": [
+    "EMPLOYÉS"
+   ],
+   "img": []
+  },
+  {
+   "t": "Ils avancent dans l'eau, dans le noir, avec des lampes torches.",
+   "sc": "question",
+   "y": [
+    "NOIR"
+   ],
+   "img": []
+  },
+  {
+   "t": "Ils trouvent les vannes… et les ouvrent.",
+   "sc": "duo",
+   "y": [
+    "OUVRENT"
+   ],
+   "img": []
+  },
+  {
+   "t": "Grâce à eux, les bassins peuvent être vidés.",
+   "sc": "court",
+   "y": [
+    "VIDÉS"
+   ],
+   "img": []
+  },
+  {
+   "t": "Pendant des décennies, une légende circule : les trois hommes seraient morts des radiations peu après.",
+   "sc": "newspaper",
+   "p": "LES TROIS HÉROS SONT MORTS",
+   "y": [
+    "LÉGENDE"
+   ],
+   "img": [
+    "d5256326-ad13-4ea9-a710-1110e93204d1",
+    "e7e8f80b-0b8d-42a7-83f2-27cf8863c9e0"
+   ]
+  },
+  {
+   "t": "C'est faux. Tous les trois ont survécu à la mission.",
+   "sc": "question",
+   "y": [
+    "FAUX"
+   ],
+   "img": []
+  },
+  {
+   "t": "Boris Baranov est mort en 2005. Les deux autres étaient encore en vie plus de trente ans après.",
+   "sc": "year",
+   "p": "2005",
+   "y": [
+    "VIE"
+   ],
+   "img": []
+  },
+  {
+   "t": "En 2018, l'Ukraine les décore enfin, tous les trois, pour leur courage.",
+   "sc": "court",
+   "y": [
+    "COURAGE"
+   ],
+   "cap": "UKRAINE · 2018",
+   "img": [
+    "108c58f0-680e-4227-a28a-8c95641dd0fe",
+    "7e6ddb70-84e6-4f7c-8c0c-7e7182b3e6e4"
+   ]
+  },
+  {
+   "t": "Tu connaissais la vraie fin ? Dis-le en commentaire. Abonne-toi pour la prochaine histoire.",
+   "sc": "end",
+   "y": [
+    "VRAIE"
+   ],
+   "img": []
+  }
+ ],
+ "v": 2
+}

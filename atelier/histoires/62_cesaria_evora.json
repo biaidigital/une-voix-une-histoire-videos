@@ -1,0 +1,118 @@
+{
+ "titre": "Cesária Évora — la diva aux pieds nus",
+ "accroche": "Célèbre à 50 ans… pieds nus…",
+ "legende": "Star mondiale à 50 ans, toujours pieds nus 🎶 #histoirevraie #unevoixunehistoire #cesariaevora #capvert #pourtoi",
+ "segments": [
+  {
+   "t": "Elle est devenue une star mondiale à presque 50 ans. Et elle chantait pieds nus.",
+   "sc": "question",
+   "y": [
+    "PIEDS"
+   ],
+   "img": []
+  },
+  {
+   "t": "Cesária Évora naît en 1941 à Mindelo, une ville portuaire du Cap-Vert.",
+   "sc": "dakar",
+   "y": [
+    "MINDELO"
+   ],
+   "cap": "MINDELO · 1941",
+   "img": [
+    "5e6d1d62-7b50-4387-b567-ce51dffb5461",
+    "9759a8b8-8e29-4a78-bfa2-6fdb13c74d83",
+    "d844a38e-5a50-49bc-805f-6760d47dcd78"
+   ]
+  },
+  {
+   "t": "Adolescente, elle chante la morna, la musique mélancolique de son archipel, dans les bars du port.",
+   "sc": "band",
+   "y": [
+    "MORNA"
+   ],
+   "img": []
+  },
+  {
+   "t": "Mais chanter ne paie pas. Pendant une dizaine d'années, elle arrête presque complètement.",
+   "sc": "question",
+   "y": [
+    "ARRÊTE"
+   ],
+   "img": []
+  },
+  {
+   "t": "Elle a plus de 45 ans quand un producteur l'invite à enregistrer à Paris.",
+   "sc": "city",
+   "y": [
+    "PARIS"
+   ],
+   "img": []
+  },
+  {
+   "t": "En 1988 sort son premier album en France. Son titre : La Diva aux pieds nus.",
+   "sc": "vinyl",
+   "p": "LA DIVA AUX PIEDS NUS|1988",
+   "y": [
+    "DIVA"
+   ],
+   "img": []
+  },
+  {
+   "t": "Pieds nus, parce qu'elle monte sur scène comme les femmes pauvres de son pays, par solidarité.",
+   "sc": "band",
+   "y": [
+    "SOLIDARITÉ"
+   ],
+   "img": [
+    "ec6d926e-a49d-4e23-a952-8b50c3f694bc"
+   ]
+  },
+  {
+   "t": "Au début des années 1990, le succès explose. Elle remplit les salles du monde entier.",
+   "sc": "crowd",
+   "y": [
+    "EXPLOSE"
+   ],
+   "img": [
+    "ddceecf4-5d80-4fef-942e-21699d785ade"
+   ]
+  },
+  {
+   "t": "En 2004, elle remporte un Grammy Award.",
+   "sc": "year",
+   "p": "2004",
+   "y": [
+    "GRAMMY"
+   ],
+   "img": []
+  },
+  {
+   "t": "Elle meurt en 2011 dans sa ville de Mindelo. Le Cap-Vert décrète un deuil national.",
+   "sc": "village",
+   "y": [
+    "DEUIL"
+   ],
+   "img": [
+    "55004be8-7d56-4fa5-8e95-0ff668c63261"
+   ]
+  },
+  {
+   "t": "Aujourd'hui, l'aéroport de son île porte son nom.",
+   "sc": "airport",
+   "p": "SÃO VICENTE|CESÁRIA ÉVORA|ARRIVÉES",
+   "y": [
+    "AÉROPORT"
+   ],
+   "img": []
+  },
+  {
+   "t": "Il n'est jamais trop tard pour réussir ? Dis-le en commentaire. Abonne-toi pour la prochaine histoire.",
+   "sc": "end",
+   "y": [
+    "TARD"
+   ],
+   "img": []
+  }
+ ],
+ "v": 2
+}

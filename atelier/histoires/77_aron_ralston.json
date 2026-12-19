@@ -1,0 +1,140 @@
+{
+ "titre": "Aron Ralston — 127 heures coincé dans un canyon",
+ "accroche": "Personne ne savait où il était…",
+ "legende": "Une seule erreur : il n'avait prévenu personne 🏜️ #histoirevraie #unevoixunehistoire #aronralston #127heures #pourtoi",
+ "segments": [
+  {
+   "t": "Il a passé plus de cinq jours coincé au fond d'un canyon. Et personne ne savait où il était.",
+   "sc": "question",
+   "y": [
+    "PERSONNE"
+   ],
+   "img": [
+    "63675b61-0d88-4ece-b993-ca31b9d24810"
+   ]
+  },
+  {
+   "t": "Avril 2003, dans l'Utah. Aron Ralston, 27 ans, part seul en randonnée dans le Blue John Canyon.",
+   "sc": "year",
+   "p": "2003",
+   "y": [
+    "SEUL"
+   ],
+   "cap": "UTAH · 2003",
+   "img": [
+    "dd17881c-8831-4bac-b933-73475a30cbc3"
+   ]
+  },
+  {
+   "t": "Erreur fatale : il n'a dit à personne où il allait.",
+   "sc": "duo",
+   "y": [
+    "PERSONNE"
+   ],
+   "img": [
+    "9385d0f0-9f6a-4926-94a7-1af19a7f0e7c"
+   ]
+  },
+  {
+   "t": "Dans un passage étroit, un énorme rocher bascule et lui bloque le bras droit contre la paroi.",
+   "sc": "mountain",
+   "y": [
+    "ROCHER"
+   ],
+   "img": [
+    "411c20f7-0147-406b-b597-91e3919675e7"
+   ]
+  },
+  {
+   "t": "Il tente de bouger la pierre. Rien à faire.",
+   "sc": "question",
+   "y": [
+    "RIEN"
+   ],
+   "img": [
+    "c3f05ead-e875-4e94-90ce-a6523567cdc0"
+   ]
+  },
+  {
+   "t": "Il n'a presque plus d'eau. Les jours passent, et les nuits glaciales aussi.",
+   "sc": "counter",
+   "p": "127|HEURES COINCÉ",
+   "y": [
+    "EAU"
+   ],
+   "img": []
+  },
+  {
+   "t": "Persuadé qu'il va mourir, il enregistre des messages d'adieu pour sa famille avec sa caméra.",
+   "sc": "studio",
+   "y": [
+    "ADIEU"
+   ],
+   "img": [
+    "501b208c-5a3d-4943-8036-465e40532c82"
+   ]
+  },
+  {
+   "t": "Au sixième jour, il prend une décision terrible : se libérer en sacrifiant son bras.",
+   "sc": "duo",
+   "y": [
+    "SACRIFIANT"
+   ],
+   "img": [
+    "ce80cb6d-025e-4d37-a3c1-e7527e119c72"
+   ]
+  },
+  {
+   "t": "Libre, mais épuisé, il descend une paroi en rappel, puis marche des kilomètres sous le soleil.",
+   "sc": "mountain",
+   "y": [
+    "RAPPEL"
+   ],
+   "img": [
+    "4e0c20b4-5cc0-4dca-9d6c-283130f9a54a"
+   ]
+  },
+  {
+   "t": "Là, il croise une famille de randonneurs venus des Pays-Bas. Ils donnent l'alerte.",
+   "sc": "duo",
+   "y": [
+    "ALERTE"
+   ],
+   "img": [
+    "85dfa9c7-0a96-457d-8fcd-ef870815a226",
+    "50619c85-8708-43f2-8643-6c14ac0989eb"
+   ]
+  },
+  {
+   "t": "Un hélicoptère le récupère. Il est sauvé.",
+   "sc": "airport",
+   "p": "UTAH|SECOURS|SAUVÉ",
+   "y": [
+    "SAUVÉ"
+   ],
+   "img": [
+    "760f57df-6834-4706-910b-3c7b3b839bc1"
+   ]
+  },
+  {
+   "t": "Son histoire devient un film en 2010 : 127 heures. Et Aron, lui, a continué la montagne.",
+   "sc": "vinyl",
+   "p": "127 HEURES|2010",
+   "y": [
+    "FILM"
+   ],
+   "img": [
+    "63e33c0b-819d-4c09-b2e1-a27470579f32"
+   ]
+  },
+  {
+   "t": "Toi, tu préviens toujours quelqu'un avant de partir ? Dis-le en commentaire. Abonne-toi pour la prochaine histoire.",
+   "sc": "end",
+   "y": [
+    "PRÉVIENS"
+   ],
+   "img": []
+  }
+ ],
+ "v": 2
+}

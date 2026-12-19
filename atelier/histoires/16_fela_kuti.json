@@ -1,0 +1,182 @@
+{
+ "accroche": "Il a déclaré sa maison indépendante…",
+ "titre": "Fela Kuti — la République de Kalakuta",
+ "legende": "Une maison devenue pays… jusqu'à l'arrivée de l'armée 🇳🇬 #histoirevraie #unevoixunehistoire #felakuti #afrobeat #pourtoi",
+ "segments": [
+  {
+   "t": "Un musicien a déclaré sa maison pays indépendant. Et l'armée est venue.",
+   "sc": "question",
+   "y": [
+    "INDÉPENDANT"
+   ],
+   "q": "soldiers marching",
+   "q2": "soldiers",
+   "img": []
+  },
+  {
+   "t": "Fela Kuti naît en 1938 au Nigeria, dans une famille de militants.",
+   "say": "Féla Kouti naît en 1938 au Nigéria, dans une famille de militants.",
+   "sc": "village",
+   "y": [
+    "MILITANTS"
+   ],
+   "cap": "NIGERIA · 1938",
+   "q": "nigeria city",
+   "q2": "africa city",
+   "img": [
+    "e72b3ad9-4020-4a04-9afa-411f9c38d728",
+    "51fd5ac7-28de-48da-aa70-681db59d47e9",
+    "035c7633-a443-44ba-9c7c-1e469e9ee03f"
+   ]
+  },
+  {
+   "t": "Sa mère, Funmilayo, se bat pour les droits des femmes. Elle a même fait plier un roi local.",
+   "say": "Sa mère, Founmilayo, se bat pour les droits des femmes. Elle a même fait plier un roi local.",
+   "sc": "village",
+   "y": [
+    "FEMMES"
+   ],
+   "q": "african women crowd",
+   "q2": "women",
+   "img": [
+    "f8277275-de29-4fa9-877d-8f1222038ed7",
+    "b3f3197d-ab7b-4ae8-baae-4b0841023383"
+   ]
+  },
+  {
+   "t": "Fela étudie la musique à Londres. Puis, avec son batteur Tony Allen, il crée un son : afrobeat.",
+   "say": "Féla étudie la musique à Londres. Puis, avec son batteur Toni Allène, il crée un son : afrobit.",
+   "sc": "band",
+   "y": [
+    "AFROBEAT"
+   ],
+   "q": "drummer playing drums",
+   "q2": "drums",
+   "img": [
+    "ab29ed51-9991-49b3-95bf-df2ae8768e44",
+    "4946be44-16b2-469b-986d-108a2b1935e7"
+   ]
+  },
+  {
+   "t": "Des morceaux de plus de dix minutes, qui attaquent le pouvoir militaire.",
+   "sc": "crowd",
+   "y": [
+    "POUVOIR"
+   ],
+   "q": "saxophone player",
+   "q2": "saxophone",
+   "img": [
+    "810fab0b-661b-4fbe-ab05-2ece5c421956"
+   ]
+  },
+  {
+   "t": "À Lagos, sa maison devient une communauté. Il l'appelle la République de Kalakuta, et la déclare indépendante du Nigeria.",
+   "say": "À Lagos, sa maison devient une communauté. Il l'appelle la République de Kalakouta, et la déclare indépendante du Nigéria.",
+   "sc": "nightcity",
+   "y": [
+    "KALAKUTA"
+   ],
+   "cap": "LAGOS",
+   "q": "lagos street",
+   "q2": "africa street",
+   "img": [
+    "c066621b-666d-4b49-aac0-6469bf96d0b1",
+    "d2a35510-8baf-4551-98de-99825dc3b71e"
+   ]
+  },
+  {
+   "t": "En 1976, il sort Zombie, un album qui se moque des soldats.",
+   "say": "En 1976, il sort Zombi, un album qui se moque des soldats.",
+   "sc": "vinyl",
+   "p": "ZOMBIE|1976",
+   "y": [
+    "SOLDATS"
+   ],
+   "q": "old vinyl record spinning",
+   "q2": "vinyl",
+   "img": []
+  },
+  {
+   "t": "Le 18 février 1977, environ mille soldats encerclent Kalakuta.",
+   "say": "Le dix-huit février 1977, environ mille soldats encerclent Kalakouta.",
+   "sc": "year",
+   "p": "1977",
+   "y": [
+    "MILLE"
+   ],
+   "q": "army trucks",
+   "q2": "army",
+   "img": []
+  },
+  {
+   "t": "Fela est battu. La maison brûle. Sa mère est grièvement blessée.",
+   "say": "Féla est battu. La maison brûle. Sa mère est grièvement blessée.",
+   "sc": "newspaper",
+   "p": "KALAKUTA RÉDUITE EN CENDRES",
+   "y": [
+    "BRÛLE"
+   ],
+   "q": "house fire night",
+   "q2": "fire",
+   "img": []
+  },
+  {
+   "t": "Elle ne s'en remettra pas : elle meurt l'année suivante.",
+   "sc": "museum",
+   "p": "vide",
+   "y": [
+    "MEURT"
+   ],
+   "q": "hospital bed",
+   "q2": "hospital",
+   "img": []
+  },
+  {
+   "t": "L'enquête officielle accuse… des soldats inconnus.",
+   "sc": "court",
+   "y": [
+    "INCONNUS"
+   ],
+   "q": "old documents archive",
+   "q2": "documents",
+   "img": []
+  },
+  {
+   "t": "Fela répond à sa façon : il dépose un cercueil devant la caserne du chef de l'État. Et il en fait une chanson.",
+   "say": "Féla répond à sa façon : il dépose un cercueil devant la caserne du chef de l'État. Et il en fait une chanson.",
+   "sc": "band",
+   "y": [
+    "CERCUEIL"
+   ],
+   "q": "wooden coffin",
+   "q2": "coffin",
+   "img": [
+    "e72b3ad9-4020-4a04-9afa-411f9c38d728"
+   ]
+  },
+  {
+   "t": "Il meurt en 1997. À Lagos, des foules immenses viennent lui dire adieu.",
+   "sc": "crowd",
+   "y": [
+    "ADIEU"
+   ],
+   "cap": "LAGOS · 1997",
+   "q": "crowd street procession",
+   "q2": "crowd",
+   "img": [
+    "bee03877-eea8-4163-8260-8a2b39b22e7b"
+   ]
+  },
+  {
+   "t": "Un musicien peut-il faire trembler un gouvernement ? Dis-le en commentaire. Abonne-toi pour la prochaine histoire.",
+   "sc": "end",
+   "y": [
+    "COMMENTAIRE"
+   ],
+   "q": "sunset silhouette",
+   "q2": "sunset",
+   "img": []
+  }
+ ],
+ "v": 2
+}

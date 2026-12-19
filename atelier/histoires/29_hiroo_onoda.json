@@ -1,0 +1,136 @@
+{
+ "titre": "Hiroo Onoda — 29 ans de guerre après la guerre",
+ "accroche": "Il a fait la guerre pendant 29 ans…",
+ "legende": "La guerre était finie… pas pour lui 🎌 #histoirevraie #unevoixunehistoire #onoda #japon #pourtoi",
+ "segments": [
+  {
+   "t": "La guerre était finie depuis presque trente ans. Lui, il se battait encore.",
+   "sc": "question",
+   "y": [
+    "ENCORE"
+   ],
+   "img": [
+    "3c9bb0b9-2d16-44cf-8b99-6f0fb48a041d"
+   ]
+  },
+  {
+   "t": "Décembre 1944. Le jeune officier japonais Hiroo Onoda est envoyé sur l'île de Lubang, aux Philippines.",
+   "say": "Décembre 1944. Le jeune officier japonais Iro Onoda est envoyé sur l'île de Loubang, aux Philippines.",
+   "sc": "year",
+   "p": "1944",
+   "y": [
+    "LUBANG"
+   ],
+   "cap": "PHILIPPINES · 1944",
+   "img": [
+    "01662c35-a04b-4c9b-8b20-c62ae3e2b26f",
+    "25268a0f-9508-4e32-adcd-fec5e80bf595",
+    "e4937583-4fde-410f-9b7d-7f38f7267443"
+   ]
+  },
+  {
+   "t": "Son ordre : ne jamais se rendre.",
+   "sc": "duo",
+   "y": [
+    "JAMAIS"
+   ],
+   "img": []
+  },
+  {
+   "t": "En 1945, le Japon capitule. Mais Onoda et trois autres soldats n'y croient pas.",
+   "sc": "newspaper",
+   "p": "LE JAPON CAPITULE",
+   "y": [
+    "CAPITULE"
+   ],
+   "cap": "1945",
+   "img": [
+    "0d6416e9-b96e-457d-a14c-e29f1db14581",
+    "cb215677-dfce-4271-90c3-6e46f42ce81d"
+   ]
+  },
+  {
+   "t": "Pour eux, les tracts qui annoncent la paix sont un piège.",
+   "sc": "newspaper",
+   "p": "LA GUERRE EST FINIE",
+   "y": [
+    "PIÈGE"
+   ],
+   "img": []
+  },
+  {
+   "t": "Ils restent cachés dans la jungle. Cinq ans, dix ans, vingt ans…",
+   "sc": "counter",
+   "p": "29|ANS DANS LA JUNGLE",
+   "y": [
+    "JUNGLE"
+   ],
+   "img": []
+  },
+  {
+   "t": "Un par un, ses compagnons disparaissent. L'un se rend, les deux autres sont tués.",
+   "sc": "duo",
+   "y": [
+    "COMPAGNONS"
+   ],
+   "img": []
+  },
+  {
+   "t": "Leurs raids font aussi des victimes parmi les habitants de l'île.",
+   "sc": "court",
+   "y": [
+    "VICTIMES"
+   ],
+   "img": []
+  },
+  {
+   "t": "En 1974, un jeune voyageur japonais, Norio Suzuki, le retrouve.",
+   "say": "En 1974, un jeune voyageur japonais, Norio Souzouki, le retrouve.",
+   "sc": "year",
+   "p": "1974",
+   "y": [
+    "RETROUVE"
+   ],
+   "cap": "LUBANG · 1974",
+   "img": [
+    "188d6708-e5e6-43d9-a5bb-69e6b7fabe2b"
+   ]
+  },
+  {
+   "t": "Mais Onoda refuse de se rendre sans un ordre de son ancien chef.",
+   "sc": "duo",
+   "y": [
+    "ORDRE"
+   ],
+   "img": []
+  },
+  {
+   "t": "Alors on fait venir son ancien commandant, devenu libraire. Il lui ordonne de cesser le combat.",
+   "sc": "court",
+   "y": [
+    "COMMANDANT"
+   ],
+   "img": []
+  },
+  {
+   "t": "Onoda rend son sabre. Il est gracié et rentre au Japon.",
+   "sc": "nightcity",
+   "y": [
+    "SABRE"
+   ],
+   "img": [
+    "87a2185a-3667-4e26-804c-09d2f77f049a",
+    "030fcd01-dd62-4582-af93-7d3fba117633"
+   ]
+  },
+  {
+   "t": "Loyauté ou aveuglement ? Dis-le en commentaire. Abonne-toi pour la prochaine histoire.",
+   "sc": "end",
+   "y": [
+    "LOYAUTÉ"
+   ],
+   "img": []
+  }
+ ],
+ "v": 2
+}

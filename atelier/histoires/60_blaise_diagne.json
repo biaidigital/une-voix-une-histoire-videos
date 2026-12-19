@@ -1,0 +1,126 @@
+{
+ "titre": "Blaise Diagne — le premier député africain",
+ "accroche": "1914 : un Africain entre à l'Assemblée…",
+ "legende": "Le premier député africain de l'histoire de France 🏛️ #histoirevraie #unevoixunehistoire #blaisediagne #senegal #pourtoi",
+ "segments": [
+  {
+   "t": "En 1914, un homme noir entre à la Chambre des députés à Paris. C'est une première.",
+   "sc": "question",
+   "y": [
+    "PREMIÈRE"
+   ],
+   "img": []
+  },
+  {
+   "t": "Il s'appelle Blaise Diagne. Il est né en 1872 sur l'île de Gorée, au Sénégal.",
+   "sc": "dakar",
+   "y": [
+    "GORÉE"
+   ],
+   "cap": "GORÉE · 1872",
+   "img": [
+    "97654a11-984f-4fce-808a-eeefdb9d6707",
+    "278453cc-f18f-4652-9c50-b55a7b7c9433"
+   ]
+  },
+  {
+   "t": "Fonctionnaire des douanes, il est envoyé partout dans l'empire colonial français.",
+   "sc": "sea",
+   "y": [
+    "DOUANES"
+   ],
+   "img": []
+  },
+  {
+   "t": "En 1914, il se présente à l'élection de député du Sénégal. Face à lui, des candidats blancs bien installés.",
+   "sc": "duo",
+   "y": [
+    "DÉPUTÉ"
+   ],
+   "img": []
+  },
+  {
+   "t": "Il gagne. Il devient le premier député africain noir élu à l'Assemblée française.",
+   "sc": "year",
+   "p": "1914",
+   "y": [
+    "PREMIER"
+   ],
+   "cap": "PARIS · 1914",
+   "img": [
+    "8808e1fe-a063-44fd-87e9-597ad1a7e4d2"
+   ]
+  },
+  {
+   "t": "Son combat : que les habitants des quatre communes du Sénégal soient reconnus comme citoyens français.",
+   "sc": "court",
+   "y": [
+    "CITOYENS"
+   ],
+   "img": [
+    "4b4ae74c-fa36-4b1a-be86-63471c1a72d0"
+   ]
+  },
+  {
+   "t": "En 1916, il obtient une loi qui leur garantit cette citoyenneté.",
+   "sc": "newspaper",
+   "p": "LA LOI DIAGNE",
+   "y": [
+    "LOI"
+   ],
+   "img": []
+  },
+  {
+   "t": "Mais en échange, il accepte une mission très contestée : recruter des soldats africains pour la Première Guerre mondiale.",
+   "sc": "duo",
+   "y": [
+    "CONTESTÉE"
+   ],
+   "img": []
+  },
+  {
+   "t": "En 1918, il en recrute plus de 60 000.",
+   "sc": "counter",
+   "p": "60000|SOLDATS RECRUTÉS",
+   "y": [
+    "RECRUTE"
+   ],
+   "img": []
+  },
+  {
+   "t": "En 1931, il devient le premier Africain membre d'un gouvernement français.",
+   "sc": "year",
+   "p": "1931",
+   "y": [
+    "GOUVERNEMENT"
+   ],
+   "img": []
+  },
+  {
+   "t": "Héros pour les uns, trop proche du pouvoir colonial pour les autres.",
+   "sc": "duo",
+   "y": [
+    "HÉROS"
+   ],
+   "img": []
+  },
+  {
+   "t": "Aujourd'hui, le grand aéroport de Dakar porte son nom.",
+   "sc": "airport",
+   "p": "DAKAR|BLAISE DIAGNE|DÉPARTS",
+   "y": [
+    "AÉROPORT"
+   ],
+   "img": []
+  },
+  {
+   "t": "Pour toi, Blaise Diagne est un héros ou pas ? Dis-le en commentaire. Abonne-toi pour la prochaine histoire.",
+   "sc": "end",
+   "y": [
+    "DIAGNE"
+   ],
+   "img": []
+  }
+ ],
+ "v": 2
+}

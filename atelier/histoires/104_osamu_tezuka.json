@@ -1,0 +1,125 @@
+{
+ "titre": "Osamu Tezuka — le dieu du manga",
+ "accroche": "Médecin… devenu le dieu du manga…",
+ "legende": "Il avait un diplôme de médecin, il a inventé le manga moderne ✍️ #histoirevraie #unevoixunehistoire #tezuka #manga #pourtoi",
+ "segments": [
+  {
+   "t": "Il avait un diplôme de médecin. Il est devenu le dieu du manga.",
+   "sc": "question",
+   "y": [
+    "médecin"
+   ],
+   "img": []
+  },
+  {
+   "t": "Osamu Tezuka naît en 1928, près d'Osaka. Petit, il dévore les dessins animés de Disney.",
+   "sc": "year",
+   "p": "1928",
+   "y": [
+    "Osaka"
+   ],
+   "cap": "JAPON · 1928",
+   "img": []
+  },
+  {
+   "t": "Fan d'insectes, il signe même ses dessins Osamushi, avec le mot insecte en japonais.",
+   "sc": "village",
+   "y": [
+    "insectes"
+   ],
+   "img": []
+  },
+  {
+   "t": "Après la guerre, il entre en fac de médecine à Osaka. Et en même temps, il publie ses premiers mangas.",
+   "sc": "court",
+   "y": [
+    "médecine"
+   ],
+   "cap": "OSAKA",
+   "img": [
+    "826fdfee-ec26-417b-8399-4e4a02e6a917"
+   ]
+  },
+  {
+   "t": "Il obtient son diplôme de médecin… mais il choisit le dessin.",
+   "sc": "duo",
+   "y": [
+    "dessin"
+   ],
+   "img": [
+    "187e20ef-2ed8-4f4c-a332-21bc23ce93b2"
+   ]
+  },
+  {
+   "t": "En 1952, il crée Astro Boy, un petit robot au grand cœur.",
+   "sc": "year",
+   "p": "1952",
+   "y": [
+    "Astro Boy"
+   ],
+   "img": []
+  },
+  {
+   "t": "En 1963, Astro Boy devient la première grande série animée de la télé japonaise. Une révolution.",
+   "sc": "year",
+   "p": "1963",
+   "y": [
+    "télé"
+   ],
+   "img": []
+  },
+  {
+   "t": "Son style marque tout le monde : de grands yeux expressifs et des cases découpées comme au cinéma.",
+   "sc": "museum",
+   "y": [
+    "yeux"
+   ],
+   "img": []
+  },
+  {
+   "t": "Puis viennent Le Roi Léo, Princesse Saphir, ou Black Jack, un chirurgien de génie.",
+   "sc": "nightcity",
+   "y": [
+    "Black Jack"
+   ],
+   "img": []
+  },
+  {
+   "t": "En tout, il dessine environ 150 000 pages.",
+   "sc": "counter",
+   "p": "150000|PAGES DESSINÉES",
+   "y": [
+    "150 000"
+   ],
+   "img": []
+  },
+  {
+   "t": "Il meurt en 1989, à 60 ans. Il a travaillé jusqu'au bout.",
+   "sc": "year",
+   "p": "1989",
+   "y": [
+    "1989"
+   ],
+   "img": []
+  },
+  {
+   "t": "Des générations d'auteurs de manga ont grandi avec ses histoires.",
+   "sc": "crowd",
+   "y": [
+    "grandi"
+   ],
+   "img": [
+    "507ea6c0-812b-4894-a453-81ab05bd8ee9"
+   ]
+  },
+  {
+   "t": "Tu connaissais Tezuka ? Dis-le en commentaire. Abonne-toi pour la prochaine histoire.",
+   "sc": "end",
+   "y": [
+    "Tezuka"
+   ],
+   "img": []
+  }
+ ],
+ "v": 2
+}

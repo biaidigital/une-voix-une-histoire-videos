@@ -1,0 +1,131 @@
+{
+ "titre": "Maradona — « la main de Dieu »",
+ "accroche": "Il a marqué… avec la main…",
+ "legende": "Le but le plus célèbre… et le plus tricheur ⚽ #histoirevraie #unevoixunehistoire #maradona #football #pourtoi",
+ "segments": [
+  {
+   "t": "Le but le plus célèbre de l'histoire du Mondial… a été marqué avec la main.",
+   "sc": "question",
+   "y": [
+    "MAIN"
+   ],
+   "img": [
+    "0c7640c4-6408-4301-be13-08f32cde9f8e"
+   ]
+  },
+  {
+   "t": "22 juin 1986, Mexico. Quart de finale de la Coupe du monde : Argentine contre Angleterre.",
+   "sc": "year",
+   "y": [
+    "MEXICO"
+   ],
+   "p": "1986",
+   "cap": "MEXICO · 1986",
+   "img": [
+    "c603a62b-f082-4591-9a13-fabebad01570"
+   ]
+  },
+  {
+   "t": "Quatre ans plus tôt, les deux pays se sont affrontés dans la guerre des Malouines. L'ambiance est électrique.",
+   "sc": "duo",
+   "y": [
+    "MALOUINES"
+   ],
+   "img": []
+  },
+  {
+   "t": "Début de la seconde période. Un ballon lobé monte dans la surface anglaise.",
+   "sc": "crowd",
+   "y": [
+    "SURFACE"
+   ],
+   "img": [
+    "7edbc6b5-f23f-4e62-8b69-8fc2da77f76e"
+   ]
+  },
+  {
+   "t": "Diego Maradona saute face au gardien Peter Shilton, beaucoup plus grand que lui.",
+   "sc": "duo",
+   "y": [
+    "SHILTON"
+   ],
+   "img": [
+    "84446721-53d0-427d-9938-f00e1ec48adb"
+   ]
+  },
+  {
+   "t": "Le ballon file au fond des filets. Mais Maradona l'a poussé du poing gauche.",
+   "sc": "crowd",
+   "y": [
+    "POING"
+   ],
+   "img": []
+  },
+  {
+   "t": "L'arbitre ne voit rien. Le but est accordé.",
+   "sc": "court",
+   "y": [
+    "ACCORDÉ"
+   ],
+   "img": []
+  },
+  {
+   "t": "Après le match, Maradona parle d'un but marqué un peu avec sa tête… et un peu avec la main de Dieu.",
+   "sc": "newspaper",
+   "y": [
+    "DIEU"
+   ],
+   "p": "LA MAIN DE DIEU",
+   "img": [
+    "e59a07b3-69a5-4292-82f3-7b861444eade"
+   ]
+  },
+  {
+   "t": "Mais quatre minutes après la main, il signe un autre exploit.",
+   "sc": "question",
+   "y": [
+    "EXPLOIT"
+   ],
+   "img": []
+  },
+  {
+   "t": "Parti de son propre camp, il dribble la moitié de l'équipe anglaise et marque seul.",
+   "sc": "crowd",
+   "y": [
+    "DRIBBLE"
+   ],
+   "img": [
+    "062bafb6-54c3-489f-95f9-43158c9fa108"
+   ]
+  },
+  {
+   "t": "Ce but-là sera élu plus tard but du siècle.",
+   "sc": "counter",
+   "y": [
+    "SIÈCLE"
+   ],
+   "p": "2|BUTS EN 4 MINUTES",
+   "img": []
+  },
+  {
+   "t": "L'Argentine gagne 2 à 1, puis remporte la Coupe du monde en battant l'Allemagne de l'Ouest en finale.",
+   "sc": "newspaper",
+   "y": [
+    "COUPE"
+   ],
+   "p": "L'ARGENTINE CHAMPIONNE",
+   "img": [
+    "1bced398-4994-4d11-9581-c3d03a81bbe4"
+   ]
+  },
+  {
+   "t": "Génie ou tricheur ? Dis-le en commentaire. Abonne-toi pour la prochaine histoire.",
+   "sc": "end",
+   "y": [
+    "GÉNIE"
+   ],
+   "img": []
+  }
+ ],
+ "v": 2
+}

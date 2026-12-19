@@ -1,0 +1,121 @@
+{
+ "titre": "La photo du monstre du Loch Ness — un canular avoué",
+ "accroche": "La photo la plus célèbre du Loch Ness…",
+ "legende": "La photo la plus célèbre de Nessie était… un jouet 🦕 #histoirevraie #unevoixunehistoire #lochness #ecosse #pourtoi",
+ "segments": [
+  {
+   "t": "La photo la plus célèbre du monstre du Loch Ness. Et c.était un faux.",
+   "sc": "question",
+   "y": [
+    "faux"
+   ],
+   "img": [
+    "c5d26579-c40e-496c-87f6-4c071dd06343"
+   ]
+  },
+  {
+   "t": "Écosse, 1933. Une nouvelle route longe le Loch Ness. Et des témoins disent voir une créature dans l'eau.",
+   "sc": "year",
+   "y": [
+    "route"
+   ],
+   "p": "1933",
+   "cap": "ÉCOSSE · 1933",
+   "img": [
+    "7780ce7c-d453-41f5-bc5c-7e82f17cf249",
+    "97b5900d-d1bf-4f0b-ac78-b5e43ec217a4"
+   ]
+  },
+  {
+   "t": "Un grand journal londonien envoie un chasseur, Marmaduke Wetherell. Il trouve des traces géantes sur la rive.",
+   "sc": "newspaper",
+   "y": [
+    "traces"
+   ],
+   "p": "LE MONSTRE EXISTE",
+   "img": []
+  },
+  {
+   "t": "Mais les experts découvrent la vérité : les traces ont été faites avec un pied d'hippopotame empaillé.",
+   "sc": "duo",
+   "y": [
+    "hippopotame"
+   ],
+   "img": []
+  },
+  {
+   "t": "Le journal se moque de lui. Wetherell est humilié. Il prépare sa revanche.",
+   "sc": "mountain",
+   "y": [
+    "humilié"
+   ],
+   "img": [
+    "fd284ce3-164c-4bd1-bd2a-f577b5039590"
+   ]
+  },
+  {
+   "t": "En avril 1934, le journal publie une photo incroyable : une longue tête et un cou qui sortent de l'eau.",
+   "sc": "newspaper",
+   "y": [
+    "1934"
+   ],
+   "p": "LA PHOTO DU MONSTRE",
+   "cap": "LONDRES · 1934",
+   "img": []
+  },
+  {
+   "t": "Elle est attribuée à un médecin respecté de Londres.",
+   "sc": "court",
+   "y": [
+    "médecin"
+   ],
+   "img": []
+  },
+  {
+   "t": "Pendant soixante ans, cette image devient la preuve numéro un de l'existence de Nessie.",
+   "sc": "counter",
+   "y": [
+    "ans"
+   ],
+   "p": "60|ANS DE MYSTÈRE",
+   "img": []
+  },
+  {
+   "t": "En 1994, un vieil homme de 90 ans passe aux aveux. C'est le beau-fils de Wetherell.",
+   "sc": "year",
+   "y": [
+    "aveux"
+   ],
+   "p": "1994",
+   "cap": "1994",
+   "img": []
+  },
+  {
+   "t": "Le monstre était un petit sous-marin jouet, avec une tête et un cou en pâte à bois.",
+   "sc": "question",
+   "y": [
+    "sous-marin"
+   ],
+   "img": []
+  },
+  {
+   "t": "Il mesurait une trentaine de centimètres. Le médecin avait seulement servi de façade.",
+   "sc": "sea",
+   "y": [
+    "centimètres"
+   ],
+   "img": [
+    "4cfbb187-4147-4058-8567-edbb42a470ba"
+   ]
+  },
+  {
+   "t": "Et toi, tu crois encore à Nessie ? Dis-le en commentaire. Abonne-toi pour la prochaine histoire.",
+   "sc": "end",
+   "y": [
+    "Nessie"
+   ],
+   "img": []
+  }
+ ],
+ "v": 2
+}

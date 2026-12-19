@@ -1,0 +1,124 @@
+{
+ "titre": "L'arnaque au faux Le Drian",
+ "accroche": "Le ministre au téléphone… c'était un masque…",
+ "legende": "Ils se faisaient passer pour un ministre… avec un masque 🎭 #histoirevraie #unevoixunehistoire #arnaque #ledrian #pourtoi",
+ "segments": [
+  {
+   "t": "Imagine un appel vidéo avec un ministre français. Sauf que le ministre… est un masque.",
+   "sc": "question",
+   "y": [
+    "MASQUE"
+   ],
+   "img": []
+  },
+  {
+   "t": "2015. Jean-Yves Le Drian est ministre de la Défense. Des gens très riches reçoivent un appel en son nom.",
+   "sc": "year",
+   "y": [
+    "DÉFENSE"
+   ],
+   "p": "2015",
+   "cap": "PARIS · 2015",
+   "img": [
+    "475f429a-ab98-4c48-a8e7-44cabefe6b70"
+   ]
+  },
+  {
+   "t": "La voix explique : des otages français sont retenus à l'étranger, il faut payer une rançon en secret.",
+   "sc": "duo",
+   "y": [
+    "OTAGES"
+   ],
+   "img": []
+  },
+  {
+   "t": "La France ne peut pas payer officiellement. Elle remboursera plus tard, promis.",
+   "sc": "court",
+   "y": [
+    "REMBOURSERA"
+   ],
+   "img": []
+  },
+  {
+   "t": "Pour rassurer : de faux documents officiels… et parfois un appel vidéo, dans un bureau sombre.",
+   "sc": "question",
+   "y": [
+    "VIDÉO"
+   ],
+   "img": []
+  },
+  {
+   "t": "À l'écran, un homme porte un masque en silicone du ministre.",
+   "sc": "duo",
+   "y": [
+    "SILICONE"
+   ],
+   "img": []
+  },
+  {
+   "t": "Des chefs d'État, des patrons et des personnalités religieuses sont visés.",
+   "sc": "nightcity",
+   "y": [
+    "VISÉS"
+   ],
+   "img": []
+  },
+  {
+   "t": "Un homme d'affaires turc et l'Aga Khan versent à eux deux plus de 50 millions d'euros.",
+   "sc": "counter",
+   "y": [
+    "MILLIONS"
+   ],
+   "p": "50|MILLIONS D'EUROS",
+   "img": []
+  },
+  {
+   "t": "Les enquêteurs remontent jusqu'à Gilbert Chikli, déjà connu pour l'arnaque au faux président, et Anthony Lasarevitsch.",
+   "sc": "court",
+   "y": [
+    "CHIKLI"
+   ],
+   "img": []
+  },
+  {
+   "t": "En 2017, ils sont arrêtés en Ukraine, puis jugés à Paris.",
+   "sc": "prison",
+   "y": [
+    "UKRAINE"
+   ],
+   "img": []
+  },
+  {
+   "t": "En appel, ils sont condamnés à dix et sept ans de prison. Eux nient avoir monté l'arnaque.",
+   "sc": "newspaper",
+   "y": [
+    "APPEL"
+   ],
+   "p": "FAUX LE DRIAN : CONDAMNÉS",
+   "img": [
+    "364a7740-7f1f-47f0-b7a2-8ef326d7d474",
+    "f2a6dafa-5454-4d2c-a7bf-eefe0ff30eed"
+   ]
+  },
+  {
+   "t": "Le vrai Le Drian, lui, n'a jamais passé aucun de ces appels.",
+   "sc": "year",
+   "y": [
+    "JAMAIS"
+   ],
+   "p": "2015–2017",
+   "img": [
+    "35f351d0-cf09-4cf5-a7a9-f555ae4cc328"
+   ]
+  },
+  {
+   "t": "Tu te serais fait avoir ? Dis-le en commentaire. Abonne-toi pour la prochaine histoire.",
+   "sc": "end",
+   "y": [
+    "AVOIR"
+   ],
+   "img": []
+  }
+ ],
+ "v": 2
+}

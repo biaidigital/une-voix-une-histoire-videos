@@ -1,0 +1,143 @@
+{
+ "titre": "La chute du mur de Berlin — l'erreur de Schabowski",
+ "accroche": "Une phrase a fait tomber le mur…",
+ "legende": "Une phrase de trop, et le mur tombe 🧱 #histoirevraie #unevoixunehistoire #murdeberlin #histoire #pourtoi",
+ "segments": [
+  {
+   "t": "Le mur de Berlin est tombé… à cause d'une phrase dite trop vite.",
+   "sc": "question",
+   "y": [
+    "PHRASE"
+   ],
+   "img": [
+    "61e1be59-e6c5-4474-9ca8-d00cc0000175"
+   ]
+  },
+  {
+   "t": "En 1961, l'Allemagne de l'Est construit un mur qui coupe Berlin en deux.",
+   "sc": "year",
+   "p": "1961",
+   "y": [
+    "MUR"
+   ],
+   "cap": "BERLIN · 1961",
+   "img": [
+    "3ed04b90-8f52-4c6b-813f-945ea968c49a",
+    "b4d10f6c-ef28-4a6a-abf1-3c154abe1823"
+   ]
+  },
+  {
+   "t": "Pendant 28 ans, passer à l'Ouest est presque impossible.",
+   "say": "Pendant vingt-huit ans, passer à l'Ouest est presque impossible.",
+   "sc": "duo",
+   "y": [
+    "IMPOSSIBLE"
+   ],
+   "img": [
+    "93a3dfcc-bc09-4ebc-8b88-c1fe86a66c42"
+   ]
+  },
+  {
+   "t": "Automne 1989. D'immenses manifestations secouent le pays.",
+   "sc": "crowd",
+   "y": [
+    "MANIFESTATIONS"
+   ],
+   "img": [
+    "cb57a711-2c4b-44d2-9433-96044e3a9160",
+    "379a15a6-f955-4096-a6b9-7cab9f14f9e7"
+   ]
+  },
+  {
+   "t": "Le régime prépare une règle pour faciliter les voyages.",
+   "sc": "court",
+   "y": [
+    "RÈGLE"
+   ],
+   "img": []
+  },
+  {
+   "t": "9 novembre 1989. Günter Schabowski, porte-parole du régime, parle en direct à la presse.",
+   "say": "Le 9 novembre 1989. Gunteur Chabofski, porte-parole du régime, parle en direct à la presse.",
+   "sc": "studio",
+   "y": [
+    "DIRECT"
+   ],
+   "cap": "BERLIN · 1989",
+   "img": []
+  },
+  {
+   "t": "On lui a remis une note sur cette règle, mais il a été mal informé.",
+   "sc": "question",
+   "y": [
+    "NOTE"
+   ],
+   "img": []
+  },
+  {
+   "t": "Un journaliste demande : à partir de quand ?",
+   "sc": "studio",
+   "y": [
+    "QUAND"
+   ],
+   "img": []
+  },
+  {
+   "t": "Il fouille dans ses papiers… et répond : immédiatement, sans délai.",
+   "sc": "question",
+   "y": [
+    "IMMÉDIATEMENT"
+   ],
+   "img": []
+  },
+  {
+   "t": "Erreur. La mesure devait commencer le lendemain, de façon encadrée.",
+   "sc": "newspaper",
+   "p": "LA FRONTIÈRE EST OUVERTE",
+   "y": [
+    "ERREUR"
+   ],
+   "img": []
+  },
+  {
+   "t": "L'info passe à la télé. Des milliers de Berlinois de l'Est foncent vers la frontière.",
+   "sc": "crowd",
+   "y": [
+    "MILLIERS"
+   ],
+   "img": [
+    "88d751f7-b0e1-4614-8d18-fe86b0397884",
+    "0f0cac6a-b7fb-4666-af0f-808d7e4efa35"
+   ]
+  },
+  {
+   "t": "Débordé, un officier finit par ouvrir la barrière, avant minuit.",
+   "sc": "nightcity",
+   "y": [
+    "BARRIÈRE"
+   ],
+   "img": [
+    "54d95377-3d90-4599-a7a2-6ad30301b412"
+   ]
+  },
+  {
+   "t": "Cette nuit-là, le mur commence à tomber.",
+   "sc": "crowd",
+   "y": [
+    "TOMBER"
+   ],
+   "img": [
+    "dfeba886-19e4-42a3-ac4f-09266a6d6999"
+   ]
+  },
+  {
+   "t": "Tu connaissais cette erreur ? Dis-le en commentaire. Abonne-toi pour la prochaine histoire.",
+   "sc": "end",
+   "y": [
+    "ERREUR"
+   ],
+   "img": []
+  }
+ ],
+ "v": 2
+}

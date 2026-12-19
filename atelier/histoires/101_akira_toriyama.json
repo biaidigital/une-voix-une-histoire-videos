@@ -1,0 +1,122 @@
+{
+ "titre": "Akira Toriyama — de Dr Slump à Dragon Ball",
+ "accroche": "On lui a refusé 500 pages…",
+ "legende": "Avant Dragon Ball, il s'est pris des centaines de refus 🐉 #histoirevraie #unevoixunehistoire #dragonball #manga #pourtoi",
+ "segments": [
+  {
+   "t": "Avant de créer Dragon Ball, son éditeur lui a refusé plus de 500 pages.",
+   "sc": "question",
+   "y": [
+    "refusé"
+   ],
+   "img": [
+    "c7362cfc-6a61-44da-9004-da4a44cc405a"
+   ]
+  },
+  {
+   "t": "Akira Toriyama naît en 1955, près de Nagoya, au Japon.",
+   "sc": "year",
+   "p": "1955",
+   "y": [
+    "Nagoya"
+   ],
+   "cap": "JAPON · 1955",
+   "img": [
+    "7a4f8e32-4251-41a7-afc6-9495a307da9f",
+    "4656689d-8c32-4bd7-97f1-bb758c706153"
+   ]
+  },
+  {
+   "t": "Adulte, il s'ennuie dans une agence de pub. Il démissionne et tente un concours de manga.",
+   "sc": "nightcity",
+   "y": [
+    "manga"
+   ],
+   "img": []
+  },
+  {
+   "t": "Un éditeur du magazine Shōnen Jump le repère. Mais il lui renvoie ses planches, encore et encore.",
+   "sc": "duo",
+   "y": [
+    "encore"
+   ],
+   "cap": "TOKYO",
+   "img": []
+  },
+  {
+   "t": "Plus de 500 pages refusées. Toriyama, lui, parle même d'un millier.",
+   "sc": "counter",
+   "p": "500|PAGES REFUSÉES",
+   "y": [
+    "millier"
+   ],
+   "img": []
+  },
+  {
+   "t": "En 1980, il lance enfin Dr Slump, avec Arale, une petite robot complètement folle.",
+   "sc": "year",
+   "p": "1980",
+   "y": [
+    "Dr Slump"
+   ],
+   "img": []
+  },
+  {
+   "t": "Puis en 1984, il crée Dragon Ball : Son Goku part chercher sept boules magiques.",
+   "sc": "year",
+   "p": "1984",
+   "y": [
+    "Dragon Ball"
+   ],
+   "img": [
+    "6b53aa70-e1dd-4a19-94ec-74fabf0a85e1"
+   ]
+  },
+  {
+   "t": "En 1988, le dessin animé débarque en France, dans le Club Dorothée sur TF1.",
+   "sc": "studio",
+   "y": [
+    "Dorothée"
+   ],
+   "cap": "FRANCE · 1988",
+   "img": []
+  },
+  {
+   "t": "Toute une génération imite le Kamehameha dans la cour de récré.",
+   "sc": "crowd",
+   "y": [
+    "Kamehameha"
+   ],
+   "img": []
+  },
+  {
+   "t": "Aujourd'hui, le manga dépasse les 260 millions d'exemplaires.",
+   "sc": "counter",
+   "p": "260000000|EXEMPLAIRES DANS LE MONDE",
+   "y": [
+    "260 millions"
+   ],
+   "img": []
+  },
+  {
+   "t": "Toriyama meurt en mars 2024, à 68 ans. La planète entière lui rend hommage.",
+   "sc": "city",
+   "y": [
+    "hommage"
+   ],
+   "img": [
+    "7a4f8e32-4251-41a7-afc6-9495a307da9f",
+    "64530920-4134-4163-b9c3-4b74f1aa067d"
+   ]
+  },
+  {
+   "t": "Ton perso préféré de Toriyama, c'est Goku ou un autre ? Dis-le en commentaire. Abonne-toi pour la prochaine histoire.",
+   "sc": "end",
+   "y": [
+    "Goku"
+   ],
+   "img": []
+  }
+ ],
+ "v": 2
+}

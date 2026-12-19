@@ -1,0 +1,165 @@
+{
+ "accroche": "Il a attendu son maître dix ans.",
+ "titre": "Hachikō — le chien qui attendait à la gare",
+ "legende": "Près de dix ans à attendre à la même gare 🐕 #histoirevraie #unevoixunehistoire #hachiko #japon #pourtoi",
+ "segments": [
+  {
+   "t": "Pendant près de dix ans, un chien a attendu son maître à la gare. Son maître ne reviendrait jamais.",
+   "sc": "question",
+   "y": [
+    "JAMAIS"
+   ],
+   "q": "train station waiting",
+   "q2": "train station",
+   "img": []
+  },
+  {
+   "t": "Tokyo, 1924. Un professeur d'agriculture, Hidesaburō Ueno, adopte un chiot akita. Il l'appelle Hachi.",
+   "say": "Tokyo, 1924. Un professeur d'agriculture, Hidésabouro Ouéno, adopte un chiot akita. Il l'appelle Hatchi.",
+   "sc": "nightcity",
+   "y": [
+    "HACHI"
+   ],
+   "cap": "TOKYO · 1924",
+   "q": "tokyo old street",
+   "q2": "tokyo",
+   "img": [
+    "4beae152-6e94-4063-ad1e-3c81345e11f8",
+    "b0755450-2ea3-4713-a9d0-d447d1f53b96"
+   ]
+  },
+  {
+   "t": "Chaque matin, le chien l'accompagne à la gare de Shibuya. Et chaque soir, il l'attend à la sortie.",
+   "say": "Chaque matin, le chien l'accompagne à la gare de Chibouya. Et chaque soir, il l'attend à la sortie.",
+   "sc": "airport",
+   "p": "SHIBUYA|TOKYO",
+   "y": [
+    "SHIBUYA"
+   ],
+   "q": "dog walking owner",
+   "q2": "dog",
+   "img": []
+  },
+  {
+   "t": "Mais en mai 1925, le professeur meurt brutalement, à son travail.",
+   "sc": "museum",
+   "p": "vide",
+   "y": [
+    "BRUTALEMENT"
+   ],
+   "cap": "MAI 1925",
+   "q": "cherry blossom",
+   "q2": "japan",
+   "img": []
+  },
+  {
+   "t": "Ce soir-là, il ne descend pas du train. Hachi l'attend quand même.",
+   "say": "Ce soir-là, il ne descend pas du train. Hatchi l'attend quand même.",
+   "sc": "question",
+   "y": [
+    "QUAND"
+   ],
+   "q": "train arriving station",
+   "q2": "train",
+   "img": []
+  },
+  {
+   "t": "Le lendemain. Et le jour d'après. Et encore. Pendant presque dix ans.",
+   "sc": "airport",
+   "p": "SHIBUYA|TOKYO",
+   "y": [
+    "ENCORE"
+   ],
+   "q": "dog waiting",
+   "q2": "dog",
+   "img": []
+  },
+  {
+   "t": "En 1932, un journal raconte son histoire. Tout le Japon s'émeut.",
+   "sc": "newspaper",
+   "p": "LE CHIEN QUI ATTEND",
+   "y": [
+    "JOURNAL"
+   ],
+   "q": "old newspaper printing",
+   "q2": "newspaper",
+   "img": []
+  },
+  {
+   "t": "Hachi devient Hachikō, un surnom affectueux. Une star nationale.",
+   "say": "Hatchi devient Hatchiko, un surnom affectueux. Une star nationale.",
+   "sc": "crowd",
+   "y": [
+    "HACHIKŌ"
+   ],
+   "q": "akita dog",
+   "q2": "dog",
+   "img": [
+    "e354f148-8894-40b1-ba41-19fa29500842"
+   ]
+  },
+  {
+   "t": "En 1934, on lui érige une statue devant la gare. Et Hachikō assiste à l'inauguration.",
+   "say": "En 1934, on lui érige une statue devant la gare. Et Hatchiko assiste à l'inauguration.",
+   "sc": "museum",
+   "y": [
+    "STATUE"
+   ],
+   "cap": "SHIBUYA · 1934",
+   "q": "dog statue",
+   "q2": "statue",
+   "img": [
+    "5235d567-905c-4df7-9f0d-5aa3c7324122",
+    "61dad9c0-58c0-44af-aba2-a8b6f33edf81"
+   ]
+  },
+  {
+   "t": "Il meurt en mars 1935, dans une rue de Shibuya.",
+   "say": "Il meurt en mars 1935, dans une rue de Chibouya.",
+   "sc": "year",
+   "p": "1935",
+   "y": [
+    "MARS"
+   ],
+   "q": "tokyo street night",
+   "q2": "tokyo",
+   "img": []
+  },
+  {
+   "t": "Le twist ? Pendant la guerre, sa statue est fondue pour récupérer le métal. Elle est refaite en 1948.",
+   "sc": "question",
+   "y": [
+    "FONDUE"
+   ],
+   "q": "metal foundry molten",
+   "q2": "molten metal",
+   "img": [
+    "81a571fe-3a42-4922-9444-df3200a86129",
+    "f123d714-48e2-4308-9ee3-8296e957e0ca"
+   ]
+  },
+  {
+   "t": "Et en 2015, une nouvelle statue les réunit enfin : Hachikō saute de joie vers son maître.",
+   "say": "Et en 2015, une nouvelle statue les réunit enfin : Hatchiko saute de joie vers son maître.",
+   "sc": "museum",
+   "y": [
+    "ENFIN"
+   ],
+   "cap": "TOKYO · 2015",
+   "q": "dog running joy",
+   "q2": "dog",
+   "img": []
+  },
+  {
+   "t": "Tu as déjà eu un animal aussi fidèle ? Dis-le en commentaire. Abonne-toi pour la prochaine histoire.",
+   "sc": "end",
+   "y": [
+    "FIDÈLE"
+   ],
+   "q": "sunset silhouette",
+   "q2": "sunset",
+   "img": []
+  }
+ ],
+ "v": 2
+}

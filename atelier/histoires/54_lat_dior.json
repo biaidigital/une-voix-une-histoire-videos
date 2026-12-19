@@ -1,0 +1,130 @@
+{
+ "titre": "Lat Dior — le damel contre le train",
+ "accroche": "Il a déclaré la guerre… à un train…",
+ "legende": "Le roi du Cayor qui refusait le chemin de fer 🚂 #histoirevraie #unevoixunehistoire #latdior #senegal #pourtoi",
+ "segments": [
+  {
+   "t": "Un roi africain a fait la guerre à un train. Et ce n'était pas un caprice.",
+   "sc": "question",
+   "y": [
+    "TRAIN"
+   ],
+   "img": []
+  },
+  {
+   "t": "Sénégal, dix-neuvième siècle. Lat Dior Ngoné Latyr Diop devient damel, c'est-à-dire roi, du Cayor.",
+   "sc": "village",
+   "y": [
+    "DAMEL"
+   ],
+   "cap": "CAYOR · XIXe SIÈCLE",
+   "img": []
+  },
+  {
+   "t": "Le Cayor, c'est le royaume situé entre Dakar et Saint-Louis.",
+   "sc": "dakar",
+   "y": [
+    "CAYOR"
+   ],
+   "img": [
+    "5ca2c66f-4125-4b07-8ae0-176d12a69260"
+   ]
+  },
+  {
+   "t": "Or, la France veut justement relier ces deux villes par un chemin de fer.",
+   "sc": "airport",
+   "p": "DAKAR|SAINT-LOUIS|CAYOR",
+   "y": [
+    "CHEMIN"
+   ],
+   "img": []
+  },
+  {
+   "t": "Pour Lat Dior, ce train, c'est des soldats, des postes militaires, et la fin de son indépendance.",
+   "sc": "duo",
+   "y": [
+    "INDÉPENDANCE"
+   ],
+   "img": []
+  },
+  {
+   "t": "Il refuse, et appelle son peuple à résister.",
+   "sc": "village",
+   "y": [
+    "RÉSISTER"
+   ],
+   "img": []
+  },
+  {
+   "t": "Les Français le destituent et installent d'autres chefs à sa place.",
+   "sc": "court",
+   "y": [
+    "DESTITUENT"
+   ],
+   "img": []
+  },
+  {
+   "t": "Malgré lui, la ligne est inaugurée en 1885. C'est l'une des premières d'Afrique de l'Ouest.",
+   "sc": "year",
+   "p": "1885",
+   "y": [
+    "1885"
+   ],
+   "img": []
+  },
+  {
+   "t": "Lat Dior, lui, continue le combat avec ses derniers fidèles.",
+   "sc": "duo",
+   "y": [
+    "FIDÈLES"
+   ],
+   "img": []
+  },
+  {
+   "t": "En octobre 1886, à Dékheulé, il tombe face aux troupes françaises et à leurs alliés.",
+   "sc": "year",
+   "p": "1886",
+   "y": [
+    "DÉKHEULÉ"
+   ],
+   "cap": "DÉKHEULÉ · 1886",
+   "img": []
+  },
+  {
+   "t": "Il a environ quarante-quatre ans.",
+   "sc": "counter",
+   "p": "44|ANS",
+   "y": [
+    "QUARANTE-QUATRE"
+   ],
+   "img": []
+  },
+  {
+   "t": "Aujourd'hui, au Sénégal, des rues, des écoles et un stade portent son nom.",
+   "sc": "dakar",
+   "y": [
+    "STADE"
+   ],
+   "img": [
+    "054cbac6-0895-4842-ab8e-7328426b8a15"
+   ]
+  },
+  {
+   "t": "Et son cheval Malaw est resté aussi célèbre que lui.",
+   "sc": "village",
+   "y": [
+    "MALAW"
+   ],
+   "img": []
+  },
+  {
+   "t": "Tu aurais fait comme Lat Dior ? Dis-le en commentaire. Abonne-toi pour la prochaine histoire.",
+   "sc": "end",
+   "y": [
+    "LAT"
+   ],
+   "img": []
+  }
+ ],
+ "v": 2
+}

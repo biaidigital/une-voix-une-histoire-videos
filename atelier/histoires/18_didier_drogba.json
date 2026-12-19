@@ -1,0 +1,177 @@
+{
+ "accroche": "Un discours dans un vestiaire… pour la paix.",
+ "titre": "Didier Drogba — l'appel à la paix de 2005",
+ "legende": "Le jour où un footballeur a parlé à tout un pays en guerre 🇨🇮 #histoirevraie #unevoixunehistoire #drogba #cotedivoire #pourtoi",
+ "segments": [
+  {
+   "t": "Un footballeur a pris un micro… et il a parlé à tout un pays en guerre.",
+   "sc": "question",
+   "y": [
+    "GUERRE"
+   ],
+   "q": "stadium microphone",
+   "q2": "microphone",
+   "img": [
+    "a1c7b9a2-3902-4e13-a301-55e6d16dcd32"
+   ]
+  },
+  {
+   "t": "Côte d'Ivoire, 2005. Depuis trois ans, le pays est coupé en deux : rebelles au nord, gouvernement au sud.",
+   "sc": "court",
+   "y": [
+    "DEUX"
+   ],
+   "cap": "CÔTE D'IVOIRE · 2005",
+   "q": "african city aerial",
+   "q2": "africa city",
+   "img": [
+    "e17f4c46-420e-4b93-8723-48a0ebfd551f",
+    "6b408149-575b-4c20-aebf-d854ed3475aa"
+   ]
+  },
+  {
+   "t": "Pendant ce temps, les Éléphants rêvent d'une première Coupe du monde.",
+   "sc": "crowd",
+   "y": [
+    "ÉLÉPHANTS"
+   ],
+   "q": "football fans flags",
+   "q2": "fans",
+   "img": [
+    "75c4eaed-a85b-4d58-900c-6d194e881419"
+   ]
+  },
+  {
+   "t": "Leur star, c'est Didier Drogba, l'attaquant de Chelsea.",
+   "say": "Leur star, c'est Didier Drogba, l'attaquant de Tchelsi.",
+   "sc": "duo",
+   "y": [
+    "DROGBA"
+   ],
+   "q": "football striker running",
+   "q2": "football",
+   "img": [
+    "a602357b-98ab-4b1a-9408-7e9ee7f49ce6",
+    "60a128a6-a4a7-4823-bc45-9650c9dc65c3"
+   ]
+  },
+  {
+   "t": "8 octobre 2005, dernier match des qualifications, au Soudan. Les Ivoiriens gagnent 3 à 1.",
+   "say": "Huit octobre 2005, dernier match des qualifications, au Soudan. Les Ivoiriens gagnent trois à un.",
+   "sc": "year",
+   "p": "3-1",
+   "y": [
+    "SOUDAN"
+   ],
+   "q": "football stadium night",
+   "q2": "stadium",
+   "img": [
+    "b51fece9-d8aa-4180-89ac-cde0fcc8a05b",
+    "0e33691d-b1ad-44ed-840c-5494a497c001"
+   ]
+  },
+  {
+   "t": "Mais il faut aussi que le Cameroun ne gagne pas contre l'Égypte.",
+   "sc": "question",
+   "y": [
+    "CAMEROUN"
+   ],
+   "q": "television football",
+   "q2": "television",
+   "img": []
+  },
+  {
+   "t": "Dans les dernières minutes, penalty pour le Cameroun… manqué ! La Côte d'Ivoire est qualifiée.",
+   "sc": "newspaper",
+   "p": "LES ÉLÉPHANTS QUALIFIÉS",
+   "y": [
+    "QUALIFIÉE"
+   ],
+   "q": "penalty kick football",
+   "q2": "penalty",
+   "img": []
+  },
+  {
+   "t": "Dans le vestiaire, la télé filme la fête. Et là, Drogba prend le micro.",
+   "sc": "studio",
+   "y": [
+    "MICRO"
+   ],
+   "q": "locker room",
+   "q2": "celebration",
+   "img": [
+    "96e62267-b2e3-4dec-97dd-51d13281127a"
+   ]
+  },
+  {
+   "t": "Ses coéquipiers se mettent à genoux autour de lui.",
+   "sc": "crowd",
+   "y": [
+    "GENOUX"
+   ],
+   "q": "people kneeling",
+   "q2": "kneeling",
+   "img": []
+  },
+  {
+   "t": "Il demande aux deux camps de poser les armes et d'organiser des élections.",
+   "sc": "court",
+   "y": [
+    "ARMES"
+   ],
+   "q": "white doves flying",
+   "q2": "peace",
+   "img": []
+  },
+  {
+   "t": "Les images tournent en boucle dans tout le pays.",
+   "sc": "nightcity",
+   "y": [
+    "BOUCLE"
+   ],
+   "q": "tv screens",
+   "q2": "television",
+   "img": [
+    "8bd4b178-9dc3-46ae-bba3-72924dc81ef3"
+   ]
+  },
+  {
+   "t": "Un discours ne suffit pas à arrêter une guerre. Mais en 2007, après un accord de paix, les Éléphants jouent à Bouaké, la ville des rebelles.",
+   "sc": "crowd",
+   "y": [
+    "BOUAKÉ"
+   ],
+   "cap": "BOUAKÉ · 2007",
+   "q": "african stadium crowd",
+   "q2": "stadium",
+   "img": [
+    "db242b83-bcb1-4ee7-8f31-0c1887990d4d",
+    "47421ad1-afc5-4bed-ae32-662761a8d20c",
+    "f93afc95-3df6-444b-aea5-40003f7f441d"
+   ]
+  },
+  {
+   "t": "Dans les tribunes, les deux camps chantent ensemble.",
+   "sc": "band",
+   "y": [
+    "ENSEMBLE"
+   ],
+   "q": "fans singing stadium",
+   "q2": "fans",
+   "img": [
+    "5f0d60b8-988c-429a-94da-67d6447fccf6"
+   ]
+  },
+  {
+   "t": "Un sportif peut-il changer l'histoire de son pays ? Dis-le en commentaire. Abonne-toi pour la prochaine histoire.",
+   "sc": "end",
+   "y": [
+    "COMMENTAIRE"
+   ],
+   "q": "sunset silhouette",
+   "q2": "sunset",
+   "img": []
+  }
+ ],
+ "v": 2
+}

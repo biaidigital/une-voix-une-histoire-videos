@@ -1,0 +1,141 @@
+{
+ "titre": "Adoua 1896 — l'Éthiopie bat l'Italie",
+ "accroche": "Un seul mot dans un traité…",
+ "legende": "Le jour où l'Éthiopie a battu une armée européenne 🇪🇹 #histoirevraie #unevoixunehistoire #adoua #ethiopie #pourtoi",
+ "segments": [
+  {
+   "t": "Tout commence par un article dans un traité. Et ça finit en désastre pour l'Europe.",
+   "sc": "question",
+   "y": [
+    "TRAITÉ"
+   ],
+   "img": []
+  },
+  {
+   "t": "1889. L'empereur d'Éthiopie, Ménélik II, signe le traité de Wuchale avec l'Italie.",
+   "sc": "year",
+   "p": "1889",
+   "y": [
+    "MÉNÉLIK"
+   ],
+   "cap": "ÉTHIOPIE · 1889",
+   "img": [
+    "36c151e4-99a3-4841-b3ba-82d402644952",
+    "3cbb8aca-df22-4203-8775-c0ed2e7d70eb"
+   ]
+  },
+  {
+   "t": "Problème : la version italienne et la version en amharique ne disent pas la même chose.",
+   "sc": "newspaper",
+   "p": "DEUX VERSIONS DU TRAITÉ",
+   "y": [
+    "AMHARIQUE"
+   ],
+   "img": []
+  },
+  {
+   "t": "Pour l'Italie, l'Éthiopie devient un protectorat. Pour Ménélik, jamais de la vie.",
+   "sc": "duo",
+   "y": [
+    "PROTECTORAT"
+   ],
+   "img": []
+  },
+  {
+   "t": "Il dénonce le traité. L'Italie envoie son armée.",
+   "sc": "court",
+   "y": [
+    "ARMÉE"
+   ],
+   "img": []
+  },
+  {
+   "t": "Mais Ménélik a préparé son pays. Il a acheté des fusils modernes et rassemblé une immense armée.",
+   "sc": "mountain",
+   "y": [
+    "FUSILS"
+   ],
+   "img": [
+    "6aacfd9a-4b66-4bb3-8c27-7be8ae051ea2"
+   ]
+  },
+  {
+   "t": "À ses côtés, l'impératrice Taytu joue un rôle clé.",
+   "sc": "duo",
+   "y": [
+    "TAYTU"
+   ],
+   "img": []
+  },
+  {
+   "t": "Le 1er mars 1896, près d'Adoua, environ 17 000 soldats italiens attaquent… et se perdent dans les montagnes.",
+   "sc": "year",
+   "p": "1896",
+   "y": [
+    "ADOUA"
+   ],
+   "cap": "1er MARS 1896",
+   "img": [
+    "9e4047c8-16dd-4e16-9557-20ed6ee9c19f",
+    "00d03dbc-ffca-476d-a679-255af55b2cb5"
+   ]
+  },
+  {
+   "t": "En face, plus de 100 000 combattants éthiopiens.",
+   "sc": "counter",
+   "p": "100000|COMBATTANTS ÉTHIOPIENS",
+   "y": [
+    "ÉTHIOPIENS"
+   ],
+   "img": []
+  },
+  {
+   "t": "En une journée, l'armée italienne est écrasée.",
+   "sc": "mountain",
+   "y": [
+    "ÉCRASÉE"
+   ],
+   "img": [
+    "65466325-8bc3-4b95-add0-85fecca90e16"
+   ]
+  },
+  {
+   "t": "En Italie, c'est un choc. Le gouvernement tombe.",
+   "sc": "newspaper",
+   "p": "DÉSASTRE À ADOUA",
+   "y": [
+    "CHOC"
+   ],
+   "img": []
+  },
+  {
+   "t": "Quelques mois plus tard, l'Italie reconnaît l'indépendance totale de l'Éthiopie.",
+   "sc": "court",
+   "y": [
+    "INDÉPENDANCE"
+   ],
+   "img": [
+    "36c151e4-99a3-4841-b3ba-82d402644952"
+   ]
+  },
+  {
+   "t": "Adoua devient un symbole pour toute l'Afrique.",
+   "sc": "village",
+   "y": [
+    "SYMBOLE"
+   ],
+   "img": [
+    "7bfbef5e-36e9-444e-8567-fb848175a68b"
+   ]
+  },
+  {
+   "t": "Tu connaissais la bataille d'Adoua ? Dis-le en commentaire. Abonne-toi pour la prochaine histoire.",
+   "sc": "end",
+   "y": [
+    "ADOUA"
+   ],
+   "img": []
+  }
+ ],
+ "v": 2
+}

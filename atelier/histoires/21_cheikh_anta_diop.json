@@ -1,0 +1,179 @@
+{
+ "accroche": "On a refusé sa thèse. Aujourd'hui…",
+ "titre": "Cheikh Anta Diop — le savant qui a bousculé l'histoire",
+ "legende": "Il a bousculé l'histoire de l'Afrique 🇸🇳 #histoirevraie #unevoixunehistoire #cheikhantadiop #senegal #pourtoi",
+ "segments": [
+  {
+   "t": "Sa thèse n'a d'abord trouvé aucun jury. Aujourd'hui, l'université de Dakar porte son nom.",
+   "sc": "question",
+   "y": [
+    "NOM"
+   ],
+   "q": "university library",
+   "q2": "library",
+   "img": []
+  },
+  {
+   "t": "Cheikh Anta Diop naît en 1923 au Sénégal, dans la région de Diourbel.",
+   "sc": "village",
+   "y": [
+    "DIOURBEL"
+   ],
+   "cap": "SÉNÉGAL · 1923",
+   "q": "senegal village",
+   "q2": "africa village",
+   "img": [
+    "e1f56d05-6bd1-47e3-ba1d-b23675d601e4",
+    "24b5db4b-62dc-4a46-8987-7e0ef9161b92"
+   ]
+  },
+  {
+   "t": "En 1946, il part étudier à Paris. Il touche à tout.",
+   "sc": "city",
+   "y": [
+    "TOUT"
+   ],
+   "cap": "PARIS · 1946",
+   "q": "paris street old",
+   "q2": "paris",
+   "img": [
+    "f0821fc8-a35b-4170-b978-1a6749f0dd23"
+   ]
+  },
+  {
+   "t": "Et il défend une idée qui dérange : l'Égypte des pharaons était une civilisation noire africaine.",
+   "sc": "museum",
+   "y": [
+    "PHARAONS"
+   ],
+   "q": "egypt pyramids",
+   "q2": "pyramids",
+   "img": [
+    "b0ec18f2-6d97-425d-af41-78f666c54e7c",
+    "d778959b-5036-4da1-b237-d393ae9594c5"
+   ]
+  },
+  {
+   "t": "En 1951, sa première thèse sur le sujet ne trouve pas de jury.",
+   "sc": "court",
+   "y": [
+    "JURY"
+   ],
+   "q": "empty lecture hall",
+   "q2": "classroom",
+   "img": [
+    "2953437b-a13e-4cbe-b221-6ea7e27c932e"
+   ]
+  },
+  {
+   "t": "Il ne lâche rien. En 1954, il publie ses idées dans un livre.",
+   "sc": "year",
+   "p": "1954",
+   "y": [
+    "LIVRE"
+   ],
+   "q": "old book printing",
+   "q2": "book",
+   "img": []
+  },
+  {
+   "t": "Et en 1960, il obtient enfin son doctorat à la Sorbonne.",
+   "sc": "court",
+   "y": [
+    "SORBONNE"
+   ],
+   "cap": "SORBONNE · 1960",
+   "q": "university graduation",
+   "q2": "graduation",
+   "img": [
+    "184b015c-a9c9-4e3f-aa2d-1c35447da7f6",
+    "c4200fa2-bdbe-4695-bc64-4f3353fc9534"
+   ]
+  },
+  {
+   "t": "Entre-temps, il se forme à la physique nucléaire, chez Frédéric Joliot-Curie.",
+   "sc": "nightcity",
+   "y": [
+    "NUCLÉAIRE"
+   ],
+   "q": "nuclear physics lab",
+   "q2": "laboratory",
+   "img": []
+  },
+  {
+   "t": "Il traduit même une partie de la relativité d'Einstein en wolof.",
+   "say": "Il traduit même une partie de la relativité d'Einstaïne en wolof.",
+   "sc": "museum",
+   "p": "vide",
+   "y": [
+    "WOLOF"
+   ],
+   "q": "chalkboard equations",
+   "q2": "chalkboard",
+   "img": []
+  },
+  {
+   "t": "À Dakar, il crée un laboratoire de datation au carbone 14, l'un des premiers d'Afrique.",
+   "say": "À Dakar, il crée un laboratoire de datation au carbone quatorze, l'un des premiers d'Afrique.",
+   "sc": "dakar",
+   "y": [
+    "CARBONE"
+   ],
+   "cap": "DAKAR",
+   "q": "laboratory microscope",
+   "q2": "laboratory",
+   "img": [
+    "f7b8eafe-74d5-420b-a1ab-0b722f891298"
+   ]
+  },
+  {
+   "t": "En 1974, à un colloque de l'Unesco au Caire, il défend ses thèses.",
+   "say": "En 1974, à un colloque de l'Unesco au Kaïre, il défend ses thèses.",
+   "sc": "court",
+   "y": [
+    "CAIRE"
+   ],
+   "cap": "LE CAIRE · 1974",
+   "q": "cairo city",
+   "q2": "egypt",
+   "img": [
+    "58a8645c-ba45-4205-b313-9fe0ddbcb2fa",
+    "c9d08ab3-3ef3-422d-ad96-ddcd6f5a11ab"
+   ]
+  },
+  {
+   "t": "Il fait aussi de la politique, contre le président Senghor.",
+   "say": "Il fait aussi de la politique, contre le président Sengor.",
+   "sc": "duo",
+   "y": [
+    "SENGHOR"
+   ],
+   "q": "political rally crowd",
+   "q2": "crowd",
+   "img": []
+  },
+  {
+   "t": "Il meurt en 1986. L'année suivante, l'université de Dakar prend son nom. Ses thèses font encore débat, mais elles ont marqué toute l'Afrique.",
+   "sc": "dakar",
+   "y": [
+    "L'UNIVERSITÉ"
+   ],
+   "q": "university campus",
+   "q2": "campus",
+   "img": [
+    "27c5dee7-4ab4-47c3-99d3-4d8050451d41"
+   ]
+  },
+  {
+   "t": "Tu avais déjà entendu parler de Cheikh Anta Diop ? Dis-le en commentaire. Abonne-toi pour la prochaine histoire.",
+   "sc": "end",
+   "y": [
+    "COMMENTAIRE"
+   ],
+   "q": "sunset silhouette",
+   "q2": "sunset",
+   "img": []
+  }
+ ],
+ "v": 2
+}

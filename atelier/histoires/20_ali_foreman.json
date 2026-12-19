@@ -1,0 +1,176 @@
+{
+ "accroche": "Il a gagné en se laissant frapper.",
+ "titre": "Ali – Foreman — Rumble in the Jungle, Kinshasa 1974",
+ "legende": "Kinshasa 1974 : le combat que personne ne croyait possible 🥊 #histoirevraie #unevoixunehistoire #mohamedali #boxe #pourtoi",
+ "segments": [
+  {
+   "t": "Tout le monde pensait qu'il allait perdre. Il a gagné… en se laissant frapper.",
+   "sc": "question",
+   "y": [
+    "FRAPPER"
+   ],
+   "q": "boxing ring lights",
+   "q2": "boxing",
+   "img": []
+  },
+  {
+   "t": "Kinshasa, Zaïre, 30 octobre 1974. Le combat du siècle se joue en Afrique.",
+   "say": "Kinshasa, Zaïre, trente octobre 1974. Le combat du siècle se joue en Afrique.",
+   "sc": "year",
+   "p": "1974",
+   "y": [
+    "AFRIQUE"
+   ],
+   "cap": "KINSHASA · 1974",
+   "q": "kinshasa city",
+   "q2": "africa city",
+   "img": [
+    "e7683922-6f87-43c5-b722-b9b3dd24f8d9"
+   ]
+  },
+  {
+   "t": "D'un côté, George Foreman. Champion du monde, 25 ans, invaincu.",
+   "say": "D'un côté, Djordj Forman. Champion du monde, vingt-cinq ans, invaincu.",
+   "sc": "duo",
+   "y": [
+    "INVAINCU"
+   ],
+   "q": "boxer punching bag",
+   "q2": "boxing",
+   "img": [
+    "7c3fbae2-44e0-4ed8-bf63-ee1582b506de"
+   ]
+  },
+  {
+   "t": "De l'autre, Mohamed Ali, 32 ans. Pour beaucoup, il est trop vieux.",
+   "say": "De l'autre, Mohamed Ali, trente-deux ans. Pour beaucoup, il est trop vieux.",
+   "sc": "duo",
+   "y": [
+    "VIEUX"
+   ],
+   "q": "boxing gloves",
+   "q2": "boxing",
+   "img": [
+    "01e5a203-5abb-4aaa-abb2-3b7b32a1d640",
+    "03527915-9671-4d3a-a6e4-90d2df9fd79f"
+   ]
+  },
+  {
+   "t": "Don King promet 5 millions de dollars à chacun. Le régime de Mobutu paie.",
+   "say": "Done King promet cinq millions de dollars à chacun. Le régime de Mobutu paie.",
+   "sc": "counter",
+   "p": "5000000|DOLLARS CHACUN",
+   "y": [
+    "MOBUTU"
+   ],
+   "q": "money cash counting",
+   "q2": "money",
+   "img": []
+  },
+  {
+   "t": "Ali passe des semaines au Zaïre. Il court dans les rues. Le public l'adore.",
+   "sc": "dakar",
+   "y": [
+    "L'ADORE"
+   ],
+   "q": "running street africa",
+   "q2": "running",
+   "img": [
+    "5f029d75-f148-4d3e-9fa8-de0962f76aea",
+    "6b990285-6f91-4d4b-b552-1c352532eca1"
+   ]
+  },
+  {
+   "t": "Partout, la foule scande : Ali, boma ye !",
+   "say": "Partout, la foule scande : Ali, boma yé !",
+   "sc": "crowd",
+   "y": [
+    "BOMA"
+   ],
+   "q": "crowd chanting",
+   "q2": "crowd",
+   "img": []
+  },
+  {
+   "t": "Le combat a lieu vers 4 heures du matin, pour la télé américaine.",
+   "say": "Le combat a lieu vers quatre heures du matin, pour la télé américaine.",
+   "sc": "studio",
+   "y": [
+    "MATIN"
+   ],
+   "q": "stadium night lights",
+   "q2": "stadium",
+   "img": []
+  },
+  {
+   "t": "Et là, surprise : Ali s'appuie dans les cordes. Il encaisse, round après round.",
+   "sc": "duo",
+   "y": [
+    "CORDES"
+   ],
+   "q": "boxing ropes",
+   "q2": "boxing ring",
+   "img": []
+  },
+  {
+   "t": "Foreman frappe, frappe encore… et s'épuise.",
+   "sc": "question",
+   "y": [
+    "S'ÉPUISE"
+   ],
+   "q": "boxer punching",
+   "q2": "boxing",
+   "img": []
+  },
+  {
+   "t": "Au huitième round, Ali contre-attaque. Foreman tombe, K.-O.!",
+   "say": "Au huitième round, Ali contre-attaque. Forman tombe. K O !",
+   "sc": "year",
+   "p": "ROUND 8",
+   "y": [
+    "TOMBE"
+   ],
+   "q": "boxing knockout",
+   "q2": "boxing",
+   "img": []
+  },
+  {
+   "t": "Ali appelle sa tactique le rope-a-dope. Il redevient champion du monde.",
+   "say": "Ali appelle sa tactique le rôpe a dôpe. Il redevient champion du monde.",
+   "sc": "newspaper",
+   "p": "ALI RÉCUPÈRE SA COURONNE",
+   "y": [
+    "CHAMPION"
+   ],
+   "q": "champion belt",
+   "q2": "trophy",
+   "img": [
+    "805743ab-ac42-4fb6-972e-2ce2c38bb98e"
+   ]
+  },
+  {
+   "t": "Le twist ? Les deux rivaux deviennent amis. Et vingt ans plus tard, à 45 ans, Foreman redevient lui aussi champion du monde.",
+   "say": "Le twist ? Les deux rivaux deviennent amis. Et vingt ans plus tard, à quarante-cinq ans, Forman redevient lui aussi champion du monde.",
+   "sc": "duo",
+   "y": [
+    "AMIS"
+   ],
+   "q": "two men hug",
+   "q2": "friends",
+   "img": [
+    "43889038-c938-4f3c-8ff9-cec91ad2b8da"
+   ]
+  },
+  {
+   "t": "Le plus grand boxeur de tous les temps, c'est qui pour toi ? Dis-le en commentaire. Abonne-toi pour la prochaine histoire.",
+   "sc": "end",
+   "y": [
+    "COMMENTAIRE"
+   ],
+   "q": "sunset silhouette",
+   "q2": "sunset",
+   "img": []
+  }
+ ],
+ "v": 2
+}

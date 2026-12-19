@@ -1,0 +1,172 @@
+{
+ "accroche": "Son dernier match… et ce geste.",
+ "titre": "Zidane — le coup de tête de la finale 2006",
+ "legende": "Berlin 2006, le geste que personne n'a oublié ⚽ #histoirevraie #unevoixunehistoire #zidane #football #pourtoi",
+ "segments": [
+  {
+   "t": "Le dernier geste de sa carrière, ce n'est pas un but. C'est un coup de tête.",
+   "sc": "question",
+   "y": [
+    "TÊTE"
+   ],
+   "q": "football stadium night",
+   "q2": "stadium",
+   "img": []
+  },
+  {
+   "t": "Berlin, 9 juillet 2006. Finale de la Coupe du monde : France contre Italie.",
+   "say": "Berlin, neuf juillet 2006. Finale de la Coupe du monde : France contre Italie.",
+   "sc": "crowd",
+   "y": [
+    "FINALE"
+   ],
+   "cap": "BERLIN · 2006",
+   "q": "berlin city",
+   "q2": "city",
+   "img": [
+    "eb8f26a4-3519-429b-9f73-8ddd6344e8f4",
+    "fecc126d-6031-4a6b-8d83-b7642a35dff9"
+   ]
+  },
+  {
+   "t": "Zinédine Zidane l'a annoncé : ce sera son dernier match.",
+   "sc": "studio",
+   "y": [
+    "DERNIER"
+   ],
+   "q": "football boots",
+   "q2": "football",
+   "img": [
+    "103f328b-89ae-43b7-9c82-d881714bd3b3"
+   ]
+  },
+  {
+   "t": "Septième minute, penalty. Zidane le tente en panenka. Le ballon touche la barre… et rentre.",
+   "say": "Septième minute, penalty. Zidane le tente en panènka. Le ballon touche la barre… et rentre.",
+   "sc": "year",
+   "p": "1-0",
+   "y": [
+    "PANENKA"
+   ],
+   "q": "penalty kick",
+   "q2": "football",
+   "img": []
+  },
+  {
+   "t": "Douze minutes plus tard, Marco Materazzi égalise de la tête.",
+   "say": "Douze minutes plus tard, Marco Matérattsi égalise de la tête.",
+   "sc": "duo",
+   "y": [
+    "MATERAZZI"
+   ],
+   "q": "football header",
+   "q2": "football",
+   "img": []
+  },
+  {
+   "t": "Un partout. Prolongation.",
+   "sc": "year",
+   "p": "1-1",
+   "y": [
+    "PROLONGATION"
+   ],
+   "q": "stadium scoreboard",
+   "q2": "stadium",
+   "img": []
+  },
+  {
+   "t": "Zidane place une tête superbe. Buffon la sort du bout des doigts.",
+   "say": "Zidane place une tête superbe. Bouffone la sort du bout des doigts.",
+   "sc": "crowd",
+   "y": [
+    "BUFFON"
+   ],
+   "q": "goalkeeper save",
+   "q2": "goalkeeper",
+   "img": [
+    "6b7fdec1-e71c-41f2-a586-c2d0e4341d25"
+   ]
+  },
+  {
+   "t": "Puis, vers la 110e minute, Zidane et Materazzi échangent quelques mots.",
+   "say": "Puis, vers la cent-dixième minute, Zidane et Matérattsi échangent quelques mots.",
+   "sc": "duo",
+   "y": [
+    "MOTS"
+   ],
+   "q": "football players arguing",
+   "q2": "football",
+   "img": []
+  },
+  {
+   "t": "Zidane se retourne… et lui donne un coup de tête dans la poitrine.",
+   "sc": "question",
+   "y": [
+    "POITRINE"
+   ],
+   "q": "football tackle",
+   "q2": "football",
+   "img": []
+  },
+  {
+   "t": "Carton rouge. Zidane quitte le terrain en passant juste à côté du trophée.",
+   "sc": "newspaper",
+   "p": "ZIDANE EXPULSÉ EN FINALE",
+   "y": [
+    "ROUGE"
+   ],
+   "q": "red card referee",
+   "q2": "referee",
+   "img": [
+    "c6999eec-ed3a-4c97-ad14-a62f91949bc6"
+   ]
+  },
+  {
+   "t": "L'Italie gagne aux tirs au but. Plus tard, Materazzi reconnaîtra avoir insulté sa sœur.",
+   "say": "L'Italie gagne aux tirs au but. Plus tard, Matérattsi reconnaîtra avoir insulté sa sœur.",
+   "sc": "court",
+   "y": [
+    "INSULTÉ"
+   ],
+   "q": "football penalty shootout",
+   "q2": "football",
+   "img": []
+  },
+  {
+   "t": "Le twist ? Malgré son expulsion, Zidane est élu meilleur joueur du tournoi.",
+   "sc": "crowd",
+   "y": [
+    "MEILLEUR"
+   ],
+   "q": "golden trophy",
+   "q2": "trophy",
+   "img": [
+    "144ceaa4-7b22-43a1-bb99-ce28d2b915f2"
+   ]
+  },
+  {
+   "t": "Et en 2012, une statue géante du coup de tête est exposée devant le Centre Pompidou.",
+   "sc": "city",
+   "y": [
+    "STATUE"
+   ],
+   "cap": "PARIS · 2012",
+   "q": "bronze statue",
+   "q2": "statue",
+   "img": []
+  },
+  {
+   "t": "À la place de Zidane, tu aurais réagi comment ? Dis-le en commentaire. Abonne-toi pour la prochaine histoire.",
+   "sc": "end",
+   "y": [
+    "COMMENTAIRE"
+   ],
+   "q": "sunset silhouette",
+   "q2": "sunset",
+   "img": [
+    "3bf9926a-0a9d-40fa-aa75-3453ca9388c9"
+   ]
+  }
+ ],
+ "v": 2
+}

@@ -1,0 +1,122 @@
+{
+ "titre": "Hayao Miyazaki — le maître du studio Ghibli",
+ "accroche": "Il a gagné un Oscar… et n'est pas venu…",
+ "legende": "L'Oscar qu'il n'est pas allé chercher 🏆 #histoirevraie #unevoixunehistoire #miyazaki #ghibli #pourtoi",
+ "segments": [
+  {
+   "t": "Il a gagné un Oscar… et il n'est même pas venu le chercher.",
+   "sc": "question",
+   "y": [
+    "venu"
+   ],
+   "img": []
+  },
+  {
+   "t": "Hayao Miyazaki naît en 1941 à Tokyo. Sa famille fabrique des pièces d'avion.",
+   "sc": "year",
+   "p": "1941",
+   "y": [
+    "1941"
+   ],
+   "cap": "TOKYO · 1941",
+   "img": [
+    "dc384eb7-d9e1-432b-b4fe-8da9d31966e6"
+   ]
+  },
+  {
+   "t": "De là vient sa passion pour les avions, qu'on retrouve dans presque tous ses films.",
+   "sc": "airport",
+   "y": [
+    "avions"
+   ],
+   "img": [
+    "e05bbbfd-0c26-460a-af76-638a6d5b5533"
+   ]
+  },
+  {
+   "t": "En 1963, il entre dans un studio d'animation comme simple dessinateur débutant.",
+   "sc": "studio",
+   "y": [
+    "débutant"
+   ],
+   "img": []
+  },
+  {
+   "t": "En 1985, il fonde le studio Ghibli, avec Isao Takahata et le producteur Toshio Suzuki.",
+   "sc": "year",
+   "p": "1985",
+   "y": [
+    "Ghibli"
+   ],
+   "cap": "TOKYO · 1985",
+   "img": [
+    "dc384eb7-d9e1-432b-b4fe-8da9d31966e6"
+   ]
+  },
+  {
+   "t": "Mon voisin Totoro, Kiki la petite sorcière, Princesse Mononoké… les chefs-d'œuvre s'enchaînent.",
+   "sc": "crowd",
+   "y": [
+    "Totoro"
+   ],
+   "img": [
+    "3963217f-b929-4191-8815-f18f5a16dc99"
+   ]
+  },
+  {
+   "t": "En 2001 sort Le Voyage de Chihiro. Une fillette se retrouve piégée dans un monde d'esprits.",
+   "sc": "year",
+   "p": "2001",
+   "y": [
+    "Chihiro"
+   ],
+   "img": []
+  },
+  {
+   "t": "Le film reste le record du box-office japonais pendant près de vingt ans.",
+   "sc": "counter",
+   "p": "19|ANS DE RECORD AU JAPON",
+   "y": [
+    "record"
+   ],
+   "img": []
+  },
+  {
+   "t": "Ours d'or à Berlin, puis en 2003, l'Oscar du meilleur film d'animation.",
+   "sc": "year",
+   "p": "2003",
+   "y": [
+    "Oscar"
+   ],
+   "img": []
+  },
+  {
+   "t": "Mais Miyazaki ne va pas à la cérémonie. Il refuse de se rendre dans un pays qui bombarde l'Irak.",
+   "sc": "duo",
+   "y": [
+    "Irak"
+   ],
+   "img": []
+  },
+  {
+   "t": "En 2024, à 83 ans, il gagne un deuxième Oscar, avec Le Garçon et le Héron.",
+   "sc": "year",
+   "p": "2024",
+   "y": [
+    "83 ans"
+   ],
+   "img": [
+    "dc384eb7-d9e1-432b-b4fe-8da9d31966e6"
+   ]
+  },
+  {
+   "t": "Ton Ghibli préféré, c'est lequel ? Dis-le en commentaire. Abonne-toi pour la prochaine histoire.",
+   "sc": "end",
+   "y": [
+    "préféré"
+   ],
+   "img": []
+  }
+ ],
+ "v": 2
+}

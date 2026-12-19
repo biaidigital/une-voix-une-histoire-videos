@@ -1,0 +1,115 @@
+{
+ "titre": "Le vol du Cri de Munch — Oslo, 1994",
+ "accroche": "Volé en moins d'une minute…",
+ "legende": "Ils ont volé Le Cri… et laissé un mot moqueur 🖼️ #histoirevraie #unevoixunehistoire #munch #lecri #pourtoi",
+ "segments": [
+  {
+   "t": "Le tableau le plus angoissé du monde a été volé en moins d'une minute.",
+   "sc": "question",
+   "y": [
+    "minute"
+   ],
+   "img": [
+    "6ba18d95-5e09-4ecc-9e35-109aae39334c"
+   ]
+  },
+  {
+   "t": "12 février 1994, à Oslo. Le jour même de l'ouverture des Jeux olympiques d'hiver de Lillehammer.",
+   "sc": "year",
+   "y": [
+    "Oslo"
+   ],
+   "p": "1994",
+   "cap": "OSLO · 1994",
+   "img": []
+  },
+  {
+   "t": "À la Galerie nationale est exposé Le Cri, d'Edvard Munch.",
+   "sc": "museum",
+   "y": [
+    "Cri"
+   ],
+   "img": []
+  },
+  {
+   "t": "À l'aube, deux hommes posent une échelle contre la façade et brisent une fenêtre.",
+   "sc": "nightcity",
+   "y": [
+    "échelle"
+   ],
+   "img": []
+  },
+  {
+   "t": "Ils décrochent le tableau et repartent. Le mur est vide.",
+   "sc": "museum",
+   "y": [
+    "vide"
+   ],
+   "p": "vide",
+   "img": []
+  },
+  {
+   "t": "Sur place, ils laissent un mot pour remercier le musée de sa mauvaise sécurité.",
+   "sc": "newspaper",
+   "y": [
+    "mot"
+   ],
+   "p": "MERCI POUR LA SÉCURITÉ",
+   "img": []
+  },
+  {
+   "t": "La police britannique entre en jeu. Un enquêteur se fait passer pour l'acheteur d'un grand musée américain.",
+   "sc": "duo",
+   "y": [
+    "acheteur"
+   ],
+   "img": []
+  },
+  {
+   "t": "En mai, le piège se referme dans un hôtel au bord de la mer. Le Cri est retrouvé, intact.",
+   "sc": "sea",
+   "y": [
+    "hôtel"
+   ],
+   "cap": "NORVÈGE · MAI 1994",
+   "img": []
+  },
+  {
+   "t": "En 1996, quatre hommes sont condamnés. Parmi eux, le cerveau du vol, un ancien footballeur professionnel.",
+   "sc": "court",
+   "y": [
+    "footballeur"
+   ],
+   "cap": "OSLO · 1996",
+   "img": []
+  },
+  {
+   "t": "Il écope de plus de six ans de prison.",
+   "sc": "prison",
+   "y": [
+    "ans"
+   ],
+   "img": []
+  },
+  {
+   "t": "Dix ans plus tard, une autre version du Cri est volée, au musée Munch cette fois.",
+   "sc": "museum",
+   "y": [
+    "autre"
+   ],
+   "cap": "OSLO · 2004",
+   "img": [
+    "dd176949-ac16-40b9-8edf-f565cb404015"
+   ]
+  },
+  {
+   "t": "Un musée peut-il vraiment tout protéger ? Dis-le en commentaire. Abonne-toi pour la prochaine histoire.",
+   "sc": "end",
+   "y": [
+    "protéger"
+   ],
+   "img": []
+  }
+ ],
+ "v": 2
+}

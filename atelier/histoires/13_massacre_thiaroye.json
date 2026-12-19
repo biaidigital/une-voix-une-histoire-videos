@@ -1,0 +1,169 @@
+{
+ "accroche": "Ils avaient combattu pour la France…",
+ "titre": "Thiaroye, 1er décembre 1944",
+ "legende": "Thiaroye 1944 : une histoire qu'on ne doit pas oublier 🕊️ #histoirevraie #unevoixunehistoire #thiaroye #tirailleurs #senegal",
+ "segments": [
+  {
+   "t": "Ils avaient combattu pour la France. Ils sont morts sous des balles françaises, au Sénégal.",
+   "sc": "question",
+   "y": [
+    "FRANÇAISES"
+   ],
+   "q": "soldiers silhouette",
+   "q2": "soldiers",
+   "img": []
+  },
+  {
+   "t": "On les appelle les tirailleurs sénégalais. En réalité, ils viennent de toute l'Afrique de l'Ouest.",
+   "sc": "village",
+   "y": [
+    "TIRAILLEURS"
+   ],
+   "q": "african village",
+   "q2": "africa",
+   "img": []
+  },
+  {
+   "t": "En 1940, beaucoup sont faits prisonniers par les Allemands. Des années de captivité.",
+   "sc": "prison",
+   "y": [
+    "PRISONNIERS"
+   ],
+   "cap": "1940",
+   "q": "barbed wire",
+   "q2": "barbed wire",
+   "img": [
+    "dc7d17ce-706b-43e9-bc74-d823525550a4",
+    "d774b722-4291-4a21-8a97-2b1907d8a399"
+   ]
+  },
+  {
+   "t": "Fin 1944, ils sont enfin rapatriés en bateau vers Dakar.",
+   "sc": "sea",
+   "y": [
+    "DAKAR"
+   ],
+   "cap": "DAKAR · 1944",
+   "q": "old ship ocean",
+   "q2": "ship",
+   "img": [
+    "81273836-9bee-4627-9d0a-a108e864f67f"
+   ]
+  },
+  {
+   "t": "On les installe au camp de Thiaroye, juste à côté.",
+   "say": "On les installe au camp de Tiaroye, juste à côté.",
+   "sc": "dakar",
+   "y": [
+    "THIAROYE"
+   ],
+   "q": "military barracks",
+   "q2": "barracks",
+   "img": []
+  },
+  {
+   "t": "Ils réclament ce qu'on leur doit : leur solde, leurs économies de captivité. On refuse. La tension monte.",
+   "sc": "court",
+   "y": [
+    "SOLDE"
+   ],
+   "q": "old coins",
+   "q2": "coins",
+   "img": []
+  },
+  {
+   "t": "Le 1er décembre 1944 au matin, l'armée française encercle le camp. Et elle ouvre le feu.",
+   "say": "Le premier décembre 1944 au matin, l'armée française encercle le camp. Et elle ouvre le feu.",
+   "sc": "year",
+   "p": "1944",
+   "y": [
+    "FEU"
+   ],
+   "q": "dawn mist field",
+   "q2": "dawn",
+   "img": [
+    "d9871101-e7ba-44b4-b5e8-6500c76ce554"
+   ]
+  },
+  {
+   "t": "Combien de morts ? Le bilan officiel de l'époque parle de 35.",
+   "say": "Combien de morts ? Le bilan officiel de l'époque parle de trente-cinq.",
+   "sc": "counter",
+   "p": "35|MORTS SELON L'ARMÉE",
+   "y": [
+    "OFFICIEL"
+   ],
+   "q": "military cemetery",
+   "q2": "cemetery",
+   "img": []
+  },
+  {
+   "t": "Des historiens pensent qu'il y en a eu bien plus, peut-être des centaines. Le chiffre exact reste débattu.",
+   "sc": "question",
+   "y": [
+    "DÉBATTU"
+   ],
+   "q": "old archive documents",
+   "q2": "archive",
+   "img": []
+  },
+  {
+   "t": "Pire : des survivants sont condamnés à de la prison pour rébellion.",
+   "sc": "court",
+   "y": [
+    "CONDAMNÉS"
+   ],
+   "q": "barbed wire prison",
+   "q2": "prison",
+   "img": [
+    "9dc1e30a-aeaa-48c7-b6f5-c266aba37ec7"
+   ]
+  },
+  {
+   "t": "Pendant des décennies, en France, le drame est presque oublié.",
+   "sc": "newspaper",
+   "p": "THIAROYE, LE SILENCE",
+   "y": [
+    "OUBLIÉ"
+   ],
+   "q": "old photographs",
+   "q2": "photos",
+   "img": []
+  },
+  {
+   "t": "En 1988, le cinéaste sénégalais Ousmane Sembène en fait un film : Camp de Thiaroye.",
+   "say": "En 1988, le cinéaste sénégalais Ousmane Sembène en fait un film : Camp de Tiaroye.",
+   "sc": "year",
+   "p": "1988",
+   "y": [
+    "SEMBÈNE"
+   ],
+   "q": "vintage film projector",
+   "q2": "cinema",
+   "img": []
+  },
+  {
+   "t": "En 2024, le président français reconnaît officiellement un massacre.",
+   "sc": "court",
+   "y": [
+    "MASSACRE"
+   ],
+   "cap": "2024",
+   "q": "flags wind",
+   "q2": "flag",
+   "img": []
+  },
+  {
+   "t": "Tu connaissais l'histoire de Thiaroye ? Dis-le en commentaire. Abonne-toi pour la prochaine histoire.",
+   "say": "Tu connaissais l'histoire de Tiaroye ? Dis-le en commentaire. Abonne-toi pour la prochaine histoire.",
+   "sc": "end",
+   "y": [
+    "THIAROYE"
+   ],
+   "q": "sunset silhouette",
+   "q2": "sunset",
+   "img": []
+  }
+ ],
+ "v": 2
+}

@@ -1,0 +1,146 @@
+{
+ "titre": "Le vol 571 — 72 jours dans les Andes",
+ "accroche": "72 jours perdus dans les Andes…",
+ "legende": "16 survivants après 72 jours dans la neige 🏔️ #histoirevraie #unevoixunehistoire #andes #survie #pourtoi",
+ "segments": [
+  {
+   "t": "72 jours bloqués dans la neige des Andes. Et pourtant, 16 sont revenus.",
+   "say": "Soixante-douze jours bloqués dans la neige des Andes. Et pourtant, seize sont revenus.",
+   "sc": "question",
+   "y": [
+    "REVENUS"
+   ],
+   "img": [
+    "c8f6a9ff-0d49-4923-875e-4ff10c319ec2"
+   ]
+  },
+  {
+   "t": "13 octobre 1972. Une équipe de rugby uruguayenne s'envole pour le Chili, avec des proches.",
+   "say": "Le 13 octobre 1972. Une équipe de rugby uruguayenne s'envole pour le Chili, avec des proches.",
+   "sc": "airport",
+   "p": "VOL 571|SANTIAGO|EN VOL",
+   "y": [
+    "RUGBY"
+   ],
+   "cap": "URUGUAY · 1972",
+   "img": [
+    "71558936-5dd9-4fe5-a699-2fc8a6486035",
+    "3a288274-e582-44cb-8f62-53abc8366523"
+   ]
+  },
+  {
+   "t": "Au-dessus des Andes, l'avion s'écrase dans la neige.",
+   "sc": "mountain",
+   "y": [
+    "NEIGE"
+   ],
+   "img": [
+    "98581211-1845-4757-8840-673f7035edb7"
+   ]
+  },
+  {
+   "t": "45 personnes à bord. Beaucoup ne survivent pas aux premiers jours.",
+   "say": "Quarante-cinq personnes à bord. Beaucoup ne survivent pas aux premiers jours.",
+   "sc": "counter",
+   "p": "45|PERSONNES À BORD",
+   "y": [
+    "JOURS"
+   ],
+   "img": []
+  },
+  {
+   "t": "Les survivants s'abritent dans la carcasse de l'avion, dans un froid terrible.",
+   "sc": "mountain",
+   "p": "tente",
+   "y": [
+    "CARCASSE"
+   ],
+   "img": [
+    "079aa120-24d0-493c-b578-a528b5f15f42"
+   ]
+  },
+  {
+   "t": "Sur une petite radio, ils apprennent que les recherches sont abandonnées.",
+   "sc": "studio",
+   "y": [
+    "ABANDONNÉES"
+   ],
+   "img": []
+  },
+  {
+   "t": "Puis une avalanche ensevelit l'épave. D'autres perdent la vie.",
+   "sc": "mountain",
+   "y": [
+    "AVALANCHE"
+   ],
+   "img": []
+  },
+  {
+   "t": "Sans nourriture, ils prennent ensemble la décision la plus dure de leur vie : se nourrir des corps de leurs amis disparus.",
+   "sc": "duo",
+   "y": [
+    "DÉCISION"
+   ],
+   "img": []
+  },
+  {
+   "t": "Après deux mois, Nando Parrado et Roberto Canessa partent à pied à travers les sommets.",
+   "say": "Après deux mois, Nanndo Parrado et Roberto Canéssa partent à pied à travers les sommets.",
+   "sc": "mountain",
+   "y": [
+    "PIED"
+   ],
+   "img": [
+    "909597e1-6f8d-4f73-ace8-3bdbc265e7ab",
+    "95e584f3-4077-42bb-b60f-60188dd1af3a"
+   ]
+  },
+  {
+   "t": "Environ dix jours de marche, sans vrai équipement.",
+   "sc": "counter",
+   "p": "10|JOURS DE MARCHE",
+   "y": [
+    "MARCHE"
+   ],
+   "img": []
+  },
+  {
+   "t": "Enfin, ils aperçoivent un homme à cheval, de l'autre côté d'une rivière.",
+   "sc": "duo",
+   "y": [
+    "CHEVAL"
+   ],
+   "img": [
+    "31b8022c-9808-417e-a8e7-cfa95db10bd1"
+   ]
+  },
+  {
+   "t": "Peu après, les hélicoptères arrivent. 16 survivants.",
+   "say": "Peu après, les hélicoptères arrivent. Seize survivants.",
+   "sc": "newspaper",
+   "p": "16 SURVIVANTS DANS LES ANDES",
+   "y": [
+    "SURVIVANTS"
+   ],
+   "img": []
+  },
+  {
+   "t": "Leur histoire a inspiré le film Le Cercle des neiges.",
+   "sc": "year",
+   "p": "2023",
+   "y": [
+    "FILM"
+   ],
+   "img": []
+  },
+  {
+   "t": "Tu aurais eu ce courage ? Dis-le en commentaire. Abonne-toi pour la prochaine histoire.",
+   "sc": "end",
+   "y": [
+    "COURAGE"
+   ],
+   "img": []
+  }
+ ],
+ "v": 2
+}

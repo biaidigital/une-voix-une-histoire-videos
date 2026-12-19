@@ -1,0 +1,135 @@
+{
+ "titre": "Wangari Maathai — la femme qui plantait des arbres",
+ "accroche": "Elle a planté des millions d'arbres…",
+ "legende": "Des millions d'arbres et un prix Nobel 🌳 #histoirevraie #unevoixunehistoire #wangarimaathai #kenya #pourtoi",
+ "segments": [
+  {
+   "t": "Elle a commencé avec quelques arbres. Elle a fini avec un prix Nobel.",
+   "sc": "question",
+   "y": [
+    "NOBEL"
+   ],
+   "img": [
+    "d1255552-bb3f-4b39-a2fd-b96adcfdebf6"
+   ]
+  },
+  {
+   "t": "Kenya, années 1970. Wangari Maathai est la première femme d'Afrique de l'Est à obtenir un doctorat.",
+   "sc": "village",
+   "y": [
+    "DOCTORAT"
+   ],
+   "cap": "KENYA · ANNÉES 1970",
+   "img": [
+    "e610982c-07ad-4d5d-8685-8eb22b9ea698"
+   ]
+  },
+  {
+   "t": "Elle écoute les femmes des campagnes. Leur problème : plus de bois, l'eau qui disparaît, des terres qui s'épuisent.",
+   "sc": "village",
+   "y": [
+    "BOIS"
+   ],
+   "img": []
+  },
+  {
+   "t": "Sa réponse est toute simple : planter des arbres.",
+   "sc": "question",
+   "y": [
+    "ARBRES"
+   ],
+   "img": [
+    "0f5b41de-6356-4fa8-9579-bc2dbf4bf01e"
+   ]
+  },
+  {
+   "t": "En 1977, elle lance le Mouvement de la ceinture verte. Les femmes sont payées un peu pour chaque arbre qui pousse.",
+   "sc": "year",
+   "p": "1977",
+   "y": [
+    "VERTE"
+   ],
+   "img": [
+    "283061b8-0cda-4382-9280-ab5285259d2f"
+   ]
+  },
+  {
+   "t": "Mais planter des arbres devient vite politique.",
+   "sc": "duo",
+   "y": [
+    "POLITIQUE"
+   ],
+   "img": []
+  },
+  {
+   "t": "En 1989, elle s'oppose à une tour géante que le pouvoir veut construire dans le grand parc de Nairobi.",
+   "sc": "nightcity",
+   "y": [
+    "NAIROBI"
+   ],
+   "cap": "NAIROBI · 1989",
+   "img": [
+    "57ad9e6a-d841-488b-8518-10393efd9485"
+   ]
+  },
+  {
+   "t": "On l'insulte, on la frappe, elle est arrêtée plusieurs fois.",
+   "sc": "prison",
+   "y": [
+    "ARRÊTÉE"
+   ],
+   "img": []
+  },
+  {
+   "t": "Mais le projet de tour est abandonné.",
+   "sc": "newspaper",
+   "p": "LE PROJET ABANDONNÉ",
+   "y": [
+    "ABANDONNÉ"
+   ],
+   "img": []
+  },
+  {
+   "t": "Au fil des années, son mouvement fait planter des dizaines de millions d'arbres.",
+   "sc": "counter",
+   "p": "50000000|ARBRES PLANTÉS",
+   "y": [
+    "MILLIONS"
+   ],
+   "img": []
+  },
+  {
+   "t": "En 2004, elle reçoit le prix Nobel de la paix. C'est la première Africaine à l'obtenir.",
+   "sc": "year",
+   "p": "2004",
+   "y": [
+    "AFRICAINE"
+   ],
+   "cap": "OSLO · 2004",
+   "img": [
+    "04facab8-604d-4629-91ec-8c45701c2bb4"
+   ]
+  },
+  {
+   "t": "Pour elle, protéger la nature, c'est aussi protéger la paix.",
+   "sc": "village",
+   "y": [
+    "PAIX"
+   ],
+   "img": [
+    "2c825e91-2259-48f8-9a00-8b23625fc088"
+   ]
+  },
+  {
+   "t": "Et toi, tu as déjà planté un arbre ? Dis-le en commentaire. Abonne-toi pour la prochaine histoire.",
+   "sc": "end",
+   "y": [
+    "ARBRE"
+   ],
+   "img": [
+    "382bf72c-acfc-4b06-89df-5ebd85be3489"
+   ]
+  }
+ ],
+ "v": 2
+}

@@ -1,0 +1,128 @@
+{
+ "titre": "Marie Curie — Deux prix Nobel",
+ "accroche": "Ses carnets sont encore radioactifs…",
+ "legende": "Première femme prix Nobel… et elle l'a eu deux fois ⚗️ #histoirevraie #unevoixunehistoire #mariecurie #science #pourtoi",
+ "segments": [
+  {
+   "t": "Plus d'un siècle après, ses carnets sont encore radioactifs.",
+   "sc": "question",
+   "y": [
+    "RADIOACTIFS"
+   ],
+   "img": []
+  },
+  {
+   "t": "Maria Skłodowska naît en 1867 à Varsovie, en Pologne.",
+   "sc": "year",
+   "p": "1867",
+   "y": [
+    "VARSOVIE"
+   ],
+   "cap": "VARSOVIE · 1867",
+   "img": []
+  },
+  {
+   "t": "Là-bas, l'université est interdite aux femmes. Alors elle part étudier à Paris.",
+   "sc": "city",
+   "y": [
+    "INTERDITE"
+   ],
+   "cap": "PARIS · 1891",
+   "img": []
+  },
+  {
+   "t": "Elle y rencontre le physicien Pierre Curie. Ils se marient et travaillent ensemble.",
+   "sc": "duo",
+   "y": [
+    "PIERRE"
+   ],
+   "img": []
+  },
+  {
+   "t": "En 1898, ils découvrent le polonium, en hommage à la Pologne, et le radium.",
+   "sc": "newspaper",
+   "p": "DEUX NOUVEAUX ÉLÉMENTS",
+   "y": [
+    "RADIUM"
+   ],
+   "img": [
+    "0051956b-292a-4aee-bf43-507afd3687b1"
+   ]
+  },
+  {
+   "t": "1903 : prix Nobel de physique. Marie devient la première femme à le recevoir.",
+   "sc": "year",
+   "p": "1903",
+   "y": [
+    "PREMIÈRE FEMME"
+   ],
+   "img": [
+    "a7a551e3-b095-44fd-a16b-06e6c172dd20"
+   ]
+  },
+  {
+   "t": "Trois ans plus tard, drame : Pierre meurt, renversé par une voiture à cheval.",
+   "sc": "city",
+   "y": [
+    "DRAME"
+   ],
+   "img": []
+  },
+  {
+   "t": "Marie reprend son poste. Elle devient la première femme professeure à la Sorbonne.",
+   "sc": "court",
+   "y": [
+    "SORBONNE"
+   ],
+   "img": []
+  },
+  {
+   "t": "Et en 1911, elle reçoit un deuxième prix Nobel, de chimie cette fois.",
+   "sc": "counter",
+   "p": "2|PRIX NOBEL",
+   "y": [
+    "DEUXIÈME"
+   ],
+   "img": [
+    "8bd047c2-5f70-4842-8006-3c5d3d711332"
+   ]
+  },
+  {
+   "t": "Pendant la Grande Guerre, elle équipe des voitures de radiologie pour soigner les blessés.",
+   "sc": "car",
+   "y": [
+    "RADIOLOGIE"
+   ],
+   "img": []
+  },
+  {
+   "t": "Mais ses années de travail sur la radioactivité ruinent sa santé. Elle meurt en 1934.",
+   "sc": "question",
+   "y": [
+    "SANTÉ"
+   ],
+   "img": [
+    "2fec1861-0528-4943-8269-f958f185da00"
+   ]
+  },
+  {
+   "t": "Encore aujourd'hui, elle reste la seule personne récompensée dans deux sciences différentes.",
+   "sc": "museum",
+   "y": [
+    "SEULE"
+   ],
+   "img": [
+    "01dd4b2b-ab76-4f2b-8786-bd1eca306dbe"
+   ]
+  },
+  {
+   "t": "Une autre scientifique mérite une vidéo ? Dis-le en commentaire. Abonne-toi pour la prochaine histoire.",
+   "sc": "end",
+   "y": [
+    "SCIENTIFIQUE"
+   ],
+   "img": []
+  }
+ ],
+ "v": 2
+}

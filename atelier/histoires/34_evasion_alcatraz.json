@@ -1,0 +1,145 @@
+{
+ "titre": "L'évasion d'Alcatraz — 1962",
+ "accroche": "Ils se sont évadés d'Alcatraz…",
+ "legende": "Trois hommes, un radeau… et jamais retrouvés 🏝️ #histoirevraie #unevoixunehistoire #alcatraz #evasion #pourtoi",
+ "segments": [
+  {
+   "t": "Trois prisonniers se sont échappés d'Alcatraz. On ne les a jamais retrouvés.",
+   "sc": "question",
+   "y": [
+    "JAMAIS"
+   ],
+   "img": [
+    "8314fa9d-c7c6-4a48-8a28-4ebfdd78f0dd"
+   ]
+  },
+  {
+   "t": "Alcatraz : une prison sur une île, entourée d'eau glacée.",
+   "sc": "prison",
+   "y": [
+    "GLACÉE"
+   ],
+   "cap": "SAN FRANCISCO",
+   "img": [
+    "47f4fde1-0f2b-466b-a189-86ed45459309"
+   ]
+  },
+  {
+   "t": "1962. Frank Morris et les frères John et Clarence Anglin préparent leur plan depuis des mois.",
+   "say": "1962. Franc Moriss et les frères Djonne et Clarence Anglinne préparent leur plan depuis des mois.",
+   "sc": "prison",
+   "y": [
+    "PLAN"
+   ],
+   "cap": "ALCATRAZ · 1962",
+   "img": [
+    "28ec03ee-e119-40aa-a6a1-0f67f22baa20",
+    "657edec6-e0e7-4d3f-b722-634c13af2876"
+   ]
+  },
+  {
+   "t": "Avec des cuillères aiguisées, ils agrandissent les grilles d'aération de leurs cellules.",
+   "sc": "duo",
+   "y": [
+    "CUILLÈRES"
+   ],
+   "img": [
+    "8d1778bd-829b-44b3-8d11-744cc438e0ad",
+    "d1dd8033-30ab-4eb4-8d6a-cc346c5eb56a"
+   ]
+  },
+  {
+   "t": "Ils fabriquent des têtes factices, avec du savon, du papier toilette et de vrais cheveux.",
+   "sc": "question",
+   "y": [
+    "FACTICES"
+   ],
+   "img": [
+    "7c41eb1f-154a-4f9c-8f95-805a8b72d308"
+   ]
+  },
+  {
+   "t": "Et un radeau, fait avec plus de cinquante imperméables.",
+   "sc": "sea",
+   "y": [
+    "RADEAU"
+   ],
+   "img": [
+    "e6f530c1-97fc-42b8-9a04-5871c2fce9c2"
+   ]
+  },
+  {
+   "t": "Le 11 juin au soir, les fausses têtes restent dans les lits. Eux passent par le toit.",
+   "say": "Le onze juin au soir, les fausses têtes restent dans les lits. Eux passent par le toit.",
+   "sc": "prison",
+   "y": [
+    "TOIT"
+   ],
+   "img": [
+    "58b7bdc9-7eef-4358-acf3-31d6808d7b0a",
+    "c03ef8cb-2bb0-4522-8ad9-860f0023eae8"
+   ]
+  },
+  {
+   "t": "Ils mettent le radeau à l'eau, dans le noir… et disparaissent.",
+   "sc": "sea",
+   "y": [
+    "DISPARAISSENT"
+   ],
+   "img": [
+    "130c2a53-5837-4116-8af0-cbde44eb08ab"
+   ]
+  },
+  {
+   "t": "Le lendemain matin, une énorme chasse à l'homme commence.",
+   "sc": "newspaper",
+   "p": "ÉVASION À ALCATRAZ",
+   "y": [
+    "CHASSE"
+   ],
+   "img": [
+    "16c6a6a0-567e-4a63-aaf3-a5360b8a381d"
+   ]
+  },
+  {
+   "t": "En 1979, le FBI conclut qu'ils se sont très probablement noyés.",
+   "say": "En 1979, le èf bi aï conclut qu'ils se sont très probablement noyés.",
+   "sc": "court",
+   "y": [
+    "NOYÉS"
+   ],
+   "cap": "1979",
+   "img": []
+  },
+  {
+   "t": "Mais aucun corps n'a jamais été retrouvé. Et le dossier reste ouvert.",
+   "sc": "question",
+   "y": [
+    "OUVERT"
+   ],
+   "img": [
+    "c2680a9d-ff37-4689-b011-51fd95c29df8"
+   ]
+  },
+  {
+   "t": "Le twist ? Alcatraz ferme en 1963. Pas à cause de l'évasion : elle coûtait trop cher.",
+   "sc": "prison",
+   "y": [
+    "CHER"
+   ],
+   "img": [
+    "7d6db974-e525-42d2-ac3e-21911e7798f8",
+    "fddfbadc-ade1-443e-a5bb-02a346f0f7f6"
+   ]
+  },
+  {
+   "t": "Selon toi, ils ont atteint la côte ? Dis-le en commentaire. Abonne-toi pour la prochaine histoire.",
+   "sc": "end",
+   "y": [
+    "COMMENTAIRE"
+   ],
+   "img": []
+  }
+ ],
+ "v": 2
+}

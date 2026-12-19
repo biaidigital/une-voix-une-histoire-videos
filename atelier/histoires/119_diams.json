@@ -1,0 +1,140 @@
+{
+ "titre": "Diam's — la reine du rap français, puis le grand retrait",
+ "accroche": "Au sommet… elle a tout arrêté",
+ "legende": "La rappeuse la plus vendue de France a tout quitté 👑 #histoirevraie #unevoixunehistoire #diams #rapfrancais #oldschool",
+ "segments": [
+  {
+   "t": "Elle était la rappeuse la plus vendue de France. Puis elle a tout arrêté.",
+   "sc": "question",
+   "y": [
+    "ARRÊTÉ"
+   ],
+   "img": [
+    "1ed5f849-a063-4f68-bce2-6180fafbb3ee"
+   ]
+  },
+  {
+   "t": "Mélanie Georgiades naît en 1980 à Chypre. Enfant, elle arrive en France et grandit dans l'Essonne.",
+   "sc": "year",
+   "y": [
+    "CHYPRE"
+   ],
+   "p": "1980",
+   "img": [
+    "71bd2e9c-b432-4f1f-bc7f-c52416a6954c",
+    "ba30ebf7-c9da-4dfa-bbb6-84464070b9e1"
+   ]
+  },
+  {
+   "t": "Ado, elle se met au rap sous un nom de scène : Diam's.",
+   "sc": "studio",
+   "y": [
+    "DIAM'S"
+   ],
+   "img": [
+    "e343dee6-8337-43b3-b965-4a89547e4de5"
+   ]
+  },
+  {
+   "t": "Dans un milieu très masculin, elle doit s'imposer face aux garçons.",
+   "sc": "duo",
+   "y": [
+    "IMPOSER"
+   ],
+   "img": [
+    "91b95590-dcd8-42d4-bca3-5a57a924ec85"
+   ]
+  },
+  {
+   "t": "En 2003, son album « Brut de femme » explose, porté par le tube « DJ ».",
+   "sc": "vinyl",
+   "y": [
+    "EXPLOSE"
+   ],
+   "p": "BRUT DE FEMME|2003",
+   "img": [
+    "7145088a-2f53-4930-8c32-b320c1b5a6ae"
+   ]
+  },
+  {
+   "t": "En 2004, elle reçoit la Victoire de la musique de l'album rap.",
+   "sc": "year",
+   "y": [
+    "VICTOIRE"
+   ],
+   "p": "2004",
+   "img": [
+    "8949871d-3a7a-4ae9-ae91-ef0e283efeef"
+   ]
+  },
+  {
+   "t": "En 2006 sort « Dans ma bulle ». C'est l'album le plus vendu en France cette année-là.",
+   "sc": "vinyl",
+   "y": [
+    "BULLE"
+   ],
+   "p": "DANS MA BULLE|2006",
+   "img": [
+    "8aa2a3c6-d006-447a-bc8e-9f477a760fe5"
+   ]
+  },
+  {
+   "t": "Il dépasse le million d'exemplaires vendus.",
+   "sc": "counter",
+   "y": [
+    "MILLION"
+   ],
+   "p": "1000000|EXEMPLAIRES VENDUS",
+   "img": []
+  },
+  {
+   "t": "Les salles sont pleines, les radios la passent partout. Mais derrière le succès, elle va très mal.",
+   "sc": "crowd",
+   "y": [
+    "MAL"
+   ],
+   "img": [
+    "e7380edf-237e-4a94-9e7b-02add930d7e3"
+   ]
+  },
+  {
+   "t": "Elle traverse une grave dépression. Elle trouve la paix dans la foi et se convertit à l'islam.",
+   "sc": "question",
+   "y": [
+    "PAIX"
+   ],
+   "img": []
+  },
+  {
+   "t": "En 2012, elle annonce qu'elle quitte la musique.",
+   "sc": "newspaper",
+   "y": [
+    "QUITTE"
+   ],
+   "p": "DIAM'S ARRÊTE TOUT",
+   "img": [
+    "4cd70a1e-e3de-4933-8f8c-0fbb73feda11"
+   ]
+  },
+  {
+   "t": "Dix ans plus tard, elle sort du silence avec un documentaire, « Salam », présenté au Festival de Cannes.",
+   "sc": "crowd",
+   "y": [
+    "SILENCE"
+   ],
+   "cap": "CANNES · 2022",
+   "img": [
+    "56490d08-397c-47d6-94ec-c7b1e6863c6b"
+   ]
+  },
+  {
+   "t": "Tu aimerais qu'elle revienne un jour ? Dis-le en commentaire. Abonne-toi pour la prochaine histoire.",
+   "sc": "end",
+   "y": [
+    "REVIENNE"
+   ],
+   "img": []
+  }
+ ],
+ "v": 2
+}

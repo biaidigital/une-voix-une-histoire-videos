@@ -1,0 +1,126 @@
+{
+ "titre": "Le Fyre Festival",
+ "accroche": "Le festival de luxe… qui n'a jamais existé…",
+ "legende": "On leur avait promis le paradis… ils ont eu un sandwich 🥪 #histoirevraie #unevoixunehistoire #fyrefestival #arnaque #pourtoi",
+ "segments": [
+  {
+   "t": "On leur a promis le festival le plus luxueux du monde. Ils ont eu une tente et un sandwich au fromage.",
+   "sc": "question",
+   "y": [
+    "SANDWICH"
+   ],
+   "img": [
+    "cb5ec1d9-652d-4836-addc-bfa0f77e58ef"
+   ]
+  },
+  {
+   "t": "Fin 2016, l'entrepreneur Billy McFarland et le rappeur Ja Rule annoncent le Fyre Festival, aux Bahamas.",
+   "sc": "year",
+   "y": [
+    "BAHAMAS"
+   ],
+   "p": "2016",
+   "cap": "BAHAMAS · 2016",
+   "img": [
+    "676962bb-abc6-4aeb-96aa-732386ea8e41"
+   ]
+  },
+  {
+   "t": "Une vidéo montre des mannequins célèbres sur une plage de rêve, dans une eau turquoise.",
+   "sc": "sea",
+   "y": [
+    "MANNEQUINS"
+   ],
+   "img": [
+    "9143482d-8d37-4a09-bc16-a3ab9e0e8226",
+    "3375bec7-b28d-40ce-b327-d3dc0814a6fa"
+   ]
+  },
+  {
+   "t": "Des centaines d'influenceurs publient un simple carré orange sur Instagram.",
+   "sc": "nightcity",
+   "y": [
+    "ORANGE"
+   ],
+   "img": []
+  },
+  {
+   "t": "Les billets partent de plusieurs centaines de dollars. Les forfaits VIP dépassent les 10 000 dollars.",
+   "sc": "counter",
+   "y": [
+    "VIP"
+   ],
+   "p": "10000|DOLLARS LE FORFAIT",
+   "img": []
+  },
+  {
+   "t": "Promis : villas de luxe, chefs étoilés, grandes stars de la musique.",
+   "sc": "crowd",
+   "y": [
+    "VILLAS"
+   ],
+   "img": []
+  },
+  {
+   "t": "Avril 2017. Les premiers festivaliers atterrissent sur l'île de Great Exuma.",
+   "sc": "airport",
+   "y": [
+    "EXUMA"
+   ],
+   "p": "GREAT EXUMA|ARRIVÉE|À L'HEURE",
+   "cap": "EXUMA · 2017",
+   "img": []
+  },
+  {
+   "t": "À la place des villas : des tentes de secours, des matelas mouillés par la pluie.",
+   "sc": "village",
+   "y": [
+    "TENTES"
+   ],
+   "img": []
+  },
+  {
+   "t": "Une photo fait le tour du monde : deux tranches de pain et du fromage, dans une barquette.",
+   "sc": "newspaper",
+   "y": [
+    "PHOTO"
+   ],
+   "p": "LE SANDWICH DE LA HONTE",
+   "img": []
+  },
+  {
+   "t": "Le festival est annulé dès le premier jour. Les invités se battent pour rentrer chez eux.",
+   "sc": "airport",
+   "y": [
+    "ANNULÉ"
+   ],
+   "p": "FYRE FESTIVAL|ANNULÉ|VOLS RETOUR",
+   "img": []
+  },
+  {
+   "t": "Les vraies victimes, ce sont aussi les travailleurs de l'île, jamais payés.",
+   "sc": "village",
+   "y": [
+    "TRAVAILLEURS"
+   ],
+   "img": []
+  },
+  {
+   "t": "Billy McFarland plaide coupable de fraude et il est condamné à six ans de prison.",
+   "sc": "prison",
+   "y": [
+    "FRAUDE"
+   ],
+   "img": []
+  },
+  {
+   "t": "Tu aurais acheté un billet ? Dis-le en commentaire. Abonne-toi pour la prochaine histoire.",
+   "sc": "end",
+   "y": [
+    "BILLET"
+   ],
+   "img": []
+  }
+ ],
+ "v": 2
+}

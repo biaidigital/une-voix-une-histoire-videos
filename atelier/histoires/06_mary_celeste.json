@@ -1,0 +1,166 @@
+{
+ "accroche": "Un bateau retrouvé… sans personne à bord.",
+ "titre": "La Mary Celeste — le bateau fantôme",
+ "legende": "Le bateau fantôme de 1872 et le mythe inventé par Conan Doyle 👻⛵ #histoirevraie #unevoixunehistoire #mystere #bateaufantome #enigme",
+ "segments": [
+  {
+   "t": "En 1872, on retrouve un bateau en plein océan. Il y a des vivres pour des mois… et personne à bord.",
+   "sc": "sea",
+   "y": [
+    "PERSONNE"
+   ],
+   "q": "ocean ship fog",
+   "q2": "ocean",
+   "img": [
+    "4e6f73f8-dad0-460d-b5ee-bc37cf09b29a",
+    "8b813d1a-cbbc-4858-b0cc-83a269e9f2fe"
+   ]
+  },
+  {
+   "t": "Début décembre, au large des Açores, l'équipage du Dei Gratia aperçoit un navire à la dérive.",
+   "say": "Début décembre, au large des Açores, l'équipage du Déi Gratia aperçoit un navire à la dérive.",
+   "sc": "sea",
+   "y": [
+    "DÉRIVE"
+   ],
+   "cap": "ATLANTIQUE · 1872",
+   "q": "sailing ship sea",
+   "q2": "sailing ship",
+   "img": [
+    "7f9ec8e4-4f75-4ed2-a59c-64ff80b1613d",
+    "9fb79522-c357-4074-81b0-c321fdb1af9f"
+   ]
+  },
+  {
+   "t": "Son nom : la Mary Celeste.",
+   "say": "Son nom : la Mèri Célèste.",
+   "sc": "question",
+   "y": [
+    "CELESTE"
+   ],
+   "q": "old ship wooden deck",
+   "q2": "ship",
+   "img": [
+    "5b8eae06-3c29-47f2-ba8e-f404e5c1cc22"
+   ]
+  },
+  {
+   "t": "Ils montent à bord. Personne. Pas de corps, pas de trace de bagarre.",
+   "sc": "sea",
+   "y": [
+    "BORD"
+   ],
+   "q": "empty ship deck",
+   "q2": "ship deck",
+   "img": [
+    "81c52e1f-7901-483a-a5b2-de899fd83e25"
+   ]
+  },
+  {
+   "t": "La cargaison d'alcool est presque intacte.",
+   "sc": "counter",
+   "p": "1701|TONNEAUX D'ALCOOL",
+   "y": [
+    "INTACTE"
+   ],
+   "q": "wooden barrels",
+   "q2": "barrels",
+   "img": []
+  },
+  {
+   "t": "Dix personnes devaient être là : le capitaine Briggs, sa femme, leur fille de deux ans, sept marins.",
+   "say": "Dix personnes devaient être là : le capitaine Brigz, sa femme, leur fille de deux ans, sept marins.",
+   "sc": "counter",
+   "p": "10|PERSONNES À BORD",
+   "y": [
+    "DIX"
+   ],
+   "q": "old ship cabin",
+   "q2": "cabin",
+   "img": []
+  },
+  {
+   "t": "Dernière note du journal de bord : le 25 novembre. Et le canot de sauvetage a disparu.",
+   "say": "Dernière note du journal de bord : le vingt-cinq novembre. Et le canot de sauvetage a disparu.",
+   "sc": "question",
+   "y": [
+    "CANOT"
+   ],
+   "q": "old book handwriting",
+   "q2": "old book",
+   "img": []
+  },
+  {
+   "t": "Pirates, mutinerie, monstre marin… les rumeurs s'emballent.",
+   "sc": "newspaper",
+   "p": "LE BATEAU FANTÔME",
+   "y": [
+    "RUMEURS"
+   ],
+   "q": "ocean storm ship",
+   "q2": "storm sea",
+   "img": [
+    "b74e6ef5-5c34-4b50-9885-a6fd378f77a2"
+   ]
+  },
+  {
+   "t": "En 1884, un jeune médecin écrit une nouvelle sur l'affaire, où tout est intact, comme si l'équipage s'était évaporé.",
+   "sc": "year",
+   "p": "1884",
+   "y": [
+    "NOUVELLE"
+   ],
+   "q": "old typewriter",
+   "q2": "typewriter",
+   "img": []
+  },
+  {
+   "t": "Beaucoup la prennent pour un vrai témoignage. Son auteur ? Arthur Conan Doyle, le futur créateur de Sherlock Holmes.",
+   "say": "Beaucoup la prennent pour un vrai témoignage. Son auteur ? Arthur Conane Doïle, le futur créateur de Cherlock Holmz.",
+   "sc": "question",
+   "y": [
+    "DOYLE"
+   ],
+   "q": "old books library",
+   "q2": "books",
+   "img": []
+  },
+  {
+   "t": "Une hypothèse : neuf tonneaux étaient vides. Le capitaine aurait craint une explosion et fait évacuer tout le monde.",
+   "sc": "sea",
+   "y": [
+    "EXPLOSION"
+   ],
+   "q": "wooden barrels warehouse",
+   "q2": "barrels",
+   "img": [
+    "c91ec2b2-2c83-4585-b1fe-5feb9f6368ae",
+    "050c2667-2072-4968-b3f9-54bfcfc94c9f"
+   ]
+  },
+  {
+   "t": "Le bateau, lui, a continué sans eux. Eux n'ont jamais été revus.",
+   "sc": "sea",
+   "y": [
+    "REVUS"
+   ],
+   "q": "ship drifting fog",
+   "q2": "fog sea",
+   "img": [
+    "3760b250-b85c-4cd1-b04e-b96b547ef26b",
+    "194067b8-f897-41ab-997e-19e08194a58d"
+   ]
+  },
+  {
+   "t": "Tu serais monté à bord, toi ? Dis-le en commentaire. Abonne-toi pour la prochaine histoire.",
+   "sc": "end",
+   "y": [
+    "BORD"
+   ],
+   "q": "ocean sunset calm",
+   "q2": "sunset",
+   "img": []
+  }
+ ],
+ "v": 2
+}

@@ -1,0 +1,117 @@
+{
+ "titre": "Sadio Mané — de Bambali au sommet de l'Europe",
+ "accroche": "Il a fugué pour jouer au foot…",
+ "legende": "Du petit village de Bambali à la Ligue des champions ⚽ #histoirevraie #unevoixunehistoire #sadiomane #senegal #pourtoi",
+ "segments": [
+  {
+   "t": "À 15 ans, il quitte son village en cachette. Destination : Dakar, et un rêve de football.",
+   "sc": "question",
+   "y": [
+    "CACHETTE"
+   ],
+   "img": []
+  },
+  {
+   "t": "Il s'appelle Sadio Mané. Il est né en 1992 à Bambali, un village du sud du Sénégal.",
+   "sc": "village",
+   "y": [
+    "BAMBALI"
+   ],
+   "cap": "BAMBALI · 1992",
+   "img": [
+    "0f65e0a6-02e9-45ef-b7be-378834bb8b46"
+   ]
+  },
+  {
+   "t": "Enfant, il perd son père. Il racontera plus tard qu'il n'y avait pas d'hôpital au village pour le soigner.",
+   "sc": "village",
+   "y": [
+    "HÔPITAL"
+   ],
+   "img": []
+  },
+  {
+   "t": "Sa famille ne veut pas qu'il devienne footballeur. Alors il part sans prévenir.",
+   "sc": "duo",
+   "y": [
+    "FOOTBALLEUR"
+   ],
+   "img": []
+  },
+  {
+   "t": "À Dakar, il entre dans le centre de formation Génération Foot. Puis, en 2011, il part pour Metz, en France.",
+   "sc": "dakar",
+   "y": [
+    "METZ"
+   ],
+   "img": []
+  },
+  {
+   "t": "À Southampton, il marque trois buts en moins de trois minutes, un record en Premier League.",
+   "sc": "counter",
+   "p": "3|BUTS EN 3 MINUTES",
+   "y": [
+    "RECORD"
+   ],
+   "img": []
+  },
+  {
+   "t": "En 2016, il signe à Liverpool. Avec Salah et Firmino, il forme une attaque redoutable.",
+   "sc": "crowd",
+   "y": [
+    "LIVERPOOL"
+   ],
+   "img": [
+    "ec1aae85-8620-469b-8af3-59efc7e8dc43"
+   ]
+  },
+  {
+   "t": "En 2019, il gagne la Ligue des champions.",
+   "sc": "year",
+   "p": "2019",
+   "y": [
+    "CHAMPIONS"
+   ],
+   "cap": "MADRID · 2019",
+   "img": []
+  },
+  {
+   "t": "En 2022, c'est lui qui tire le dernier penalty de la finale de la Coupe d'Afrique. Le Sénégal est champion pour la première fois.",
+   "sc": "year",
+   "p": "2022",
+   "y": [
+    "PENALTY"
+   ],
+   "img": [
+    "f8802fc3-f19c-4823-a888-0834c5a9d90c"
+   ]
+  },
+  {
+   "t": "Mais il n'a pas oublié Bambali. Il y finance une école et un hôpital.",
+   "sc": "village",
+   "y": [
+    "ÉCOLE"
+   ],
+   "img": []
+  },
+  {
+   "t": "L'enfant parti en cachette est devenu le bienfaiteur de son village.",
+   "sc": "village",
+   "y": [
+    "BIENFAITEUR"
+   ],
+   "img": [
+    "b86f2d83-5f42-4df0-94b1-9b431275ab0c"
+   ]
+  },
+  {
+   "t": "Quel est ton meilleur souvenir de Sadio Mané ? Dis-le en commentaire. Abonne-toi pour la prochaine histoire.",
+   "sc": "end",
+   "y": [
+    "MANÉ"
+   ],
+   "img": []
+  }
+ ],
+ "v": 2
+}

@@ -1,0 +1,184 @@
+{
+ "titre": "Frank Abagnale — et si « Arrête-moi si tu peux » était l'arnaque ?",
+ "accroche": "Et si le film était un mensonge ?",
+ "legende": "Son plus gros mensonge, c'était peut-être son histoire ✈️ #histoirevraie #unevoixunehistoire #arretemoisitupeux #abagnale #arnaque",
+ "segments": [
+  {
+   "t": "Pilote, médecin, avocat… avant ses 20 ans. Le film l'a rendu célèbre. Problème : une grande partie serait inventée.",
+   "say": "Pilote, médecin, avocat… avant ses vingt ans. Le film l'a rendu célèbre. Problème : une grande partie serait inventée.",
+   "sc": "question",
+   "y": [
+    "INVENTÉE"
+   ],
+   "q": "airplane cockpit",
+   "q2": "cockpit",
+   "img": [
+    "18c1aba8-5d72-4ffc-ad99-eb54aaeb0ef7",
+    "3269f8ac-ebaa-454b-96e8-1fb47f7e6da1"
+   ]
+  },
+  {
+   "t": "Frank Abagnale naît en 1948, dans l'État de New York.",
+   "say": "Frank Abagnèle naît en 1948, dans l'État de New York.",
+   "sc": "nightcity",
+   "y": [
+    "1948"
+   ],
+   "cap": "ÉTATS-UNIS · 1948",
+   "q": "new york vintage street",
+   "q2": "new york",
+   "img": [
+    "40f55358-6810-4394-ad8f-86ed62c8d2e6"
+   ]
+  },
+  {
+   "t": "Adolescent, il fait des chèques sans provision. Ça, c'est vrai : il est arrêté et condamné.",
+   "sc": "prison",
+   "y": [
+    "CHÈQUES"
+   ],
+   "q": "signing check",
+   "q2": "check",
+   "img": [
+    "7a5edd62-fcce-4832-b704-ed15a8f27fd8"
+   ]
+  },
+  {
+   "t": "En 1980, il publie un livre où il raconte une vie bien plus folle.",
+   "sc": "newspaper",
+   "p": "LE ROI DE L'ARNAQUE",
+   "y": [
+    "LIVRE"
+   ],
+   "q": "typewriter writing",
+   "q2": "typewriter",
+   "img": []
+  },
+  {
+   "t": "Il dit s'être fait passer pour un pilote de la Pan Am et avoir voyagé gratuitement partout.",
+   "say": "Il dit s'être fait passer pour un pilote de la Panne Amme et avoir voyagé gratuitement partout.",
+   "sc": "airport",
+   "p": "PAN AM|NEW YORK|PARIS",
+   "y": [
+    "PILOTE"
+   ],
+   "q": "vintage airplane",
+   "q2": "airplane",
+   "img": [
+    "117be7e0-8341-45fb-b875-ffb0b122296e",
+    "7b1cd548-8cc8-46e8-94bf-270ada7c3429"
+   ]
+  },
+  {
+   "t": "Et aussi au médecin, puis au juriste.",
+   "sc": "duo",
+   "y": [
+    "MÉDECIN"
+   ],
+   "q": "hospital corridor",
+   "q2": "hospital",
+   "img": []
+  },
+  {
+   "t": "En 2002, Steven Spielberg en tire un film : Arrête-moi si tu peux, avec Leonardo DiCaprio.",
+   "say": "En 2002, Stivène Spilbergue en tire un film : Arrête-moi si tu peux, avec Léonardo Di Caprio.",
+   "sc": "year",
+   "p": "2002",
+   "y": [
+    "FILM"
+   ],
+   "q": "vintage film projector",
+   "q2": "cinema",
+   "img": []
+  },
+  {
+   "t": "Abagnale devient un conférencier célèbre, spécialiste de la fraude.",
+   "say": "Abagnèle devient un conférencier célèbre, spécialiste de la fraude.",
+   "sc": "studio",
+   "y": [
+    "CONFÉRENCIER"
+   ],
+   "q": "conference speaker stage",
+   "q2": "conference",
+   "img": [
+    "2121fc81-308f-4977-8f63-4462f9bcc4e1",
+    "155535c1-8d1d-46bd-9a94-e9e3b9259b31"
+   ]
+  },
+  {
+   "t": "Mais en 2020, un auteur, Alan Logan, publie une enquête basée sur des archives.",
+   "say": "Mais en 2020, un auteur, Alane Logane, publie une enquête basée sur des archives.",
+   "sc": "newspaper",
+   "p": "ET SI TOUT ÉTAIT FAUX ?",
+   "y": [
+    "ARCHIVES"
+   ],
+   "q": "archive library",
+   "q2": "archive",
+   "img": [
+    "3595961d-370c-45a0-895c-a01ba55903b9",
+    "2fa84d17-2ad7-439a-ac1c-731d3d52666f"
+   ]
+  },
+  {
+   "t": "Selon lui, pendant une partie de la période où il disait voler, Abagnale était… en prison aux États-Unis.",
+   "say": "Selon lui, pendant une partie de la période où il disait voler, Abagnèle était… en prison aux États-Unis.",
+   "sc": "prison",
+   "y": [
+    "PRISON"
+   ],
+   "q": "prison cell",
+   "q2": "prison",
+   "img": [
+    "b5c7970c-60d6-4999-a0dd-71557d488a87",
+    "f496d9e2-dceb-40d9-8eb1-7c6f110c254d"
+   ]
+  },
+  {
+   "t": "Des journalistes avaient déjà relevé des incohérences dans son récit.",
+   "say": "Des journalistes avaient déjà relevé des incohérences dans son récit.",
+   "sc": "newspaper",
+   "p": "DES TROUS DANS L'HISTOIRE",
+   "y": [
+    "INCOHÉRENCES"
+   ],
+   "q": "old newspaper printing",
+   "q2": "newspaper",
+   "img": [
+    "51347eb6-15e5-4207-b7b3-527b47408fcd",
+    "186d602b-ca9c-4f80-8f3c-954f3d17eb56"
+   ]
+  },
+  {
+   "t": "Lui-même a admis que son livre contenait des exagérations.",
+   "sc": "court",
+   "y": [
+    "EXAGÉRATIONS"
+   ],
+   "q": "old book pages",
+   "q2": "book",
+   "img": []
+  },
+  {
+   "t": "Sa plus grande arnaque, c'était peut-être… sa propre histoire.",
+   "sc": "question",
+   "y": [
+    "HISTOIRE"
+   ],
+   "q": "masquerade mask",
+   "q2": "mask",
+   "img": []
+  },
+  {
+   "t": "Tu croyais à la version du film ? Dis-le en commentaire. Abonne-toi pour la prochaine histoire.",
+   "sc": "end",
+   "y": [
+    "FILM"
+   ],
+   "q": "sunset silhouette",
+   "q2": "sunset",
+   "img": []
+  }
+ ],
+ "v": 2
+}
