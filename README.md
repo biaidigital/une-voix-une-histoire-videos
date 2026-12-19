@@ -2,6 +2,13 @@
 
 Compte : @unevoix.unehistoire · Vidéos verticales 1080x1920, plus d'1 minute, voix off, sans musique (ajouter un son TikTok à volume bas).
 
+## Récupérer toutes les vidéos sur un PC Windows en 1 clic
+1. Télécharge [TELECHARGER_TOUT.bat](https://github.com/biaidigital/une-voix-une-histoire-videos/raw/main/TELECHARGER_TOUT.bat) et [telecharger_tout.ps1](https://github.com/biaidigital/une-voix-une-histoire-videos/raw/main/telecharger_tout.ps1) dans le même dossier.
+2. Double-clique sur **TELECHARGER_TOUT.bat** : toutes les vidéos arrivent dans **Documents\Videos TikTok** (avec legendes.txt). Relance-le pour récupérer les nouvelles.
+3. Sur TikTok (tiktok.com/tiktokstudio/upload) : choisis les fichiers dans ce dossier, colle la légende, et **programme** la publication (jusqu'à 10 jours à l'avance).
+
+Sur téléphone : touche « télécharger » d'une vidéo → partage → « Enregistrer la vidéo » → elle est dans Photos, prête pour TikTok.
+
 - Toutes les légendes : [legendes.txt](legendes.txt)
 - Téléchargement direct de chaque vidéo : colonne « télécharger ».
 - Les photos sont libres de droits ; le crédit de chaque photo est affiché dans la vidéo.
