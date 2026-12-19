@@ -56,6 +56,33 @@ Ensuite dans CapCut : place le plan 1 au tout début de ma vidéo,
 le plan 2 au moment fort, le plan 3 juste avant "abonne-toi".
 Garde ma voix Henri et mes sous-titres par-dessus.
 
+
+## Le montage : le Voyageur + les images de l'histoire
+La voix Henri raconte du début à la fin. À l'écran, on alterne :
+
+| Moment | À l'écran |
+|---|---|
+| 0-3 s | Le Voyageur dans le lieu, il fixe la caméra (plan 1) + phrase choc |
+| 3-25 s | Les images de l'histoire : vraies photos, lieux, archives (ma vidéo) |
+| ~25-30 s | Le Voyageur observe la scène clé (plan 2) |
+| 30 s-fin | Retour aux images de l'histoire, jusqu'au rebondissement |
+| Fin | Le Voyageur regarde sa montre et s'en va (plan 3) + « abonne-toi » |
+
+Règle : le Voyageur ne reste jamais plus de 3 à 5 secondes à l'écran.
+Le reste du temps, on VOIT ce qu'il raconte.
+
+### Plans d'illustration Muse (sans le Voyageur), si une scène manque
+Pour les moments où il n'existe aucune vraie photo, tu peux générer une
+scène d'ambiance SANS personnage reconnaissable :
+```
+Vertical 9:16, 5 seconds, cinematic, photorealistic, 35mm film grain.
+[SCÈNE, LIEU ET ÉPOQUE]. No identifiable real person, people seen from
+behind or far away. Slow camera movement. No text, no logo, no music.
+```
+Exemples : « an empty 19th-century sailing ship drifting in fog, 1872 »,
+« a torn tent in a snowstorm on a Ural mountain slope at night, 1959 »,
+« a huge camel caravan crossing the Sahara at sunset, 1324 ».
+
 ## Prompts prêts à coller (Setting + Action)
 
 ### 01 · Mory Kanté — « Aucune chanson africaine n'avait fait ça… »
